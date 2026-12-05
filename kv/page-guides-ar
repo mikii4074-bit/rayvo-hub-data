@@ -1,0 +1,27 @@
+
+<div class="page-head">
+  <h1>الشروحات</h1>
+  <p class="lead2">أدلة عملية خطوة بخطوة — كل دليل في صفحة لوحده، تفتحه وترجع له وانت شغال.</p>
+</div>
+<div class="latest" style="margin-top:22px">
+  <a class="lcard" href="/guides/antigravity/">
+    <span class="l-badge">دليل</span>
+    <span class="l-t">خطة الاستفادة من Google Antigravity في صناعة المحتوى</span>
+    <span class="l-d">الدليل العملي اللي يحوّل «وكيل جوجل الخفي» لاستوديو موشن ومونتاج وديزاين بيشتغل بالكود — مجانًا. برومبتات جاهزة، خطة ٧ أيام، و٥ إضافات تفتح الـ٩٩٪ الباقية.</span>
+    <span class="l-go">افتح الدليل <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5"/><path d="M11 18l-6-6 6-6"/></svg></span>
+  </a>
+  <a class="lcard" href="/guides/reel/">
+    <span class="l-badge">شرح — ريلز بالكود</span>
+    <span class="l-t">إزاي تعمل ريلز بـ Antigravity في ٤ خطوات</span>
+    <span class="l-d">شرح مختلف تمامًا عن برومبتات الفيديو المولّدة: هنا الريل بيتبني بالكود على جهازك — Workspace منظمة، ٤ أدوات مجانية (HyperFrames وFFmpeg وWhisper وedge-tts)، و٣ برومبتات جاهزة للنسخ تعلّم Antigravity ستايلك وتطلع الريل.</span>
+    <span class="l-go">افتح الشرح <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5"/><path d="M11 18l-6-6 6-6"/></svg></span>
+  </a>
+  <a class="lcard" href="/guides/gemini/">
+    <span class="l-badge">برومبتات فيديو مولّدة</span>
+    <span class="l-t">أكواد Gemini السينمائية — ٦ تأثيرات جاهزة للنسخ</span>
+    <span class="l-d">فيديوهات مولّدة بـGemini: تأثيرات شكلها مونتاج تقيل، بس هي برومبتات بتتكتب في Gemini فتطلع لك المشهد جاهز: أنبوكسينج، زوم، بوابة، والمزيد — انسخ وبدّل اللي بين القوسين بمنتجك.</span>
+    <span class="l-go">افتح الأكواد <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5"/><path d="M11 18l-6-6 6-6"/></svg></span>
+  </a>
+</div>
+
+{{SEG:minifoot_ar}}

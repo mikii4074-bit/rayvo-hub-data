@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450"><defs>
+<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#171a24"/><stop offset="1" stop-color="#0b0d13"/>
+</linearGradient>
+<linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0" stop-color="#ffd970"/><stop offset="1" stop-color="#d99a17"/>
+</linearGradient>
+<linearGradient id="glass" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#ffffff" stop-opacity=".13"/><stop offset="1" stop-color="#ffffff" stop-opacity=".03"/>
+</linearGradient>
+<radialGradient id="glow" cx=".5" cy=".42" r=".65">
+<stop offset="0" stop-color="#f0b93c" stop-opacity=".20"/><stop offset="1" stop-color="#f0b93c" stop-opacity="0"/>
+</radialGradient>
+</defs><rect width="800" height="450" fill="url(#bg)"/><rect width="800" height="450" fill="url(#glow)"/>
+<path d="M368 300 h64 l10 78 a42 12 0 0 1 -84 0 z" fill="url(#glass)" stroke="#f0b93c" stroke-opacity=".6" stroke-width="1.5"/>
+<rect x="382" y="272" width="36" height="26" rx="6" fill="url(#gold)"/>
+['<path d="M150 92 l16 10 l-13 13 l-17 -9 z" fill="#ffd970" fill-opacity="0.5"/>', '<path d="M188 118 l16 10 l-13 13 l-17 -9 z" fill="#ffd970" fill-opacity="0.6799999999999999"/>', '<path d="M226 144 l16 10 l-13 13 l-17 -9 z" fill="#ffd970" fill-opacity="0.86"/>', '<path d="M264 170 l16 10 l-13 13 l-17 -9 z" fill="#ffd970" fill-opacity="0.5"/>', '<path d="M302 92 l16 10 l-13 13 l-17 -9 z" fill="#ffd970" fill-opacity="0.6799999999999999"/>', '<path d="M340 118 l16 10 l-13 13 l-17 -9 z" fill="#ffd970" fill-opacity="0.86"/>', '<path d="M378 144 l16 10 l-13 13 l-17 -9 z" fill="#ffd970" fill-opacity="0.5"/>']
+['<path d="M205 180 a130 90 0 0 1 120 62" fill="none" stroke="#ffd970" stroke-opacity=".55" stroke-width="3" stroke-dasharray="2 8" stroke-linecap="round"/>', '<path d="M235 194 a130 90 0 0 1 112 62" fill="none" stroke="#ffd970" stroke-opacity=".55" stroke-width="3" stroke-dasharray="2 8" stroke-linecap="round"/>', '<path d="M265 180 a130 90 0 0 1 104 62" fill="none" stroke="#ffd970" stroke-opacity=".55" stroke-width="3" stroke-dasharray="2 8" stroke-linecap="round"/>']
+<path d="M636 128 a34 34 0 1 1 -10 24" fill="none" stroke="url(#gold)" stroke-width="6" stroke-linecap="round"/>
+<path d="M600 118 l28 6 l-8 27" fill="none" stroke="url(#gold)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></svg>

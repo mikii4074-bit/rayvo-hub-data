@@ -1,0 +1,27 @@
+
+<div class="page-head">
+  <h1>Guides</h1>
+  <p class="lead2">Practical step-by-step playbooks — each guide on its own page, ready to follow while you work.</p>
+</div>
+<div class="latest" style="margin-top:22px">
+  <a class="lcard" href="/guides/antigravity/?lang=en">
+    <span class="l-badge">Guide</span>
+    <span class="l-t">The Google Antigravity Playbook for Content Creation</span>
+    <span class="l-d">The practical playbook that turns Google's hidden agent into a motion, editing &amp; design studio that works in code — free. Ready prompts, a 7-day plan, and 5 plugins that unlock the other 99%.</span>
+    <span class="l-go">Open the guide <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5"/><path d="M11 18l-6-6 6-6"/></svg></span>
+  </a>
+  <a class="lcard" href="/guides/reel/?lang=en">
+    <span class="l-badge">Tutorial — Coded reels</span>
+    <span class="l-t">How to Make Reels with Antigravity in 4 Steps</span>
+    <span class="l-d">Completely different from generated-video prompts: here the reel is built in code on your own machine — a tidy workspace, 4 free tools (HyperFrames, FFmpeg, Whisper &amp; edge-tts), and 3 copy-ready prompts that teach Antigravity your style and render the reel.</span>
+    <span class="l-go">Open the tutorial <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5"/><path d="M11 18l-6-6 6-6"/></svg></span>
+  </a>
+  <a class="lcard" href="/guides/gemini/?lang=en">
+    <span class="l-badge">Generated-video prompts</span>
+    <span class="l-t">Cinematic Gemini Codes — 6 copy-ready effects</span>
+    <span class="l-d">AI-generated videos from Gemini: effects that look like heavy editing, but they are prompts you paste into Gemini to get the scene ready-made: unboxing, zoom, portal and more — copy and swap the brackets with your product.</span>
+    <span class="l-go">Open the codes <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5"/><path d="M11 18l-6-6 6-6"/></svg></span>
+  </a>
+</div>
+
+{{SEG:minifoot_en}}

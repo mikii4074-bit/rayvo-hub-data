@@ -1,0 +1,80 @@
+<div class="backrow"><a href="/guides/?lang=en">← All guides</a></div>
+
+<div class="page-head">
+  <h1>How to make a reel with Antigravity in 4 steps</h1>
+  <p class="lead2">Rayvo Tech guide, English translation. Tools checked December 5, 2026.</p>
+  <p class="lead2">A standalone hands-on tutorial: the reel here is built in code on your machine — not a generated-video prompt.</p>
+</div>
+
+<section>
+  <h3>Read this first:</h3>
+  <p>The commands below are prompts you copy and give to Antigravity. They are not built-in commands. Results depend on your prompt and examples. A finished reel on the first try is not guaranteed. All four tools are free, but edge-tts uses Microsoft's online voice service, so it can be rate limited or stop working. Antigravity's free plan has usage limits. See the current plan at <a href="https://antigravity.google/pricing" target="_blank" rel="noopener">antigravity.google/pricing</a>.</p>
+</section>
+
+<div class="step">
+  <div class="dot">1</div>
+  <div class="body">
+    <h4>Set up the workspace</h4>
+    <p>Create a folder named Viral-Reel-Studio with three subfolders, and open it in Antigravity as a workspace: raw-footage/ (your raw clips), style-reference/ (reels whose style you like), export/ (finished reels).</p>
+    <div class="prompt">
+        <div class="bar"><span class="t">🗂️ Folder structure — copy &amp; paste</span><button class="copybtn" data-copy="reel-folders-en">Copy</button></div>
+        <pre id="prompt-reel-folders-en" dir="ltr">Viral-Reel-Studio/
+raw-footage/ (your raw clips)
+style-reference/ (reels whose style you like)
+export/ (finished reels)</pre>
+      </div>
+  </div>
+</div>
+
+<div class="step">
+  <div class="dot">2</div>
+  <div class="body">
+    <h4>Install the four tools</h4>
+    <ul>
+      <li><b>HyperFrames</b>: motion graphics from HTML to MP4. Apache-2.0. <a href="https://hyperframes.heygen.com" target="_blank" rel="noopener">hyperframes.heygen.com</a></li>
+      <li><b>FFmpeg</b>: cut, merge, export. <a href="https://ffmpeg.org" target="_blank" rel="noopener">ffmpeg.org</a></li>
+      <li><b>Whisper</b>: captions from audio. MIT. <a href="https://github.com/openai/whisper" target="_blank" rel="noopener">github.com/openai/whisper</a></li>
+      <li><b>edge-tts</b>: voiceover, a Python library. <a href="https://github.com/rany2/edge-tts" target="_blank" rel="noopener">github.com/rany2/edge-tts</a></li>
+    </ul>
+    <p>Send Antigravity this prompt:</p>
+    <div class="prompt">
+        <div class="bar"><span class="t">⚙️ Tools setup prompt — copy &amp; paste</span><button class="copybtn" data-copy="reel-install-en">Copy</button></div>
+        <pre id="prompt-reel-install-en" dir="ltr">Inside this workspace, set up a local video engine for making vertical reels. Install and verify: HyperFrames, FFmpeg, Whisper (captions) and edge-tts (voiceover). Follow each tool's official documentation for the install steps, do not guess commands. After each install, run a tiny test and show me the result. If something fails, stop and tell me what failed.</pre>
+      </div>
+    <p>If everything installs, it shows you a small test result for each tool.</p>
+  </div>
+</div>
+
+<div class="step">
+  <div class="dot">3</div>
+  <div class="body">
+    <h4>Teach it your style</h4>
+    <p>Put 2 or 3 reels in style-reference/ (ideally your own, or ones you have permission to use as a reference). Send the style prompt:</p>
+    <div class="prompt">
+        <div class="bar"><span class="t">🎨 Style analysis prompt — copy &amp; paste</span><button class="copybtn" data-copy="reel-style-en">Copy</button></div>
+        <pre id="prompt-reel-style-en" dir="ltr">Look at the reels in style-reference/. Describe their editing style: transition types, text animation, pacing, caption look and sound design. Write it as a short style-guide.md in the workspace root, with concrete values (durations, fonts, colors). I will apply this guide to every new reel.</pre>
+      </div>
+    <p>Review and edit the style-guide.md it writes before you rely on it.</p>
+  </div>
+</div>
+
+<div class="step">
+  <div class="dot">4</div>
+  <div class="body">
+    <h4>Generate the reel</h4>
+    <p>Replace [YOUR TOPIC] in this prompt and send it:</p>
+    <div class="prompt">
+        <div class="bar"><span class="t">🎬 Reel generation prompt — copy &amp; paste</span><button class="copybtn" data-copy="reel-gen-en">Copy</button></div>
+        <pre id="prompt-reel-gen-en" dir="ltr">Make a 30-second vertical (1080x1920) reel about: [YOUR TOPIC]. Use style-guide.md. Write the voiceover script first and show it to me. After I approve: generate the voice with edge-tts, captions with Whisper, motion graphics with HyperFrames, assemble with FFmpeg, and save the result to export/. Show me a preview frame sheet before the final render.</pre>
+      </div>
+    <p>You approve the script and a preview frame sheet before the final render, which saves time.</p>
+  </div>
+</div>
+
+<section>
+  <h3>Tips:</h3>
+  <p>Start with a 15-second test reel. If you dislike the Arabic voice in edge-tts, try another voice. If the service stops, record your own voice and let Whisper and HyperFrames do the rest. Check Arabic captions word by word, automatic transcription makes mistakes.</p>
+  <p>Rayvo Tech. Tools and licenses are from the official sources linked in the Arabic part. This guide is our own wording.</p>
+</section>
+
+{{SEG:minifoot_en}}

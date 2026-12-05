@@ -1,0 +1,80 @@
+<div class="backrow"><a href="/guides/">→ كل الشروحات</a></div>
+
+<div class="page-head">
+  <h1>إزاي تعمل ريلز بـ Antigravity في 4 خطوات</h1>
+  <p class="lead2">دليل Rayvo Tech · طريقة شرح بكلامنا، مش ملف حد تاني · آخر مراجعة للأدوات: 5 ديسمبر 2026</p>
+  <p class="lead2">شرح عملي مستقل: الريل هنا بيتبني بالكود على جهازك — مش برومبت فيديو مولّد.</p>
+</div>
+
+<section>
+  <h3>قبل ما تبدأ، اقرا دي:</h3>
+  <p>الأوامر اللي تحت <b>برومبتات ليك تنسخها</b> وتديها لـAntigravity، مش أوامر جاهزة جوه البرنامج. النتيجة بتفرق حسب البرومبت والأمثلة اللي بتحطها. مفيش ضمان إن الريل تطلع جاهزة من أول مرة. الأدوات الأربعة مجانية، بس edge-tts بتستخدم خدمة الصوت الأونلاين بتاعة مايكروسوفت، فممكن تتحدد أو تقف. الخطة المجانية في Antigravity ليها حدود استخدام، شوف الخطة الحالية على <a href="https://antigravity.google/pricing" target="_blank" rel="noopener">antigravity.google/pricing</a>.</p>
+</section>
+
+<div class="step">
+  <div class="dot">١</div>
+  <div class="body">
+    <h4>جهّز الـWorkspace</h4>
+    <p>اعمل فولدر اسمه Viral-Reel-Studio وجواه تلات فولدرات، وافتحه في Antigravity كـWorkspace:</p>
+    <div class="prompt">
+        <div class="bar"><span class="t">🗂️ تركيب الفولدرات — انسخ والصق</span><button class="copybtn" data-copy="reel-folders">انسخ</button></div>
+        <pre id="prompt-reel-folders" dir="ltr">Viral-Reel-Studio/
+raw-footage/ (لقطاتك الخام)
+style-reference/ (ريلز عجباك تقلّد ستايلها)
+export/ (الريلز الجاهزة)</pre>
+      </div>
+  </div>
+</div>
+
+<div class="step">
+  <div class="dot">٢</div>
+  <div class="body">
+    <h4>نزّل الأدوات الأربعة</h4>
+    <ul>
+      <li><b>HyperFrames</b> (موشن جرافيك من HTML إلى MP4) · Apache-2.0 · <a href="https://hyperframes.heygen.com" target="_blank" rel="noopener">hyperframes.heygen.com</a></li>
+      <li><b>FFmpeg</b> (قطع ودمج وتصدير) · <a href="https://ffmpeg.org" target="_blank" rel="noopener">ffmpeg.org</a></li>
+      <li><b>Whisper</b> (كابشن من الصوت) · MIT · <a href="https://github.com/openai/whisper" target="_blank" rel="noopener">github.com/openai/whisper</a></li>
+      <li><b>edge-tts</b> (تعليق صوتي، مكتبة بايثون) · <a href="https://github.com/rany2/edge-tts" target="_blank" rel="noopener">github.com/rany2/edge-tts</a></li>
+    </ul>
+    <p>ابعت لـAntigravity البرومبت ده:</p>
+    <div class="prompt">
+        <div class="bar"><span class="t">⚙️ برومبت تنصيب الأدوات — انسخ والصق</span><button class="copybtn" data-copy="reel-install">انسخ</button></div>
+        <pre id="prompt-reel-install" dir="ltr">Inside this workspace, set up a local video engine for making vertical reels. Install and verify: HyperFrames, FFmpeg, Whisper (captions) and edge-tts (voiceover). Follow each tool's official documentation for the install steps, do not guess commands. After each install, run a tiny test and show me the result. If something fails, stop and tell me what failed.</pre>
+      </div>
+    <p>لو اتنصّب كل حاجة، هيعرض لك نتيجة اختبار صغير لكل أداة.</p>
+  </div>
+</div>
+
+<div class="step">
+  <div class="dot">٣</div>
+  <div class="body">
+    <h4>علّمه ستايلك</h4>
+    <p>حط 2 أو 3 ريلز عجباك في style-reference/ (يفضل ريلز بتاعتك أو عندك إذن تستخدمها كمرجع). وابعت:</p>
+    <div class="prompt">
+        <div class="bar"><span class="t">🎨 برومبت تحليل الستايل — انسخ والصق</span><button class="copybtn" data-copy="reel-style">انسخ</button></div>
+        <pre id="prompt-reel-style" dir="ltr">Look at the reels in style-reference/. Describe their editing style: transition types, text animation, pacing, caption look and sound design. Write it as a short style-guide.md in the workspace root, with concrete values (durations, fonts, colors). I will apply this guide to every new reel.</pre>
+      </div>
+    <p>راجع ملف الستايل بنفسك وعدّله قبل ما تعتمد عليه.</p>
+  </div>
+</div>
+
+<div class="step">
+  <div class="dot">٤</div>
+  <div class="body">
+    <h4>اطلع الريل</h4>
+    <p>اكتب الموضوع أو حط الصوت، وابعت:</p>
+    <div class="prompt">
+        <div class="bar"><span class="t">🎬 برومبت توليد الريل — انسخ والصق</span><button class="copybtn" data-copy="reel-gen">انسخ</button></div>
+        <pre id="prompt-reel-gen" dir="ltr">Make a 30-second vertical (1080x1920) reel about: [YOUR TOPIC]. Use style-guide.md. Write the voiceover script first and show it to me. After I approve: generate the voice with edge-tts, captions with Whisper, motion graphics with HyperFrames, assemble with FFmpeg, and save the result to export/. Show me a preview frame sheet before the final render.</pre>
+      </div>
+    <p>كده إنت بتراجع السكريبت وصورة معاينة قبل الريندر النهائي، ودي أأمن طريقة تتجنب بيها تضيّع وقت.</p>
+  </div>
+</div>
+
+<section>
+  <h3>نصايح:</h3>
+  <p>ابدأ بريل قصيرة 15 ثانية تجرّب بيها الأدوات. لو الصوت العربي مش عاجبك في edge-tts جرّب صوت تاني. ولو الخدمة وقفت، سجّل صوتك بنفسك وسيب الباقي لـWhisper وHyperFrames. وراجع الكابشن العربي كلمة كلمة، التفريغ الآلي بيغلط.</p>
+  <p>Rayvo Tech · الأدوات والتراخيص من مصادرها الرسمية المذكورة، ومراجعة 5 ديسمبر 2026. الدليل ده صيغتنا، وليس ملف أي ريل تاني.</p>
+</section>
+
+{{SEG:minifoot_ar}}
