@@ -1,1 +1,16 @@
 {{SCRIPT1}}
+<script>
+(function(){
+  document.querySelectorAll("[data-gtabs]").forEach(function(box){
+    var wrap = box.parentElement;
+    var cards = wrap.querySelectorAll(".lcard[data-gcat]");
+    box.querySelectorAll("[data-gf]").forEach(function(btn){
+      btn.addEventListener("click", function(){
+        box.querySelectorAll("[data-gf]").forEach(function(b){ b.classList.toggle("active", b === btn); });
+        var f = btn.getAttribute("data-gf");
+        cards.forEach(function(c){ c.classList.toggle("ghide", f !== "all" && c.getAttribute("data-gcat") !== f); });
+      });
+    });
+  });
+})();
+</script>

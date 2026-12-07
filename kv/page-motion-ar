@@ -1,0 +1,95 @@
+<div class="backrow"><a href="/guides/">→ كل الشروحات</a></div>
+
+<div class="page-head">
+  <h1>موشن جرافيك بـ Gemini — ١١ مهارة مجانية</h1>
+  <p class="lead2">دليل Rayvo Tech · شرحنا للحزمة اللي اتعرضت في ريل «موشن» · آخر مراجعة: 7 ديسمبر 2026</p>
+  <p class="lead2">شرح عملي مستقل: ١١ مهارة مفتوحة المصدر من ٤ مستودعات رسمية، بتتثبت على Gemini وتطلع فيديوهات موشن جرافيك وريلز كاملة من برومبت واحد.</p>
+</div>
+
+<section>
+  <h3>الفكرة:</h3>
+  <p>حزمة من 11 مهارة (Skills) مجانية ومفتوحة المصدر بتتثبت على Gemini فتخليه ينتج فيديوهات موشن جرافيك وريلز كاملة — بالصوت والترجمة المتزامنة — من برومبت واحد، من غير برامج مدفوعة ولا أجهزة رندر غالية.</p>
+</section>
+
+<section>
+  <h3>الحركة والأنيميشن — GSAP</h3>
+  <p>من مستودع <a href="https://github.com/greensock/gsap-skills" target="_blank" rel="noopener">greensock/gsap-skills</a>:</p>
+  <ul>
+    <li><b>gsap-core</b>: أساسيات الحركة والـ Easing والأنيميشن الناعم</li>
+    <li><b>gsap-timeline</b>: تنسيق المشاهد وتتابعها على خط زمني</li>
+    <li><b>gsap-scrolltrigger</b>: ربط الحركة بالتمرير والمشاهد التفاعلية</li>
+  </ul>
+</section>
+
+<section>
+  <h3>إنتاج الفيديو والترجمة — Remotion</h3>
+  <p>من مستودع <a href="https://github.com/remotion-dev/skills" target="_blank" rel="noopener">remotion-dev/skills</a>:</p>
+  <ul>
+    <li><b>remotion-best-practices</b>: قواعد بناء فيديوهات احترافية</li>
+    <li><b>remotion-render</b>: التصدير والرندر بأعلى جودة</li>
+    <li><b>remotion-captions</b>: الترجمة المتزامنة والكابشن المتحرك</li>
+  </ul>
+</section>
+
+<section>
+  <h3>الموشن جرافيك والتجميع — DemoForge &amp; HyperFrames</h3>
+  <p>من مستودعي <a href="https://github.com/itsskofficial/demoforge" target="_blank" rel="noopener">itsskofficial/demoforge</a> و<a href="https://github.com/heygen-com/hyperframes" target="_blank" rel="noopener">heygen-com/hyperframes</a>:</p>
+  <ul>
+    <li><b>motion-graphics</b> (itsskofficial/demoforge): تصميم المشاهد والعدادات والكروت وتوقيت الحركة مع الصوت</li>
+    <li><b>video-assembly</b> (itsskofficial/demoforge): تجميع المشاهد ومزامنة الصورة مع التعليق الصوتي والـ Timecodes</li>
+    <li><b>hyperframes</b> (heygen-com/hyperframes): تحويل المشاهد المصممة لفيديو كامل — ريل طولي أو مقاس عرضي</li>
+  </ul>
+</section>
+
+<section>
+  <h3>الجودة والأداء — Animation Polish</h3>
+  <p>من مستودع <a href="https://github.com/emilkowalski/skills" target="_blank" rel="noopener">emilkowalski/skills</a>:</p>
+  <ul>
+    <li><b>improve-animations</b>: مراجعة جودة الحركة واقتراح تحسينات احترافية</li>
+    <li><b>animation-performance</b>: سلاسة الحركة ومنع التقطيع وهبوط الفريمات</li>
+  </ul>
+</section>
+
+<section>
+  <h3>خطوات التثبيت (دقيقتين):</h3>
+</section>
+
+<div class="step">
+  <div class="dot">١</div>
+  <div class="body">
+    <h4>ارفع الحزمة على Gemini</h4>
+    <p>افتح Gemini وارفع ملفات الحزمة (أو كل مجلد مهارة من قائمة الـ Skills) وقوله: «سطّب المهارات دي».</p>
+  </div>
+</div>
+
+<div class="step">
+  <div class="dot">٢</div>
+  <div class="body">
+    <h4>جرّب البرومبت الجاهز</h4>
+    <p>بعد التفعيل جرّب البرومبت الجاهز تحت.</p>
+  </div>
+</div>
+
+<div class="step">
+  <div class="dot">٣</div>
+  <div class="body">
+    <h4>عدّل من الشات</h4>
+    <p>أي تعديل بعد كده (الخط، الألوان، الإضاءة، الإيقاع) اطلبه في الشات وهيتنفذ فورًا.</p>
+  </div>
+</div>
+
+<section>
+  <h3>برومبت البداية الجاهز:</h3>
+  <div class="prompt">
+        <div class="bar"><span class="t">🎬 برومبت البداية — انسخ والصق</span><button class="copybtn" data-copy="motion-start">انسخ</button></div>
+        <pre id="prompt-motion-start">اعمل فيديو موشن جرافيك ريل طولي 9:16 مدته 30 ثانية عن [فكرتك]، بتعليق صوتي مصري، وترجمة متزامنة، وإضاءة سينمائية بدون جريد.</pre>
+      </div>
+  <p>بدّل [فكرتك] بموضوع الفيديو بتاعك، وسيب الباقي على الحزمة.</p>
+</section>
+
+<section>
+  <h3>ملحوظة:</h3>
+  <p>Rayvo Tech · المهارات الـ١١ من مستودعاتها الرسمية المذكورة فوق، ومراجعة 7 ديسمبر 2026. الشرح ده صيغتنا.</p>
+</section>
+
+{{SEG:minifoot_ar}}

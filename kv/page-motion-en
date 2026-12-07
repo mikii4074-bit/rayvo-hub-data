@@ -1,0 +1,95 @@
+<div class="backrow"><a href="/guides/?lang=en">← All guides</a></div>
+
+<div class="page-head">
+  <h1>Motion graphics with Gemini — 11 free skills</h1>
+  <p class="lead2">Rayvo Tech guide · our walkthrough of the pack featured in the "Motion" reel · Last checked: December 7, 2026</p>
+  <p class="lead2">A standalone hands-on tutorial: 11 open-source skills from 4 official repositories that install on Gemini and produce complete motion-graphics videos from a single prompt.</p>
+</div>
+
+<section>
+  <h3>The idea:</h3>
+  <p>A pack of 11 free, open-source skills (Skills) that install on Gemini and make it produce complete motion-graphics videos and reels — with voiceover and synced captions — from a single prompt, with no paid software and no expensive render machines.</p>
+</section>
+
+<section>
+  <h3>Movement &amp; animation — GSAP</h3>
+  <p>From the <a href="https://github.com/greensock/gsap-skills" target="_blank" rel="noopener">greensock/gsap-skills</a> repository:</p>
+  <ul>
+    <li><b>gsap-core</b>: movement fundamentals, easing and smooth animation</li>
+    <li><b>gsap-timeline</b>: arranging scenes and their sequence on a timeline</li>
+    <li><b>gsap-scrolltrigger</b>: tying motion to scrolling and interactive scenes</li>
+  </ul>
+</section>
+
+<section>
+  <h3>Video production &amp; captions — Remotion</h3>
+  <p>From the <a href="https://github.com/remotion-dev/skills" target="_blank" rel="noopener">remotion-dev/skills</a> repository:</p>
+  <ul>
+    <li><b>remotion-best-practices</b>: rules for building professional videos</li>
+    <li><b>remotion-render</b>: export and rendering at the highest quality</li>
+    <li><b>remotion-captions</b>: synced subtitles and animated captions</li>
+  </ul>
+</section>
+
+<section>
+  <h3>Motion graphics &amp; assembly — DemoForge &amp; HyperFrames</h3>
+  <p>From the <a href="https://github.com/itsskofficial/demoforge" target="_blank" rel="noopener">itsskofficial/demoforge</a> and <a href="https://github.com/heygen-com/hyperframes" target="_blank" rel="noopener">heygen-com/hyperframes</a> repositories:</p>
+  <ul>
+    <li><b>motion-graphics</b> (itsskofficial/demoforge): designing scenes, counters and cards, and timing motion with the audio</li>
+    <li><b>video-assembly</b> (itsskofficial/demoforge): assembling scenes and syncing the picture with the voiceover and the timecodes</li>
+    <li><b>hyperframes</b> (heygen-com/hyperframes): turning designed scenes into a complete video — a vertical reel or a wide format</li>
+  </ul>
+</section>
+
+<section>
+  <h3>Quality &amp; performance — Animation Polish</h3>
+  <p>From the <a href="https://github.com/emilkowalski/skills" target="_blank" rel="noopener">emilkowalski/skills</a> repository:</p>
+  <ul>
+    <li><b>improve-animations</b>: reviewing motion quality and suggesting professional improvements</li>
+    <li><b>animation-performance</b>: motion smoothness, and preventing stutter and frame drops</li>
+  </ul>
+</section>
+
+<section>
+  <h3>Install steps (two minutes):</h3>
+</section>
+
+<div class="step">
+  <div class="dot">1</div>
+  <div class="body">
+    <h4>Upload the pack to Gemini</h4>
+    <p>Open Gemini, upload the pack files (or each skill folder from the Skills list) and tell it: "Install these skills".</p>
+  </div>
+</div>
+
+<div class="step">
+  <div class="dot">2</div>
+  <div class="body">
+    <h4>Try the ready prompt</h4>
+    <p>After activation, try the ready-made prompt below.</p>
+  </div>
+</div>
+
+<div class="step">
+  <div class="dot">3</div>
+  <div class="body">
+    <h4>Edit from the chat</h4>
+    <p>Any later edit (font, colors, lighting, pacing) — just ask for it in the chat and it is applied instantly.</p>
+  </div>
+</div>
+
+<section>
+  <h3>The ready starter prompt:</h3>
+  <div class="prompt">
+        <div class="bar"><span class="t">🎬 Starter prompt — copy &amp; paste</span><button class="copybtn" data-copy="motion-start-en">Copy</button></div>
+        <pre id="prompt-motion-start-en" dir="ltr">Make a 30-second vertical 9:16 motion-graphics reel video about [your idea], with an Egyptian Arabic voiceover, synced captions, and cinematic lighting with no grid.</pre>
+      </div>
+  <p>Swap [your idea] with your video topic and leave the rest to the pack.</p>
+</section>
+
+<section>
+  <h3>Note:</h3>
+  <p>Rayvo Tech · The 11 skills are from their official repositories linked above, checked December 7, 2026. This walkthrough is our own wording.</p>
+</section>
+
+{{SEG:minifoot_en}}
