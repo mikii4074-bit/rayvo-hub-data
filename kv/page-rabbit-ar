@@ -1,0 +1,94 @@
+<div class="backrow"><a href="/guides/">→ كل الشروحات</a></div>
+
+<div class="page-head">
+  <h1>اصنع فيديو 3D في Blender من غير ما تلمس Blender — بـ Antigravity وBlender MCP</h1>
+  <p class="lead2">دليل Rayvo Tech · شرح فيديو الأرنب اللي اتبنى واترندر بالكامل بأوامر للذكاء الاصطناعي · آخر مراجعة: 7 ديسمبر 2026</p>
+  <p class="lead2">شرح عملي مستقل: إزاي فيديو أرنب بيجري في مرج أخضر (١٠ ثوانٍ) اتعمل من وصف مكتوب لوكيل ذكاء اصطناعي — الوكيل كتب سكربت بناء المشهد، والمشهد اتبنى واترندر جوه Blender.</p>
+</div>
+
+<section>
+  <h3>الفكرة:</h3>
+  <p>الفيديو اللي شفته في الريل — أرنب بيجري في مرج أخضر، يقف يشم الورد، وبعدين ينطلق — متعملش بإيدينا جوه Blender. إحنا وصفنا المشهد لوكيل <b>Google Antigravity</b>، فالوكيل كتب سكربت بايثون بيبني المشهد كله برمجيًا، وشغّله جوه Blender عن طريق جسر Blender MCP: أرض وممر ترابي إجرائي، عشب وبرسيم وورد بـ Geometry Nodes، شجر وصخور، وموديل أرنب جاهز بريج بيتحرك على الممر (جري ← قعدة وشمّ ← انطلاقة)، وكاميرا متابعة مدارية بتلف حوالين الأرنب. الرندر بـ Cycles على كارت الشاشة: ٢٤٠ فريم، ٢٤ إطار في الثانية، 1920×1080، بإضاءة الساعة الذهبية وعمق ميدان وموشن بلور.</p>
+</section>
+
+<section>
+  <h3>هتاخد إيه من الشرح ده؟</h3>
+  <p><b>جسر Blender MCP</b> — إضافة Blender بتوصّل برنامج Blender بوكيل الذكاء الاصطناعي (Antigravity أو أي عميل MCP) على جهازك، فالوكيل يقدر ينفّذ كود بايثون جوه Blender: يبني مجسمات ومشاهد، يعدّل، ويشغّل رندر — وانت بتوجّهه بالكلام بس. الاتصال محلي بالكامل (127.0.0.1) على جهازك، والكود مفتوح المصدر (GPL-3.0) تقدر تراجعه بنفسك قبل التثبيت.</p>
+</section>
+
+<section>
+  <h3>تحميل جسر Blender MCP:</h3>
+  <p>الملف <b>blender_mcp_bridge-1.0.0.zip</b> — التحميل من صفحة الإصدارات الرسمية على GitHub:</p>
+  <div class="cta"><a class="primary" href="https://github.com/mikii4074-bit/blender-mcp-bridge/releases/download/v1.0.0/blender_mcp_bridge-1.0.0.zip">⬇ حمّل الجسر (v1.0.0)</a><a class="ghost" href="https://github.com/mikii4074-bit/blender-mcp-bridge" target="_blank" rel="noopener">صفحة المشروع على GitHub</a></div>
+  <p>الاتصال محلي فقط — الإضافة مش بتبعت أي بيانات برّه جهازك.</p>
+</section>
+
+<section>
+  <h3>خطوات التشغيل:</h3>
+  <p class="warn">⚠️ <b>تنبيه مهم:</b> برنامج Blender وبرنامج Google Antigravity لازم يكونوا متثبتين على <b>نفس الجهاز</b> — الجسر بيوصّل البرنامجين ببعض على نفس الكمبيوتر، فلو كل واحد على جهاز مختلف الاتصال مش هيشتغل.</p>
+</section>
+
+<div class="step">
+  <div class="dot">١</div>
+  <div class="body">
+    <h4>ثبّت Blender وAntigravity على نفس الجهاز</h4>
+    <p>حمّل <b>Blender</b> (إصدار 5.0 أو أحدث — فيديو الأرنب اتعمل بـ Blender 5.2.3) و<b>Google Antigravity</b> وثبّت البرنامجين على نفس الكمبيوتر.</p>
+  </div>
+</div>
+
+<div class="step">
+  <div class="dot">٢</div>
+  <div class="body">
+    <h4>حمّل ملف الجسر المضغوط</h4>
+    <p>من زرار التحميل اللي فوق، حمّل ملف الجسر المضغوط <b>blender_mcp_bridge-1.0.0.zip</b>.</p>
+  </div>
+</div>
+
+<div class="step">
+  <div class="dot">٣</div>
+  <div class="body">
+    <h4>اسحب الملف وارميه جوه Blender</h4>
+    <p>افتح Blender، واسحب ملف الـzip وارميه جوه نافذة البرنامج — وبكده الجسر هيتثبت جوه Blender على طول.</p>
+  </div>
+</div>
+
+<div class="step">
+  <div class="dot">٤</div>
+  <div class="body">
+    <h4>ارمي نفس الملف في شات Antigravity</h4>
+    <p>اسحب نفس ملف الـzip وارميه في شات Antigravity، وقول للوكيل: <b>«اربط نفسك بـ Blender»</b> — وهو هيظبط الاتصال بين Antigravity وBlender بنفسه.</p>
+  </div>
+</div>
+
+<div class="step">
+  <div class="dot">٥</div>
+  <div class="body">
+    <h4>ادّي Antigravity برومبت المشهد</h4>
+    <p>بعد ما الاتصال يشتغل، انسخ البرومبت الجاهز اللي تحت والصقه في Antigravity — الوكيل هيبني المشهد ويرندر الفريمات بـ Cycles، وبعدين جمّع الفريمات في ملف MP4 واحد (من محرر الفيديو جوه Blender أو بـ FFmpeg) وكده الفيديو جاهز.</p>
+  </div>
+</div>
+
+<section>
+  <h3>برومبت المشهد الجاهز:</h3>
+  <div class="prompt">
+        <div class="bar"><span class="t">🐰 برومبت مشهد الأرنب — انسخ والصق</span><button class="copybtn" data-copy="rabbit-scene">انسخ</button></div>
+        <pre id="prompt-rabbit-scene">ابنِ سكربت بايثون لـ Blender يعمل مشهد ١٠ ثوانٍ (٢٤٠ فريم، ٢٤ إطار في الثانية، Cycles، 1920×1080): مرج أخضر في الساعة الذهبية بأرض إجرائية وممر ترابي متعرّج وGeometry Nodes للعشب والبرسيم والورد البري، مع شجيرات وشوية صخور. استورد موديل أرنب جاهز بريج وحرّكه على الممر: يجري أول ٤ ثوانٍ، وبعدين يقف ويقعد ويشم الورد حوالي ثانيتين ونص، وبعدين ينطلق بأقصى سرعة لآخر المشهد. الكاميرا متابعة مدارية بتلف حوالين الأرنب وهي بتتابعه، مع عمق ميدان وموشن بلور. رندر كل الفريمات PNG.</pre>
+      </div>
+  <p>بدّل تفاصيل المشهد (الحيوان، المكان، الإضاءة، حركة الكاميرا) بفكرتك، وسيب البنية زي ما هي.</p>
+</section>
+
+<section>
+  <h3>الاعتمادات:</h3>
+  <ul>
+    <li>موديل الأرنب: <a href="https://vinish.dev/free-3d-models/" target="_blank" rel="noopener">"Wild Rabbit" by vinish.dev</a> — برخصة CC BY 4.0</li>
+    <li>بناء المشهد والتحكم: Google Antigravity عبر جسر Blender MCP (RAYVO Tech — GPL-3.0)</li>
+    <li>الرندر: Blender — محرك Cycles</li>
+  </ul>
+</section>
+
+<section>
+  <h3>ملحوظة:</h3>
+  <p>Rayvo Tech · الشرح ده صياغتنا وبيوثّق خطوات حقيقية اتنفذت فعلًا في إنتاج فيديو الأرنب، ومراجعة 7 ديسمبر 2026.</p>
+</section>
+
+{{SEG:minifoot_ar}}

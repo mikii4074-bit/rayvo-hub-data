@@ -1,0 +1,94 @@
+<div class="backrow"><a href="/guides/?lang=en">← All guides</a></div>
+
+<div class="page-head">
+  <h1>Make a 3D video in Blender without touching Blender — with Antigravity &amp; Blender MCP</h1>
+  <p class="lead2">Rayvo Tech guide · the walkthrough behind the rabbit video that was built and rendered entirely from AI instructions · Last checked: December 7, 2026</p>
+  <p class="lead2">A standalone hands-on tutorial: how a 10-second video of a rabbit running through a green meadow was made from a written description given to an AI agent — the agent wrote the scene-builder script, and the scene was built and rendered inside Blender.</p>
+</div>
+
+<section>
+  <h3>The idea:</h3>
+  <p>The video you saw in the reel — a rabbit running through a green meadow, stopping to sniff the flowers, then sprinting off — was not hand-made inside Blender. We described the scene to a <b>Google Antigravity</b> agent, and the agent wrote a Python script that builds the whole scene programmatically, then ran it inside Blender through the Blender MCP bridge: procedural terrain and dirt trail, Geometry Nodes grass, clover and wildflowers, trees and rocks, and a ready-made rigged rabbit model animated along the trail (run → sit &amp; sniff → sprint), with an orbiting follow camera circling the rabbit. Rendered with Cycles on the GPU: 240 frames at 24 fps, 1920×1080, with golden-hour lighting, depth of field and motion blur.</p>
+</section>
+
+<section>
+  <h3>What you get from this guide:</h3>
+  <p>The <b>Blender MCP Bridge</b> — a Blender add-on that connects Blender to your AI agent (Antigravity or any MCP client) on your own machine, so the agent can run Python code inside Blender: build models and scenes, edit them, and start renders — while you direct it with plain words. The connection is fully local (127.0.0.1) on your machine, and the code is open source (GPL-3.0), so you can review it yourself before installing.</p>
+</section>
+
+<section>
+  <h3>Download the Blender MCP Bridge:</h3>
+  <p>The file <b>blender_mcp_bridge-1.0.0.zip</b> — download it from the official GitHub releases page:</p>
+  <div class="cta"><a class="primary" href="https://github.com/mikii4074-bit/blender-mcp-bridge/releases/download/v1.0.0/blender_mcp_bridge-1.0.0.zip">⬇ Download the bridge (v1.0.0)</a><a class="ghost" href="https://github.com/mikii4074-bit/blender-mcp-bridge" target="_blank" rel="noopener">Project page on GitHub</a></div>
+  <p>Localhost only — the add-on sends no data outside your machine.</p>
+</section>
+
+<section>
+  <h3>Setup steps:</h3>
+  <p class="warn">⚠️ <b>Important:</b> Blender and Google Antigravity must be installed on the <b>same computer</b> — the bridge connects the two programs on the same machine, so if each one is on a different device, the connection will not work.</p>
+</section>
+
+<div class="step">
+  <div class="dot">1</div>
+  <div class="body">
+    <h4>Install Blender and Antigravity on the same computer</h4>
+    <p>Download <b>Blender</b> (version 5.0 or newer — the rabbit video was made with Blender 5.2.3) and <b>Google Antigravity</b>, and install both programs on the same computer.</p>
+  </div>
+</div>
+
+<div class="step">
+  <div class="dot">2</div>
+  <div class="body">
+    <h4>Download the compressed bridge file</h4>
+    <p>From the download button above, download the compressed bridge file <b>blender_mcp_bridge-1.0.0.zip</b>.</p>
+  </div>
+</div>
+
+<div class="step">
+  <div class="dot">3</div>
+  <div class="body">
+    <h4>Drag &amp; drop the file into Blender</h4>
+    <p>Open Blender and drag the zip file into the program window — the bridge installs inside Blender right away.</p>
+  </div>
+</div>
+
+<div class="step">
+  <div class="dot">4</div>
+  <div class="body">
+    <h4>Drop the same file into the Antigravity chat</h4>
+    <p>Drag the same zip file into the Antigravity chat and tell the agent: <b>"Connect yourself to Blender"</b> — it will set up the connection between Antigravity and Blender by itself.</p>
+  </div>
+</div>
+
+<div class="step">
+  <div class="dot">5</div>
+  <div class="body">
+    <h4>Give Antigravity the scene prompt</h4>
+    <p>Once the connection is live, copy the ready prompt below and paste it into Antigravity — the agent builds the scene and renders the frames with Cycles. Then assemble the frames into a single MP4 (with Blender's Video Sequencer or FFmpeg) and your video is ready.</p>
+  </div>
+</div>
+
+<section>
+  <h3>The ready scene prompt:</h3>
+  <div class="prompt">
+        <div class="bar"><span class="t">🐰 Rabbit scene prompt — copy &amp; paste</span><button class="copybtn" data-copy="rabbit-scene-en">Copy</button></div>
+        <pre id="prompt-rabbit-scene-en" dir="ltr">Write a Blender Python script that builds a 10-second scene (240 frames, 24 fps, Cycles, 1920x1080): a golden-hour green meadow with procedural terrain, a winding dirt trail, and Geometry Nodes grass, clover and wildflowers, plus bushes and a few rocks. Import a ready-made rigged rabbit model and animate it along the trail: running for the first 4 seconds, then stopping to sit and sniff the flowers for about 2.5 seconds, then sprinting to the end of the scene. Use an orbiting follow camera that circles the rabbit while tracking it, with depth of field and motion blur. Render every frame as PNG.</pre>
+      </div>
+  <p>Swap the scene details (animal, place, lighting, camera move) with your own idea and keep the structure as-is.</p>
+</section>
+
+<section>
+  <h3>Credits:</h3>
+  <ul>
+    <li>Rabbit model: <a href="https://vinish.dev/free-3d-models/" target="_blank" rel="noopener">"Wild Rabbit" by vinish.dev</a> — licensed CC BY 4.0</li>
+    <li>Scene building &amp; control: Google Antigravity via the Blender MCP Bridge (RAYVO Tech — GPL-3.0)</li>
+    <li>Rendering: Blender — Cycles engine</li>
+  </ul>
+</section>
+
+<section>
+  <h3>Note:</h3>
+  <p>Rayvo Tech · This walkthrough is our own wording and documents the real steps actually used to produce the rabbit video, checked December 7, 2026.</p>
+</section>
+
+{{SEG:minifoot_en}}
