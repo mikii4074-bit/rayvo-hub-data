@@ -17,6 +17,12 @@
     <span class="l-d">حزمة مهارات مفتوحة المصدر بتتثبت على Gemini فتطلع فيديوهات موشن جرافيك وريلز كاملة — بالصوت والترجمة المتزامنة — من برومبت واحد: GSAP للحركة، وRemotion للإنتاج والترجمة، وDemoForge وHyperFrames للتجميع، ومهارات تلميع للجودة والأداء — مع خطوات التثبيت في دقيقتين وبرومبت بداية جاهز للنسخ.</span>
     <span class="l-go">افتح الشرح <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5"/><path d="M11 18l-6-6 6-6"/></svg></span>
   </a>
+  <a class="lcard rv" data-gcat="tools" href="/guides/motion-prompts/">
+    <span class="l-badge">شرح — برومبتات موشن</span>
+    <span class="l-t">٧ برومبتات موشن — انسخ والصق على Claude أو Gemini</span>
+    <span class="l-d">سبع برومبتات جاهزة للنسخ والتشغيل فورًا، كل واحد يطلع ستايل موشن كامل: تحريك واجهات وأشكال، تايبوجرافي متحرك، شوريل ثلاثي الأبعاد، فيلم إطلاق بستايل آبل، شرح بالرسم والحركة، إعلان فينتدج ذهبي، ولوب واجهات لا نهائي.</span>
+    <span class="l-go">افتح الشرح <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5"/><path d="M11 18l-6-6 6-6"/></svg></span>
+  </a>
   <a class="lcard rv" data-gcat="code" href="/guides/reel/">
     <span class="l-badge">شرح — ريلز بالكود</span>
     <span class="l-t">إزاي تعمل ريلز بـ Antigravity في ٤ خطوات</span>

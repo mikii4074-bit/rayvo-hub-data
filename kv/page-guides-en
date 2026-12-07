@@ -17,6 +17,12 @@
     <span class="l-d">An open-source skills pack that installs on Gemini and produces complete motion-graphics videos and reels — with voiceover and synced captions — from a single prompt: GSAP for motion, Remotion for production and captions, DemoForge &amp; HyperFrames for assembly, and polish skills for quality and performance — with two-minute install steps and a copy-ready starter prompt.</span>
     <span class="l-go">Open the tutorial <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5"/><path d="M11 18l-6-6 6-6"/></svg></span>
   </a>
+  <a class="lcard rv" data-gcat="tools" href="/guides/motion-prompts/?lang=en">
+    <span class="l-badge">Tutorial — Motion prompts</span>
+    <span class="l-t">7 Motion Prompts — Copy &amp; Paste on Claude or Gemini</span>
+    <span class="l-d">Seven copy-ready prompts that run instantly, each producing a complete motion style: UI shape morphing, kinetic typography, a 3D showreel, an Apple-style launch film, a drawn explainer, a golden vintage ad, and an endless UI loop.</span>
+    <span class="l-go">Open the tutorial <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5"/><path d="M11 18l-6-6 6-6"/></svg></span>
+  </a>
   <a class="lcard rv" data-gcat="code" href="/guides/reel/?lang=en">
     <span class="l-badge">Tutorial — Coded reels</span>
     <span class="l-t">How to Make Reels with Antigravity in 4 Steps</span>

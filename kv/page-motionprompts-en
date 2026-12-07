@@ -1,0 +1,75 @@
+<div class="backrow"><a href="/guides/?lang=en">← All guides</a></div>
+
+<div class="page-head">
+  <h1>7 Motion Prompts — Copy &amp; Paste on Claude or Gemini</h1>
+  <p class="lead2">Rayvo Tech guide · 7 copy-ready motion prompts · Last checked: December 7, 2026</p>
+  <p class="lead2">Seven ready prompts that run instantly on Claude or Gemini — each one produces a complete motion-graphics style from a single paste. Copy, paste, and swap the details for your own project.</p>
+</div>
+
+<section>
+  <h3>The idea:</h3>
+  <p>Seven ready prompts to copy and run instantly on Claude or Gemini (after enabling the motion skills, or using HTML/GSAP/Remotion) — each one produces the same style as the video shown in the reel. Every prompt sits in its own card with a copy button.</p>
+</section>
+
+<section>
+  <h3>1 · UI Shape Morph — Smooth UI &amp; shape morphing</h3>
+  <div class="prompt">
+        <div class="bar"><span class="t">🎬 UI Shape Morph</span><button class="copybtn" data-copy="morph-en">Copy</button></div>
+        <pre id="prompt-morph-en" dir="ltr">Create a 10-second 60fps dark-mode motion graphics animation (1080×1920) featuring a frosted Liquid Glass audio UI dashboard with animated vertical equalizer sliders, a glowing toggle switch flipping on, and a live green sine-wave audio visualizer. Morph a glossy liquid-metal blob smoothly across the center using GSAP timelines and custom cubic-bezier easing, with subtle neon lime-green rim lighting and zero layout shifts.</pre>
+      </div>
+</section>
+
+<section>
+  <h3>2 · Kinetic Type Bumper — Eye-catching animated typography</h3>
+  <div class="prompt">
+        <div class="bar"><span class="t">🎬 Kinetic Type Bumper</span><button class="copybtn" data-copy="kinetic-en">Copy</button></div>
+        <pre id="prompt-kinetic-en" dir="ltr">Build an explosive 8-second kinetic typography bumper (1080×1920, 60fps) on a deep obsidian background. Animate bold, high-contrast headlines slamming in with elastic overshoot (easeOutBack), radial magenta-pink speed lines bursting from the center, subtle camera micro-shake on impact, and synchronized word-by-word highlight sweeps. Keep cuts razor-sharp and rhythmically paced for Reels.</pre>
+      </div>
+</section>
+
+<section>
+  <h3>3 · 3D Motion Showreel — A 3D showreel in 10 seconds</h3>
+  <div class="prompt">
+        <div class="bar"><span class="t">🎬 3D Motion Showreel</span><button class="copybtn" data-copy="showreel-en">Copy</button></div>
+        <pre id="prompt-showreel-en" dir="ltr">Design a 10-second 3D motion graphics showreel intro on a pitch-black studio canvas. Center a rotating metallic mechanical camera aperture surrounded by three orbiting luminous glass rings (cyan, gold, and violet) with depth-of-field bokeh particles, sweeping specular reflections, and a smooth push-in camera zoom leading into a bold glowing title reveal.</pre>
+      </div>
+</section>
+
+<section>
+  <h3>4 · Photo App Film — An Apple-style launch film</h3>
+  <div class="prompt">
+        <div class="bar"><span class="t">🎬 Photo App Film</span><button class="copybtn" data-copy="photoapp-en">Copy</button></div>
+        <pre id="prompt-photoapp-en" dir="ltr">Create a 15-second Apple-style commercial product launch animation for a mobile photo app. Float a sleek dark-titanium frameless smartphone at a dynamic perspective angle with a molten gold light ribbon orbiting around it, dramatic warm rim lighting, soft depth shadows, and minimalist typography fading up smoothly with power3.out easing.</pre>
+      </div>
+</section>
+
+<section>
+  <h3>5 · Recipe Explainer — Explain any steps with drawing &amp; motion</h3>
+  <div class="prompt">
+        <div class="bar"><span class="t">🎬 Recipe Explainer</span><button class="copybtn" data-copy="recipe-en">Copy</button></div>
+        <pre id="prompt-recipe-en" dir="ltr">Build a 15-second visual step-by-step explainer animation with warm editorial studio lighting. Animate clean stylized vector illustrations (such as a glass pitcher pouring glowing liquid into a cup) paired with numbered step badges, smooth stroke-draw reveals, and synchronized subtitle highlights that guide the viewer effortlessly through each step.</pre>
+      </div>
+</section>
+
+<section>
+  <h3>6 · Engraving Style Ad — A golden vintage ad with a modern touch</h3>
+  <div class="prompt">
+        <div class="bar"><span class="t">🎬 Engraving Style Ad</span><button class="copybtn" data-copy="engraving-en">Copy</button></div>
+        <pre id="prompt-engraving-en" dir="ltr">Design a 12-second luxury vintage-meets-modern advertisement on a rich dark charcoal backdrop. Feature an ornate antique brushed-gold emblem sculpted in fine relief with slow parallax depth, floating golden dust motes, a sweeping diagonal metallic shimmer glare across the crest, and refined serif + Arabic typography revealing smoothly below.</pre>
+      </div>
+</section>
+
+<section>
+  <h3>7 · White Ball UI Loop — An endless loop &amp; smooth UI motion</h3>
+  <div class="prompt">
+        <div class="bar"><span class="t">🎬 White Ball UI Loop</span><button class="copybtn" data-copy="whiteloop-en">Copy</button></div>
+        <pre id="prompt-whiteloop-en" dir="ltr">Create a seamless 6-second infinite loop animation (1080×1920, 60fps) showing an isometric matte-black mechanical keyboard grid with soft cyan and violet underglow. Animate a luminous pearl-white 3D sphere gliding continuously along a glowing neon-green figure-eight light ribbon above the keys, triggering subtle key-press glow ripples as it passes.</pre>
+      </div>
+</section>
+
+<section>
+  <h3>Note:</h3>
+  <p>Rayvo Tech · These 7 prompts are our own wording, checked December 7, 2026. Copy them as-is and swap the details with your own project.</p>
+</section>
+
+{{SEG:minifoot_en}}

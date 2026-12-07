@@ -1,0 +1,75 @@
+<div class="backrow"><a href="/guides/">→ كل الشروحات</a></div>
+
+<div class="page-head">
+  <h1>٧ برومبتات موشن — انسخ والصق على Claude أو Gemini</h1>
+  <p class="lead2">دليل Rayvo Tech · ٧ برومبتات موشن جاهزة للنسخ والتشغيل · آخر مراجعة: 7 ديسمبر 2026</p>
+  <p class="lead2">سبع برومبتات جاهزة تشتغل فورًا على Claude أو Gemini، كل واحد يطلع ستايل موشن جرافيك كامل من لصقة واحدة — انسخ، الصق، وبدّل التفاصيل على مشروعك.</p>
+</div>
+
+<section>
+  <h3>الفكرة:</h3>
+  <p>سبع برومبتات جاهزة للنسخ والتشغيل فورًا على Claude أو Gemini (بعد تفعيل مهارات الموشن أو باستخدام HTML/GSAP/Remotion)، كل واحد يطلع نفس ستايل الفيديو المعروض في الريل. كل برومبت في كارت مستقل بزر نسخ.</p>
+</section>
+
+<section>
+  <h3>١ · UI Shape Morph — تحريك الواجهات والأشكال بسلاسة</h3>
+  <div class="prompt">
+        <div class="bar"><span class="t">🎬 UI Shape Morph</span><button class="copybtn" data-copy="morph">انسخ</button></div>
+        <pre id="prompt-morph" dir="ltr">Create a 10-second 60fps dark-mode motion graphics animation (1080×1920) featuring a frosted Liquid Glass audio UI dashboard with animated vertical equalizer sliders, a glowing toggle switch flipping on, and a live green sine-wave audio visualizer. Morph a glossy liquid-metal blob smoothly across the center using GSAP timelines and custom cubic-bezier easing, with subtle neon lime-green rim lighting and zero layout shifts.</pre>
+      </div>
+</section>
+
+<section>
+  <h3>٢ · Kinetic Type Bumper — تايبوجرافي متحرك يخطف الانتباه</h3>
+  <div class="prompt">
+        <div class="bar"><span class="t">🎬 Kinetic Type Bumper</span><button class="copybtn" data-copy="kinetic">انسخ</button></div>
+        <pre id="prompt-kinetic" dir="ltr">Build an explosive 8-second kinetic typography bumper (1080×1920, 60fps) on a deep obsidian background. Animate bold, high-contrast headlines slamming in with elastic overshoot (easeOutBack), radial magenta-pink speed lines bursting from the center, subtle camera micro-shake on impact, and synchronized word-by-word highlight sweeps. Keep cuts razor-sharp and rhythmically paced for Reels.</pre>
+      </div>
+</section>
+
+<section>
+  <h3>٣ · 3D Motion Showreel — شوريل ثلاثي الأبعاد في 10 ثواني</h3>
+  <div class="prompt">
+        <div class="bar"><span class="t">🎬 3D Motion Showreel</span><button class="copybtn" data-copy="showreel">انسخ</button></div>
+        <pre id="prompt-showreel" dir="ltr">Design a 10-second 3D motion graphics showreel intro on a pitch-black studio canvas. Center a rotating metallic mechanical camera aperture surrounded by three orbiting luminous glass rings (cyan, gold, and violet) with depth-of-field bokeh particles, sweeping specular reflections, and a smooth push-in camera zoom leading into a bold glowing title reveal.</pre>
+      </div>
+</section>
+
+<section>
+  <h3>٤ · Photo App Film — فيلم إطلاق بستايل آبل</h3>
+  <div class="prompt">
+        <div class="bar"><span class="t">🎬 Photo App Film</span><button class="copybtn" data-copy="photoapp">انسخ</button></div>
+        <pre id="prompt-photoapp" dir="ltr">Create a 15-second Apple-style commercial product launch animation for a mobile photo app. Float a sleek dark-titanium frameless smartphone at a dynamic perspective angle with a molten gold light ribbon orbiting around it, dramatic warm rim lighting, soft depth shadows, and minimalist typography fading up smoothly with power3.out easing.</pre>
+      </div>
+</section>
+
+<section>
+  <h3>٥ · Recipe Explainer — شرح أي خطوات بالرسم والحركة</h3>
+  <div class="prompt">
+        <div class="bar"><span class="t">🎬 Recipe Explainer</span><button class="copybtn" data-copy="recipe">انسخ</button></div>
+        <pre id="prompt-recipe" dir="ltr">Build a 15-second visual step-by-step explainer animation with warm editorial studio lighting. Animate clean stylized vector illustrations (such as a glass pitcher pouring glowing liquid into a cup) paired with numbered step badges, smooth stroke-draw reveals, and synchronized subtitle highlights that guide the viewer effortlessly through each step.</pre>
+      </div>
+</section>
+
+<section>
+  <h3>٦ · Engraving Style Ad — إعلان فينتدج ذهبي بلمسة عصرية</h3>
+  <div class="prompt">
+        <div class="bar"><span class="t">🎬 Engraving Style Ad</span><button class="copybtn" data-copy="engraving">انسخ</button></div>
+        <pre id="prompt-engraving" dir="ltr">Design a 12-second luxury vintage-meets-modern advertisement on a rich dark charcoal backdrop. Feature an ornate antique brushed-gold emblem sculpted in fine relief with slow parallax depth, floating golden dust motes, a sweeping diagonal metallic shimmer glare across the crest, and refined serif + Arabic typography revealing smoothly below.</pre>
+      </div>
+</section>
+
+<section>
+  <h3>٧ · White Ball UI Loop — لوب لا نهائي وحركة ناعمة للواجهات</h3>
+  <div class="prompt">
+        <div class="bar"><span class="t">🎬 White Ball UI Loop</span><button class="copybtn" data-copy="whiteloop">انسخ</button></div>
+        <pre id="prompt-whiteloop" dir="ltr">Create a seamless 6-second infinite loop animation (1080×1920, 60fps) showing an isometric matte-black mechanical keyboard grid with soft cyan and violet underglow. Animate a luminous pearl-white 3D sphere gliding continuously along a glowing neon-green figure-eight light ribbon above the keys, triggering subtle key-press glow ripples as it passes.</pre>
+      </div>
+</section>
+
+<section>
+  <h3>ملحوظة:</h3>
+  <p>Rayvo Tech · البرومبتات السبعة دي صياغتنا، ومراجعة 7 ديسمبر 2026. انسخها زي ما هي وبدّل التفاصيل بمشروعك.</p>
+</section>
+
+{{SEG:minifoot_ar}}
