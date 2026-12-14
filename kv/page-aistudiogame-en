@@ -20,7 +20,7 @@
   <div class="dot">1</div>
   <div class="body">
     <h4>Open AI Studio and enter Build mode</h4>
-    <p>Open aistudio.google.com/apps, sign in with your Google account, and pick Web app (the default) — or a native Android app if that is your goal. Nothing to install; it all runs in the browser.</p>
+    <p>Sign in free with your Google account at aistudio.google.com/apps and pick Web app (the default) — or a native Android app if that is your goal. Nothing to install; it all runs in the browser.</p>
   </div>
 </div>
 
@@ -28,7 +28,7 @@
   <div class="dot">2</div>
   <div class="body">
     <h4>Paste one prompt — game or app</h4>
-    <p>Copy one of the two ready prompts below, paste it into the prompt box, and hit Build. The golden rule: describe what the user sees and does, not the code — the more specific the description (screens, controls, data), the closer the result to what you imagined. You can describe your idea in Arabic too; if the result is not accurate, try a clearer English phrasing like these examples.</p>
+    <p>Write your app idea in the prompt box, or copy the game prompt or any of the five ready prompts below, and hit Build. The golden rule: describe what the user sees and does, not the code — the more specific the description (screens, controls, data), the closer the result to what you imagined. You can describe your idea in Arabic too; if the result is not accurate, try a clearer English phrasing like these examples.</p>
   </div>
 </div>
 
@@ -41,26 +41,43 @@
 </section>
 
 <section>
-  <h3>📱 App prompt — ready to copy</h3>
+  <h3>📱 5 ready app prompts — copy &amp; paste</h3>
+  <p>Five well-worded prompts, each building a complete app with a Gemini AI feature inside — copy any one, paste it into the prompt box, and hit Build:</p>
   <div class="prompt">
-        <div class="bar"><span class="t">📱 Expense tracker with Arabic UI</span><button class="copybtn" data-copy="aistudio-app">Copy</button></div>
-        <pre id="prompt-aistudio-app" dir="ltr">Build a clean expense tracker web app with an Arabic RTL interface. The user can add an expense with amount, category (food, transport, bills, shopping, other), note, and date. Show a dashboard with the total spent this month, a simple bar chart per category, and a list of recent expenses with delete buttons. Save everything in localStorage so the data survives refresh. Use a modern dark design with gold accents and big readable numbers, and make it fully responsive for mobile.</pre>
+        <div class="bar"><span class="t">💰 Expense & budget tracker with a smart AI coach</span><button class="copybtn" data-copy="aistudio-app1">Copy</button></div>
+        <pre id="prompt-aistudio-app1" dir="ltr">Build a sleek dark-mode personal finance and expense tracker web app (mobile-first design). Users can add income and expenses by category, see monthly charts and remaining budget, and click an "AI Financial Coach" button powered by Gemini that analyzes their spending habits and gives 3 practical money-saving tips in Arabic or English.</pre>
+      </div>
+  <div class="prompt">
+        <div class="bar"><span class="t">🎓 Study & flashcards app + AI quizzes</span><button class="copybtn" data-copy="aistudio-app2">Copy</button></div>
+        <pre id="prompt-aistudio-app2" dir="ltr">Build an interactive study and flashcard app with a clean modern UI. Let users paste any lesson notes or topic, and use Gemini AI to automatically generate 10 interactive flip flashcards, a 5-question multiple-choice quiz with instant scoring, and a simplified summary. Include a progress bar and study streak counter.</pre>
+      </div>
+  <div class="prompt">
+        <div class="bar"><span class="t">⏱️ Daily habits & Pomodoro focus timer with an AI coach</span><button class="copybtn" data-copy="aistudio-app3">Copy</button></div>
+        <pre id="prompt-aistudio-app3" dir="ltr">Build a minimalist dark glass habit tracker and Pomodoro focus timer app optimized for mobile screens. Include daily habit check-ins with streak fire badges, a customizable 25/5 focus timer with completion sound, weekly analytics, and a built-in Gemini AI productivity coach that suggests a realistic daily schedule based on the user's tasks.</pre>
+      </div>
+  <div class="prompt">
+        <div class="bar"><span class="t">🎬 Reels ideas & script writer for content creators</span><button class="copybtn" data-copy="aistudio-app4">Copy</button></div>
+        <pre id="prompt-aistudio-app4" dir="ltr">Build a modern short-form video script studio for Instagram Reels and TikTok creators. Users enter their niche, topic, and target audience, and Gemini AI generates 3 viral hooks, a 45-second punchy script, visual scene suggestions, and a Comment-to-DM call-to-action. Include copy buttons and a saved scripts library.</pre>
+      </div>
+  <div class="prompt">
+        <div class="bar"><span class="t">🧾 Freelance invoice & client dashboard</span><button class="copybtn" data-copy="aistudio-app5">Copy</button></div>
+        <pre id="prompt-aistudio-app5" dir="ltr">Build a clean freelance client and invoice manager web app. Let users add clients, track project statuses (Pending, In Progress, Paid), create itemized invoices with automatic totals and tax calculation, export or print clean invoices, and use Gemini AI to draft professional payment reminder emails in one click.</pre>
       </div>
 </section>
 
 <div class="step">
   <div class="dot">3</div>
   <div class="body">
-    <h4>Try the preview and refine in chat</h4>
-    <p>Your game or app appears running in a live preview next to the chat. Play with it yourself, then ask for changes in plain words: "make it faster", "change the colors to gold", "add levels", "make the buttons bigger for mobile". Annotation mode lets you mark part of the screen and describe its change, and the Code tab shows the generated files if you want to edit them yourself.</p>
+    <h4>Try it in the emulator and refine in chat</h4>
+    <p>An internal emulator (Live Preview) appears where you can try the app, interact with it, and test it at mobile and desktop sizes before publishing. Want to change a color, add a page, or add a Gemini AI feature inside the app? Write the change in chat and it applies immediately: "make it faster", "change the colors to gold", "add levels", "make the buttons bigger for mobile". Annotation mode lets you mark part of the screen and describe its change, and the Code tab shows the generated files if you want to edit them yourself.</p>
   </div>
 </div>
 
 <div class="step">
   <div class="dot">4</div>
   <div class="body">
-    <h4>Publish it, or take the code and keep building</h4>
-    <p>When you like it, you have three ways out: <b>Publish</b> puts it on Cloud Run with a public link (per Google, your first two apps are free with no card needed), <b>GitHub sync</b> saves the project to a repository you can keep building on, or a <b>ZIP download</b> of the full code to host anywhere.</p>
+    <h4>Publish with Share / Deploy, or take the code and keep building</h4>
+    <p>When you like it, hit Share / Deploy to share it with a working link. You have three ways out: <b>Publish</b> puts it on Cloud Run with a public link (per Google, your first two apps are free with no card needed), <b>GitHub sync</b> saves the project to a repository you can keep building on, or a <b>ZIP download</b> of the full code to host anywhere.</p>
   </div>
 </div>
 

@@ -20,7 +20,7 @@
   <div class="dot">١</div>
   <div class="body">
     <h4>افتح <bdi>AI Studio</bdi> وادخل وضع <bdi>Build</bdi></h4>
-    <p>افتح <span dir="ltr">aistudio.google.com/apps</span> وسجّل بحساب جوجل بتاعك، واختار <bdi>Web app</bdi> (هو الافتراضي) — أو تطبيق أندرويد لو ده هدفك. مش محتاج تثبّت أي حاجة، كله من المتصفح.</p>
+    <p>ادخل مجانًا بحساب جوجل على <span dir="ltr">aistudio.google.com/apps</span> واختار <bdi>Web app</bdi> (هو الافتراضي) — أو تطبيق أندرويد لو ده هدفك. مش محتاج تثبّت أي حاجة، كله من المتصفح.</p>
   </div>
 </div>
 
@@ -28,7 +28,7 @@
   <div class="dot">٢</div>
   <div class="body">
     <h4>الصق برومبت واحد — لعبة أو تطبيق</h4>
-    <p>انسخ واحد من البرومبتين الجاهزين تحت والصقه في صندوق البرومبت واضغط <bdi>Build</bdi>. القاعدة الذهبية: اوصف اللي المستخدم هيشوفه ويعمله، مش الكود — كل ما الوصف كان محدد (الشاشات، التحكم، البيانات) النتيجة طلعت أقرب للي في دماغك. وتقدر توصف فكرتك بالعربي، ولو النتيجة مش دقيقة جرّب صياغة إنجليزية أوضح زي الأمثلة دي.</p>
+    <p>اكتب فكرة التطبيق في خانة البرومبت، أو انسخ برومبت اللعبة أو أي برومبت من الخمسة الجاهزين تحت، واضغط <bdi>Build</bdi>. القاعدة الذهبية: اوصف اللي المستخدم هيشوفه ويعمله، مش الكود — كل ما الوصف كان محدد (الشاشات، التحكم، البيانات) النتيجة طلعت أقرب للي في دماغك. وتقدر توصف فكرتك بالعربي، ولو النتيجة مش دقيقة جرّب صياغة إنجليزية أوضح زي الأمثلة دي.</p>
   </div>
 </div>
 
@@ -41,26 +41,43 @@
 </section>
 
 <section>
-  <h3>📱 برومبت تطبيق — جاهز للنسخ</h3>
+  <h3>📱 ٥ برومبتات تطبيقات جاهزة للنسخ واللصق</h3>
+  <p>خمسة برومبتات مجرّبة الصياغة، كل واحد فيهم بيبني تطبيق كامل بميزة ذكاء اصطناعي <bdi>Gemini</bdi> جواه — انسخ أي واحد والصقه في خانة البرومبت واضغط <bdi>Build</bdi>:</p>
   <div class="prompt">
-        <div class="bar"><span class="t">📱 متتبع مصروفات بواجهة عربي</span><button class="copybtn" data-copy="aistudio-app">انسخ</button></div>
-        <pre id="prompt-aistudio-app" dir="ltr">Build a clean expense tracker web app with an Arabic RTL interface. The user can add an expense with amount, category (food, transport, bills, shopping, other), note, and date. Show a dashboard with the total spent this month, a simple bar chart per category, and a list of recent expenses with delete buttons. Save everything in localStorage so the data survives refresh. Use a modern dark design with gold accents and big readable numbers, and make it fully responsive for mobile.</pre>
+        <div class="bar"><span class="t">💰 تطبيق متابعة المصاريف والميزانية مع مستشار AI ذكي</span><button class="copybtn" data-copy="aistudio-app1">انسخ</button></div>
+        <pre id="prompt-aistudio-app1" dir="ltr">Build a sleek dark-mode personal finance and expense tracker web app (mobile-first design). Users can add income and expenses by category, see monthly charts and remaining budget, and click an "AI Financial Coach" button powered by Gemini that analyzes their spending habits and gives 3 practical money-saving tips in Arabic or English.</pre>
+      </div>
+  <div class="prompt">
+        <div class="bar"><span class="t">🎓 تطبيق مذاكرة وبطاقات مراجعة (Flashcards) + اختبارات بالذكاء الاصطناعي</span><button class="copybtn" data-copy="aistudio-app2">انسخ</button></div>
+        <pre id="prompt-aistudio-app2" dir="ltr">Build an interactive study and flashcard app with a clean modern UI. Let users paste any lesson notes or topic, and use Gemini AI to automatically generate 10 interactive flip flashcards, a 5-question multiple-choice quiz with instant scoring, and a simplified summary. Include a progress bar and study streak counter.</pre>
+      </div>
+  <div class="prompt">
+        <div class="bar"><span class="t">⏱️ تطبيق عادات يومية ومؤقت تركيز (Pomodoro) مع مدرب AI</span><button class="copybtn" data-copy="aistudio-app3">انسخ</button></div>
+        <pre id="prompt-aistudio-app3" dir="ltr">Build a minimalist dark glass habit tracker and Pomodoro focus timer app optimized for mobile screens. Include daily habit check-ins with streak fire badges, a customizable 25/5 focus timer with completion sound, weekly analytics, and a built-in Gemini AI productivity coach that suggests a realistic daily schedule based on the user's tasks.</pre>
+      </div>
+  <div class="prompt">
+        <div class="bar"><span class="t">🎬 أداة كتابة أفكار وسكربتات ريلز لصنّاع المحتوى</span><button class="copybtn" data-copy="aistudio-app4">انسخ</button></div>
+        <pre id="prompt-aistudio-app4" dir="ltr">Build a modern short-form video script studio for Instagram Reels and TikTok creators. Users enter their niche, topic, and target audience, and Gemini AI generates 3 viral hooks, a 45-second punchy script, visual scene suggestions, and a Comment-to-DM call-to-action. Include copy buttons and a saved scripts library.</pre>
+      </div>
+  <div class="prompt">
+        <div class="bar"><span class="t">🧾 داشبورد فواتير وإدارة عملاء للفريلانسرز</span><button class="copybtn" data-copy="aistudio-app5">انسخ</button></div>
+        <pre id="prompt-aistudio-app5" dir="ltr">Build a clean freelance client and invoice manager web app. Let users add clients, track project statuses (Pending, In Progress, Paid), create itemized invoices with automatic totals and tax calculation, export or print clean invoices, and use Gemini AI to draft professional payment reminder emails in one click.</pre>
       </div>
 </section>
 
 <div class="step">
   <div class="dot">٣</div>
   <div class="body">
-    <h4>جرّب المعاينة وعدّل بالشات</h4>
-    <p>اللعبة أو التطبيق بيظهر شغال في معاينة حية جنب الشات. جرّبه بنفسك، وبعدين اطلب التعديلات بالكلام: «زوّد السرعة»، «غيّر الألوان لدهبي»، «ضيف مستويات»، «خلي الأزرار أكبر للموبايل». وفيه وضع تعليم <bdi>Annotation</bdi> تحدد بيه جزء من الشاشة وتوصف تغييره، وتبويب <bdi>Code</bdi> لو عايز تشوف أو تعدّل الكود بنفسك.</p>
+    <h4>جرّب في الإيميليتور وعدّل بالشات</h4>
+    <p>هيظهر لك إيميليتور داخلي (<bdi>Live Preview</bdi>) تقدر تجرّب فيه التطبيق وتتفاعل معاه وتختبره على مقاس الموبايل والديسكتوب قبل ما تنشره. لو عايز تغيّر لون، تضيف صفحة، أو تضيف ميزة ذكاء اصطناعي (<bdi>Gemini AI</bdi>) جوه التطبيق، اكتب التعديل في الشات وهينفّذه فورًا: «زوّد السرعة»، «غيّر الألوان لدهبي»، «ضيف مستويات»، «خلي الأزرار أكبر للموبايل». وفيه وضع تعليم <bdi>Annotation</bdi> تحدد بيه جزء من الشاشة وتوصف تغييره، وتبويب <bdi>Code</bdi> لو عايز تشوف أو تعدّل الكود بنفسك.</p>
   </div>
 </div>
 
 <div class="step">
   <div class="dot">٤</div>
   <div class="body">
-    <h4>انشره أو خد الكود وكمل عليه</h4>
-    <p>لما يعجبك عندك ٣ طرق: <b>Publish</b> ينشره على <bdi>Cloud Run</bdi> بلينك عام (حسب جوجل أول تطبيقين مجانًا من غير بطاقة)، أو <b>مزامنة GitHub</b> تحفظ المشروع في ريبوه وتكمل عليه، أو <b>تنزيل ZIP</b> بالكود كله تستضيفه في أي مكان.</p>
+    <h4>انشره بـ <bdi>Share / Deploy</bdi> أو خد الكود وكمل عليه</h4>
+    <p>لما يعجبك اضغط <bdi>Share / Deploy</bdi> عشان تشاركه بلينك شغال، وعندك ٣ طرق للنشر: <b>Publish</b> ينشره على <bdi>Cloud Run</bdi> بلينك عام (حسب جوجل أول تطبيقين مجانًا من غير بطاقة)، أو <b>مزامنة GitHub</b> تحفظ المشروع في ريبوه وتكمل عليه، أو <b>تنزيل ZIP</b> بالكود كله تستضيفه في أي مكان.</p>
   </div>
 </div>
 
