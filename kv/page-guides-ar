@@ -23,6 +23,12 @@
     <span class="l-d">سبع برومبتات جاهزة للنسخ والتشغيل فورًا، كل واحد يطلع ستايل موشن كامل: تحريك واجهات وأشكال، تايبوجرافي متحرك، شوريل ثلاثي الأبعاد، فيلم إطلاق بستايل آبل، شرح بالرسم والحركة، إعلان فينتدج ذهبي، ولوب واجهات لا نهائي.</span>
     <span class="l-go">افتح الشرح <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5"/><path d="M11 18l-6-6 6-6"/></svg></span>
   </a>
+  <a class="lcard rv" data-gcat="tools" href="/guides/pomelli/">
+    <span class="l-badge">شرح — أداة تسويق</span>
+    <span class="l-t">Pomelli — محتوى تسويقي ببراندك من غير مصمم</span>
+    <span class="l-d">أداة <span dir="ltr">Google Labs &amp; DeepMind</span> لأصحاب المشاريع الصغيرة: ادّيها لينك موقعك فتحلّله وتطلع بروفايل براند Business DNA، وبعدها حملات وأصول إعلانية وفيديوهات طولية بألوان وخطوط براندك — مجانية حاليًا، ومصر مدعومة رسميًا، والنص العربي على التصميمات شغال.</span>
+    <span class="l-go">افتح الشرح <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5"/><path d="M11 18l-6-6 6-6"/></svg></span>
+  </a>
   <a class="lcard rv" data-gcat="tools" href="/guides/blender-mcp-rabbit/">
     <span class="l-badge">شرح — Blender MCP</span>
     <span class="l-t">اصنع فيديو 3D في Blender من غير ما تلمس Blender</span>

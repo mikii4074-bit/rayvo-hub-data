@@ -1,0 +1,73 @@
+<div class="backrow"><a href="/guides/?lang=en">← All guides</a></div>
+
+<div class="page-head">
+  <h1>Pomelli — On-Brand Marketing Content Without a Designer</h1>
+  <p class="lead2">Rayvo Tech guide · A marketing tool from Google Labs &amp; DeepMind · Last checked: December 14, 2026</p>
+  <p class="lead2">A marketing tool from Google Labs and DeepMind, built for small-business owners who want content that looks like their brand — without a designer. Currently free (a Labs experiment), for users 18+, with an English interface — and Arabic text on the designs works, tested first-hand.</p>
+  <div class="cta"><a class="primary" style="color:#14100a;background:linear-gradient(90deg,#f0b93c,#ffd970);box-shadow:0 10px 26px rgba(240,185,60,.35);text-decoration:none;font-weight:900;border-radius:999px;padding:11px 26px;display:inline-block" href="https://labs.google.com/pomelli/" target="_blank" rel="noopener">Open the official Pomelli</a></div>
+</div>
+
+<section>
+  <h3>The idea:</h3>
+  <p>Give it your website link and it analyzes it into a full brand profile, then generates campaigns, ad assets and videos in your brand colors and fonts — no designer needed.</p>
+</section>
+
+<section>
+  <h3>The steps:</h3>
+</section>
+
+<div class="step">
+  <div class="dot">1</div>
+  <div class="body">
+    <h4>Give it your website link — the Business DNA brand profile</h4>
+    <p>Give it your website link (or let it read your Google Business Profile) and it analyzes the site into a "Business DNA" brand profile: fonts, colors, images, values and tone of voice. The analysis takes up to 8 minutes.</p>
+  </div>
+</div>
+
+<div class="step">
+  <div class="dot">2</div>
+  <div class="body">
+    <h4>Pick a product and hit Generate</h4>
+    <p>Pick a product and press Generate: you get an editable campaign brief, then ad assets (images with text). Open any asset and change the image, headline, description or CTA button.</p>
+  </div>
+</div>
+
+<div class="step">
+  <div class="dot">3</div>
+  <div class="body">
+    <h4>The new video formats — December 7, 2026 update</h4>
+    <p>The update released on December 7, 2026 added new promo video types made from your own images (the tool announces 4 types), including:</p>
+    <ul>
+      <li><b>A multi-scene vertical promo video</b> with music and text in your brand colors and fonts</li>
+      <li><b>A highlight reel</b> from your phone clips</li>
+      <li><b>Motion image</b>: a still photo turned into a short loop</li>
+    </ul>
+  </div>
+</div>
+
+<div class="step">
+  <div class="dot">4</div>
+  <div class="body">
+    <h4>Download and share</h4>
+    <p>Downloading and sharing work for Instagram, TikTok, Facebook, YouTube and LinkedIn.</p>
+  </div>
+</div>
+
+<section>
+  <h3>Things to know before you use it:</h3>
+  <div class="warn">
+    <ul>
+      <li>The AI sometimes changes details of the product itself (color, logo or material) — Google's own warning — so review every asset before publishing.</li>
+      <li>There is an optional watermark.</li>
+      <li>The tool's interface is in English, but Arabic text on the designs works — tested first-hand. Still, check the word order in every scene before publishing, as it can come out scrambled ("بتطوير ابدأ" instead of "ابدأ بتطوير").</li>
+      <li><b>Egypt is officially on the supported-countries list</b> (202 countries in the Google Labs help page, verified December 14, 2026).</li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <h3>Note:</h3>
+  <p>Rayvo Tech · This guide is our own wording; the facts were verified against Google's official sources and checked December 14, 2026.</p>
+</section>
+
+{{SEG:minifoot_en}}
