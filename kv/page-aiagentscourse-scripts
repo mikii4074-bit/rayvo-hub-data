@@ -1,0 +1,45 @@
+{{SCRIPT1}}
+<script>
+(function(){
+  var KEY = "rayvo-ai-agents-course-v1";
+  var state = {};
+  try { state = JSON.parse(localStorage.getItem(KEY) || "{}") || {}; } catch(e) { state = {}; }
+  function boxes(){ return Array.prototype.slice.call(document.querySelectorAll("[data-check]")); }
+  function save(){ try { localStorage.setItem(KEY, JSON.stringify(state)); } catch(e) {} }
+  function counts(){
+    var learn = {}, prod = {};
+    boxes().forEach(function(b){
+      var id = b.getAttribute("data-check");
+      if (id.indexOf("done-") === 0) learn[id] = !!state[id];
+      else if (id.indexOf("prod-") === 0) prod[id] = !!state[id];
+    });
+    function pct(obj, total){
+      var done = Object.keys(obj).filter(function(k){ return obj[k]; }).length;
+      return total ? Math.round(done * 100 / total) : 0;
+    }
+    return { learn: pct(learn, 10), prod: pct(prod, 90) };
+  }
+  function render(){
+    boxes().forEach(function(b){ b.checked = !!state[b.getAttribute("data-check")]; });
+    var c = counts();
+    document.querySelectorAll(".aac-pct-learn").forEach(function(el){ el.textContent = c.learn + "%"; });
+    document.querySelectorAll(".aac-pct-prod").forEach(function(el){ el.textContent = c.prod + "%"; });
+    document.querySelectorAll(".aac-fill-learn").forEach(function(el){ el.style.width = c.learn + "%"; });
+    document.querySelectorAll(".aac-fill-prod").forEach(function(el){ el.style.width = c.prod + "%"; });
+  }
+  boxes().forEach(function(b){
+    b.addEventListener("change", function(){
+      state[b.getAttribute("data-check")] = b.checked;
+      save(); render();
+    });
+  });
+  document.querySelectorAll("[data-aac-reset]").forEach(function(btn){
+    btn.addEventListener("click", function(){
+      state = {}; save();
+      try { localStorage.removeItem(KEY); } catch(e) {}
+      render();
+    });
+  });
+  render();
+})();
+</script>
