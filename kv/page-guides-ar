@@ -29,6 +29,12 @@
     <span class="l-d">أداة <span dir="ltr">Google Labs &amp; DeepMind</span> لأصحاب المشاريع الصغيرة: ادّيها لينك موقعك فتحلّله وتطلع بروفايل براند Business DNA، وبعدها حملات وأصول إعلانية وفيديوهات طولية بألوان وخطوط براندك — مجانية حاليًا، ومصر مدعومة رسميًا، والنص العربي على التصميمات شغال.</span>
     <span class="l-go">افتح الشرح <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5"/><path d="M11 18l-6-6 6-6"/></svg></span>
   </a>
+  <a class="lcard rv" data-gcat="tools" href="/guides/ai-studio-game/">
+    <span class="l-badge">شرح — بناء بالذكاء الاصطناعي</span>
+    <span class="l-t">اعمل لعبة أو تطبيق بـ Google AI Studio ببرومبت واحد</span>
+    <span class="l-d">وضع <span dir="ltr">Build</span> في <span dir="ltr">Google AI Studio</span>: اوصف فكرتك في برومبت واحد فيبني <span dir="ltr">Gemini</span> لعبة أو تطبيق ويب شغال بمعاينة حية، تعدّل بالشات وتنشر بلينك أو تنزّل الكود — مع برومبتين جاهزين للنسخ: لعبة تفادي ومتتبع مصروفات بواجهة عربي.</span>
+    <span class="l-go">افتح الشرح <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5"/><path d="M11 18l-6-6 6-6"/></svg></span>
+  </a>
   <a class="lcard rv" data-gcat="tools" href="/guides/blender-mcp-rabbit/">
     <span class="l-badge">شرح — Blender MCP</span>
     <span class="l-t">اصنع فيديو 3D في Blender من غير ما تلمس Blender</span>

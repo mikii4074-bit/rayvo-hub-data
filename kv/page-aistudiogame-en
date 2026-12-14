@@ -1,0 +1,84 @@
+<div class="backrow"><a href="/guides/?lang=en">← All guides</a></div>
+
+<div class="page-head">
+  <h1>Build a Game or an App with Google AI Studio from One Prompt</h1>
+  <p class="lead2">Rayvo Tech guide · Build mode in Google AI Studio · Last checked: December 14, 2026</p>
+  <p class="lead2">Without writing a line of code: describe your idea in one prompt and Gemini builds you a working game or web app with a live preview in front of you. Refine it in chat, then publish it with a link or download the code and keep building.</p>
+  <div class="cta"><a class="primary" style="color:#14100a;background:linear-gradient(90deg,#f0b93c,#ffd970);box-shadow:0 10px 26px rgba(240,185,60,.35);text-decoration:none;font-weight:900;border-radius:999px;padding:11px 26px;display:inline-block" href="https://aistudio.google.com/apps" target="_blank" rel="noopener">Open AI Studio — Build mode</a></div>
+</div>
+
+<section>
+  <h3>The idea:</h3>
+  <p>Google AI Studio is Google's browser workspace for building with Gemini, and its Build mode turns a text description into a working product: you write what you want, the code and files are generated, and a live preview appears next to the chat. The exact same method works for a game, an app, or any idea — the only difference is the prompt. The default is a web app that runs in the browser, with a native Android option if you want it.</p>
+</section>
+
+<section>
+  <h3>The steps:</h3>
+</section>
+
+<div class="step">
+  <div class="dot">1</div>
+  <div class="body">
+    <h4>Open AI Studio and enter Build mode</h4>
+    <p>Open aistudio.google.com/apps, sign in with your Google account, and pick Web app (the default) — or a native Android app if that is your goal. Nothing to install; it all runs in the browser.</p>
+  </div>
+</div>
+
+<div class="step">
+  <div class="dot">2</div>
+  <div class="body">
+    <h4>Paste one prompt — game or app</h4>
+    <p>Copy one of the two ready prompts below, paste it into the prompt box, and hit Build. The golden rule: describe what the user sees and does, not the code — the more specific the description (screens, controls, data), the closer the result to what you imagined. You can describe your idea in Arabic too; if the result is not accurate, try a clearer English phrasing like these examples.</p>
+  </div>
+</div>
+
+<section>
+  <h3>🎮 Game prompt — ready to copy</h3>
+  <div class="prompt">
+        <div class="bar"><span class="t">🎮 Star Dodge — dodge &amp; collect game</span><button class="copybtn" data-copy="aistudio-game">Copy</button></div>
+        <pre id="prompt-aistudio-game" dir="ltr">Build a fun browser game called Star Dodge. The player moves a glowing orb with the mouse, touch drag, or arrow keys. Golden stars fall from the top to collect for points, and red asteroids fall to dodge — hitting one costs a life. Show the score, lives, and a speed level that increases every 15 seconds. Add a start screen with instructions, a game-over screen with the final score and a restart button, smooth animations, particle effects when collecting a star, and a dark neon style. Make it fully playable on mobile and desktop in one page.</pre>
+      </div>
+</section>
+
+<section>
+  <h3>📱 App prompt — ready to copy</h3>
+  <div class="prompt">
+        <div class="bar"><span class="t">📱 Expense tracker with Arabic UI</span><button class="copybtn" data-copy="aistudio-app">Copy</button></div>
+        <pre id="prompt-aistudio-app" dir="ltr">Build a clean expense tracker web app with an Arabic RTL interface. The user can add an expense with amount, category (food, transport, bills, shopping, other), note, and date. Show a dashboard with the total spent this month, a simple bar chart per category, and a list of recent expenses with delete buttons. Save everything in localStorage so the data survives refresh. Use a modern dark design with gold accents and big readable numbers, and make it fully responsive for mobile.</pre>
+      </div>
+</section>
+
+<div class="step">
+  <div class="dot">3</div>
+  <div class="body">
+    <h4>Try the preview and refine in chat</h4>
+    <p>Your game or app appears running in a live preview next to the chat. Play with it yourself, then ask for changes in plain words: "make it faster", "change the colors to gold", "add levels", "make the buttons bigger for mobile". Annotation mode lets you mark part of the screen and describe its change, and the Code tab shows the generated files if you want to edit them yourself.</p>
+  </div>
+</div>
+
+<div class="step">
+  <div class="dot">4</div>
+  <div class="body">
+    <h4>Publish it, or take the code and keep building</h4>
+    <p>When you like it, you have three ways out: <b>Publish</b> puts it on Cloud Run with a public link (per Google, your first two apps are free with no card needed), <b>GitHub sync</b> saves the project to a repository you can keep building on, or a <b>ZIP download</b> of the full code to host anywhere.</p>
+  </div>
+</div>
+
+<section>
+  <h3>Things to know before you publish:</h3>
+  <div class="warn">
+    <ul>
+      <li>By default you get a <b>web game or app</b> that runs in the browser, not a mobile app from a store — the native Android option exists, but its path is different.</li>
+      <li>There are <b>free-usage limits</b> and they can change at any time, so do not build a big launch plan on them staying fixed.</li>
+      <li><b>Review what was generated before publishing</b> — test every button and screen yourself, because generated code can contain bugs or unintended behavior.</li>
+      <li><b>Your API key travels with the app</b>: if the app uses Gemini and you publish it, visitors' calls count against your key and your limits — never put an API key in code you publish publicly, and note that sharing an app exposes its code to the people you share it with.</li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <h3>Note:</h3>
+  <p>Rayvo Tech · This guide is our own wording; the facts were verified against Google's official sources and checked December 14, 2026.</p>
+</section>
+
+{{SEG:minifoot_en}}

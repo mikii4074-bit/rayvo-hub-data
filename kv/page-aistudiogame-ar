@@ -1,0 +1,84 @@
+<div class="backrow"><a href="/guides/">→ كل الشروحات</a></div>
+
+<div class="page-head">
+  <h1>اعمل لعبة أو تطبيق بـ <bdi>Google AI Studio</bdi> ببرومبت واحد</h1>
+  <p class="lead2">دليل Rayvo Tech · وضع <bdi>Build</bdi> في <bdi>Google AI Studio</bdi> · آخر مراجعة: 14 ديسمبر 2026</p>
+  <p class="lead2">من غير ما تكتب سطر كود: اوصف فكرتك في برومبت واحد، فيبني لك <bdi>Gemini</bdi> لعبة أو تطبيق ويب شغال بمعاينة حية قدامك، تعدّل عليه بالشات، وبعدين تنشره بلينك أو تنزّل الكود وتكمل عليه.</p>
+  <div class="cta"><a class="primary" style="color:#14100a;background:linear-gradient(90deg,#f0b93c,#ffd970);box-shadow:0 10px 26px rgba(240,185,60,.35);text-decoration:none;font-weight:900;border-radius:999px;padding:11px 26px;display:inline-block" href="https://aistudio.google.com/apps" target="_blank" rel="noopener">افتح AI Studio — وضع Build</a></div>
+</div>
+
+<section>
+  <h3>الفكرة:</h3>
+  <p><bdi>Google AI Studio</bdi> هو مساحة جوجل للبناء بـ<bdi>Gemini</bdi> من المتصفح، ووضع <bdi>Build</bdi> فيه معمول عشان تحوّل وصف نصي لمنتج شغال: تكتب إنت عايز إيه، فيتولّد الكود والملفات وتظهر معاينة حية جنب الشات. نفس الطريقة بالظبط تنفع للعبة أو تطبيق أو أي فكرة — الفرق الوحيد هو البرومبت. الافتراضي تطبيق ويب بيشتغل في المتصفح، وفيه اختيار تطبيق أندرويد أصلي لو عايز.</p>
+</section>
+
+<section>
+  <h3>الخطوات:</h3>
+</section>
+
+<div class="step">
+  <div class="dot">١</div>
+  <div class="body">
+    <h4>افتح <bdi>AI Studio</bdi> وادخل وضع <bdi>Build</bdi></h4>
+    <p>افتح <span dir="ltr">aistudio.google.com/apps</span> وسجّل بحساب جوجل بتاعك، واختار <bdi>Web app</bdi> (هو الافتراضي) — أو تطبيق أندرويد لو ده هدفك. مش محتاج تثبّت أي حاجة، كله من المتصفح.</p>
+  </div>
+</div>
+
+<div class="step">
+  <div class="dot">٢</div>
+  <div class="body">
+    <h4>الصق برومبت واحد — لعبة أو تطبيق</h4>
+    <p>انسخ واحد من البرومبتين الجاهزين تحت والصقه في صندوق البرومبت واضغط <bdi>Build</bdi>. القاعدة الذهبية: اوصف اللي المستخدم هيشوفه ويعمله، مش الكود — كل ما الوصف كان محدد (الشاشات، التحكم، البيانات) النتيجة طلعت أقرب للي في دماغك. وتقدر توصف فكرتك بالعربي، ولو النتيجة مش دقيقة جرّب صياغة إنجليزية أوضح زي الأمثلة دي.</p>
+  </div>
+</div>
+
+<section>
+  <h3>🎮 برومبت لعبة — جاهز للنسخ</h3>
+  <div class="prompt">
+        <div class="bar"><span class="t">🎮 Star Dodge — لعبة تفادي وجمع نقاط</span><button class="copybtn" data-copy="aistudio-game">انسخ</button></div>
+        <pre id="prompt-aistudio-game" dir="ltr">Build a fun browser game called Star Dodge. The player moves a glowing orb with the mouse, touch drag, or arrow keys. Golden stars fall from the top to collect for points, and red asteroids fall to dodge — hitting one costs a life. Show the score, lives, and a speed level that increases every 15 seconds. Add a start screen with instructions, a game-over screen with the final score and a restart button, smooth animations, particle effects when collecting a star, and a dark neon style. Make it fully playable on mobile and desktop in one page.</pre>
+      </div>
+</section>
+
+<section>
+  <h3>📱 برومبت تطبيق — جاهز للنسخ</h3>
+  <div class="prompt">
+        <div class="bar"><span class="t">📱 متتبع مصروفات بواجهة عربي</span><button class="copybtn" data-copy="aistudio-app">انسخ</button></div>
+        <pre id="prompt-aistudio-app" dir="ltr">Build a clean expense tracker web app with an Arabic RTL interface. The user can add an expense with amount, category (food, transport, bills, shopping, other), note, and date. Show a dashboard with the total spent this month, a simple bar chart per category, and a list of recent expenses with delete buttons. Save everything in localStorage so the data survives refresh. Use a modern dark design with gold accents and big readable numbers, and make it fully responsive for mobile.</pre>
+      </div>
+</section>
+
+<div class="step">
+  <div class="dot">٣</div>
+  <div class="body">
+    <h4>جرّب المعاينة وعدّل بالشات</h4>
+    <p>اللعبة أو التطبيق بيظهر شغال في معاينة حية جنب الشات. جرّبه بنفسك، وبعدين اطلب التعديلات بالكلام: «زوّد السرعة»، «غيّر الألوان لدهبي»، «ضيف مستويات»، «خلي الأزرار أكبر للموبايل». وفيه وضع تعليم <bdi>Annotation</bdi> تحدد بيه جزء من الشاشة وتوصف تغييره، وتبويب <bdi>Code</bdi> لو عايز تشوف أو تعدّل الكود بنفسك.</p>
+  </div>
+</div>
+
+<div class="step">
+  <div class="dot">٤</div>
+  <div class="body">
+    <h4>انشره أو خد الكود وكمل عليه</h4>
+    <p>لما يعجبك عندك ٣ طرق: <b>Publish</b> ينشره على <bdi>Cloud Run</bdi> بلينك عام (حسب جوجل أول تطبيقين مجانًا من غير بطاقة)، أو <b>مزامنة GitHub</b> تحفظ المشروع في ريبوه وتكمل عليه، أو <b>تنزيل ZIP</b> بالكود كله تستضيفه في أي مكان.</p>
+  </div>
+</div>
+
+<section>
+  <h3>حاجات لازم تعرفها قبل ما تنشر:</h3>
+  <div class="warn">
+    <ul>
+      <li>اللي بيتبني افتراضيًا <b>لعبة أو تطبيق ويب</b> بيشتغل في المتصفح، مش تطبيق موبايل من المتجر — اختيار الأندرويد الأصلي موجود بس مساره مختلف.</li>
+      <li>فيه <b>حدود استخدام مجاني</b> وممكن تتغير في أي وقت، فما تبنيش خطة نشر كبيرة على إنها ثابتة.</li>
+      <li><b>راجع اللي اتولّد قبل ما تنشره</b> — جرّب كل زرار وشاشة بنفسك، لأن الكود المتولّد ممكن يبقى فيه أخطاء أو سلوك مش مقصود.</li>
+      <li><b>مفتاح الـAPI بتاعك بيروح مع التطبيق</b>: لو التطبيق بيستخدم <bdi>Gemini</bdi> ونشرته، نداءات الزوار بتتحسب على مفتاحك وحدودك — فما تحطش مفتاح API في كود هتنشره علنًا، وخلي بالك إن مشاركة التطبيق بتكشف كوده للي شاركته معاهم.</li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <h3>ملحوظة:</h3>
+  <p>Rayvo Tech · الشرح ده صيغتنا، والحقائق متحققة من مصادر جوجل الرسمية ومراجعة 14 ديسمبر 2026.</p>
+</section>
+
+{{SEG:minifoot_ar}}

@@ -29,6 +29,12 @@
     <span class="l-d">Google Labs &amp; DeepMind's tool for small businesses: give it your website link and it builds a Business DNA brand profile, then campaigns, ad assets and vertical videos in your brand colors and fonts — currently free, Egypt officially supported, and Arabic text on designs works.</span>
     <span class="l-go">Open the tutorial <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5"/><path d="M11 18l-6-6 6-6"/></svg></span>
   </a>
+  <a class="lcard rv" data-gcat="tools" href="/guides/ai-studio-game/?lang=en">
+    <span class="l-badge">Tutorial — AI building</span>
+    <span class="l-t">Build a Game or an App with Google AI Studio from One Prompt</span>
+    <span class="l-d">Build mode in Google AI Studio: describe your idea in one prompt and Gemini builds a working game or web app with a live preview — refine in chat, publish with a link or download the code. Includes two copy-ready prompts: a dodge game and an Arabic-UI expense tracker.</span>
+    <span class="l-go">Open the tutorial <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5"/><path d="M11 18l-6-6 6-6"/></svg></span>
+  </a>
   <a class="lcard rv" data-gcat="tools" href="/guides/blender-mcp-rabbit/?lang=en">
     <span class="l-badge">Tutorial — Blender MCP</span>
     <span class="l-t">Make a 3D Video in Blender Without Touching Blender</span>
