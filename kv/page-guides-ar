@@ -11,6 +11,12 @@
     <span class="l-d">10 حلقات من المودل والتوكن وهندسة البرومبت وRAG لحد MCP والذاكرة وMulti-Agent والأمان والتكلفة والإنتاج — كل حلقة بشرح مفصّل ورسم توضيحي وبرومبتات تجريبية جاهزة للنسخ وشورت مرافق، مع ملف إنتاج الحلقة الأولى كاملًا وتشك بوكسات تقدم وإنتاج تتحفظ على جهازك.</span>
     <span class="l-go">افتح الكورس <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5"/><path d="M11 18l-6-6 6-6"/></svg></span>
   </a>
+  <a class="lcard rv" data-gcat="tools" href="/guides/free-ai-tools/">
+    <span class="l-badge">قائمة — أدوات مجانية</span>
+    <span class="l-t">أدوات AI مجانية — القائمة الكاملة</span>
+    <span class="l-d">قائمة مصنفة بأقوى أدوات الـAI اللي ليها خطة مجانية حقيقية: شات وبحث وصور وفيديو وصوت وبرمجة وإنتاجية، بروابط رسمية ومن غير ما تدخل الفيزا في أي حتة.</span>
+    <span class="l-go">افتح القائمة <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5"/><path d="M11 18l-6-6 6-6"/></svg></span>
+  </a>
   <a class="lcard rv" data-gcat="tools" href="/guides/antigravity/">
     <span class="l-badge">دليل</span>
     <span class="l-t">خطة الاستفادة من Google Antigravity في صناعة المحتوى</span>
