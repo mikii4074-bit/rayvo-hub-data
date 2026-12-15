@@ -2,7 +2,7 @@
 <div class="backrow"><a href="/guides/">→ كل الشروحات</a></div>
 <div class="page-head">
   <h1>كورس AI Agents الكامل من الصفر — الذكاء الاصطناعي والوكلاء بالعربي</h1>
-  <p class="lead2">Rayvo Tech · كورس كامل — AI Agents · آخر مراجعة: 14 ديسمبر 2026</p>
+  <p class="lead2">Rayvo Tech · كورس كامل — AI Agents · آخر مراجعة: 15 ديسمبر 2026</p>
 </div>
 <div class="aac-hero">
   <p>كورس عربي عملي مبسّط يشرح الذكاء الاصطناعي والـ AI Agents من الصفر لحد أنظمة Multi-Agent وبروتوكول MCP، بصري نضيف بعيد عن الملل النظري. لمن؟ لأي حد عايز يفهم الـ AI بجد ويبني وكلاء يشتغلوا فعلًا: صانع محتوى، صاحب مشروع، مبرمج مبتدئ، أو فضولي عايز الصورة الكاملة من غير تعقيد أكاديمي. من الصفر لإيه؟ من «الـ AI بيقرأ كلامي إزاي؟» لحد تصميم وكيل حقيقي بأدوات وذاكرة وأمان وتكلفة محسوبة جاهز للإنتاج. النتيجة النهائية: خريطة ذهنية كاملة + برومبتات تجريبية لكل حلقة + وثيقة تصميم أول وكيل ليك.</p>
@@ -95,7 +95,7 @@
 📚 الكورس كامل (10 حلقات + شورت مرافق لكل حلقة) على موقع شروحات RAYVO: /guides/ai-agents-course/
 الحلقة الجاية: هندسة البرومبت صح — 5 قواعد تغير نتايج الـ AI بالكامل.
 
-#ذكاء_اصطناعي #AIAgents #PromptEngineering #RAYVO</pre>
+#AILearn #AIAgents #ذكاء_اصطناعي #RAYVOTech #PromptEngineering</pre>
       </div>
   <h4 style="margin-top:18px">كومنت تساؤل مثبّت مقترح للحلقة الأولى</h4>
   <div class="prompt">
@@ -117,7 +117,7 @@
 📚 الكورس كامل وخريطة الحلقات والبرومبتات التجريبية على موقع الشروحات: /guides/ai-agents-course/
 الحلقة الجاية: [عنوان الحلقة التالية].
 
-#ذكاء_اصطناعي #AIAgents #RAYVO</pre>
+#AILearn #AIAgents #ذكاء_اصطناعي #RAYVOTech #[هاشتاجات الحلقة الخاصة]</pre>
       </div>
 </section>
 <section class="aac-ep" id="aac-ep2-ar">
@@ -419,6 +419,18 @@
 <div class="aac-axis"><h4>الكابشن</h4><p>كابشن متزامن بحد أقصى 3 كلمات في الشاشة، خط Alexandria Bold أبيض بدون تشكيل، والكلمة المنطوقة حاليًا بالأصفر #fde047، وتحتها ترجمة إنجليزية مختصرة. الكابشن جزء من الشرح مش زينة: يثبّت المصطلح الإنجليزي مع نطقه العربي.</p></div>
 <div class="aac-axis"><h4>الصوت والموسيقى</h4><p>التعليق العربي بصوت Instinct أولًا عبر معمل رايفو حسب قانون القناة، وEnzo احتياط فقط عند تعذر Instinct — ولا يُقدَّم Enzo أبدًا على إنه Helio. موسيقى خلفية هادية تحت الصوت المصري من غير ما تزاحم الكلام، ومستوى صوت موحد لكل الحلقات.</p></div>
 <div class="aac-axis"><h4>قواعد النشر على القناة</h4><p>عند نشر كل حلقة وشورت: موقع مصر (Cairo, Egypt) على كل منصة تدعمه، كومنت تساؤل مثبّت من حساب القناة على كل منصة، الشورت مربوط بالحلقة الكاملة عبر Related Video، وخاتمة كل فيديو: «تابع رايڤو تك قبل ما الوقت يفوتك».</p></div>
+  <h4 style="margin-top:22px">الكلمات المفتاحية الموحدة لكل فيديوهات الكورس</h4>
+  <div class="warn"><p>قاعدة ثابتة لكل فيديوهات الكورس: نفس مجموعة الكلمات المفتاحية ونفس الهاشتاجات الموحدة، بنفس الترتيب، في كل لونج وشورت من الحلقات العشر — من غير إضافة أو حذف. هاشتاجات الحلقة الخاصة (زي #PromptEngineering أو #MCP) بتتحط بعد الهاشتاجات الموحدة، مش قبلها ولا بدلها.</p></div>
+  <h4 style="margin-top:18px">الكلمات المفتاحية (Tags) الموحدة — جاهزة للنسخ</h4>
+  <div class="prompt">
+        <div class="bar"><span class="t">الكلمات المفتاحية (Tags) الموحدة — جاهزة للنسخ</span><button class="copybtn" data-copy="aac-kw-tags-ar">انسخ</button></div>
+        <pre id="prompt-aac-kw-tags-ar" dir="ltr">AI Learn, كورس AI Agents, AI Agents بالعربي, الذكاء الاصطناعي, تعلم الذكاء الاصطناعي, كورس ذكاء اصطناعي, وكلاء الذكاء الاصطناعي, ChatGPT, Gemini, Claude, LLM, Prompt Engineering, هندسة البرومبت, RAG, MCP, Multi Agent, AI بالعربي, رايفو تك, RAYVO Tech</pre>
+      </div>
+  <h4 style="margin-top:18px">الهاشتاجات الموحدة — جاهزة للنسخ</h4>
+  <div class="prompt">
+        <div class="bar"><span class="t">الهاشتاجات الموحدة — جاهزة للنسخ</span><button class="copybtn" data-copy="aac-kw-hashtags-ar">انسخ</button></div>
+        <pre id="prompt-aac-kw-hashtags-ar" dir="ltr">#AILearn #AIAgents #ذكاء_اصطناعي #RAYVOTech</pre>
+      </div>
 </section>
 <section>
   <h3>تشك ليست إنتاج كل حلقة — 10 حلقات × 9 بنود = 90 بندًا</h3>
@@ -437,7 +449,7 @@
 <section>
   <h3>شروحات ذات صلة على موقع RAYVO</h3>
   <div class="aac-links"><a href="/guides/ai-studio-game/">اعمل لعبة أو تطبيق بـ Google AI Studio ببرومبت واحد</a><a href="/guides/motion-gemini/">موشن جرافيك بـ Gemini — مهارات مجانية</a><a href="/guides/antigravity/">خطة الاستفادة من Google Antigravity</a></div>
-  <p style="margin-top:16px">Rayvo Tech · صفحة تجهيز الكورس وخطة الحلقات — الشرح صيغتنا، والأمثلة العددية للتوكنز والتكلفة توضيحية أو افتراضية معلّمة كما هو مكتوب في كل موضع. آخر مراجعة: 14 ديسمبر 2026.</p>
+  <p style="margin-top:16px">Rayvo Tech · صفحة تجهيز الكورس وخطة الحلقات — الشرح صيغتنا، والأمثلة العددية للتوكنز والتكلفة توضيحية أو افتراضية معلّمة كما هو مكتوب في كل موضع. آخر مراجعة: 15 ديسمبر 2026.</p>
 </section>
 {{SEG:minifoot_ar}}
 </div>

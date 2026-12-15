@@ -2,7 +2,7 @@
 <div class="backrow"><a href="/guides/?lang=en">← All guides</a></div>
 <div class="page-head">
   <h1>The Complete AI Agents Course From Zero — AI and Agents, Explained Simply</h1>
-  <p class="lead2">Rayvo Tech · Full course — AI Agents · Last checked: December 14, 2026</p>
+  <p class="lead2">Rayvo Tech · Full course — AI Agents · Last checked: December 15, 2026</p>
 </div>
 <div class="aac-hero">
   <p>A practical, simplified course explaining artificial intelligence and AI Agents from zero to Multi-Agent Systems and MCP — clean and visual, far from theoretical boredom. Who is it for? Anyone who wants to truly understand AI and build agents that actually work: content creators, business owners, beginner programmers, or the curious who want the full picture without academic complexity. From zero to what? From “how does AI read my words?” to designing a real agent with tools, memory, safety and a calculated cost, ready for production. Final result: a complete mental map + practice prompts for every episode + your first agent design document.</p>
@@ -95,7 +95,7 @@
 📚 The full course (10 episodes + a companion Short each) on the RAYVO guides site: /guides/ai-agents-course/
 Next episode: Prompt engineering done right — 5 rules that change AI results completely.
 
-#ArtificialIntelligence #AIAgents #PromptEngineering #RAYVO</pre>
+#AILearn #AIAgents #ذكاء_اصطناعي #RAYVOTech #PromptEngineering</pre>
       </div>
   <h4 style="margin-top:18px">Suggested pinned question comment for Episode 1</h4>
   <div class="prompt">
@@ -117,7 +117,7 @@ In this episode you will learn: [3 main learning points].
 📚 The full course, episode map and practice prompts on the guides site: /guides/ai-agents-course/
 Next episode: [next episode title].
 
-#ArtificialIntelligence #AIAgents #RAYVO</pre>
+#AILearn #AIAgents #ذكاء_اصطناعي #RAYVOTech #[episode-specific hashtags]</pre>
       </div>
 </section>
 <section class="aac-ep" id="aac-ep2-en">
@@ -419,6 +419,18 @@ Change: [paste the change description or code here]</pre>
 <div class="aac-axis"><h4>Captions</h4><p>Synchronized captions, maximum 3 words on screen, Alexandria Bold white without diacritics, the currently spoken word in yellow #fde047, with a short English translation beneath. Captions are part of the teaching, not decoration: they fix the English term alongside its Arabic pronunciation.</p></div>
 <div class="aac-axis"><h4>Voice and music</h4><p>Arabic narration by Instinct first via RAYVO Lab per channel law, with Enzo as fallback only when Instinct is unavailable — and Enzo is never presented as Helio. Calm background music under the Egyptian voice without crowding the speech, and a unified loudness level across episodes.</p></div>
 <div class="aac-axis"><h4>Channel publishing rules</h4><p>When publishing each episode and Short: location Egypt (Cairo, Egypt) on every platform that supports it, a pinned question comment from the channel account on every platform, the Short linked to the full episode via Related Video, and every video closing with: “Follow RAYVO Tech before time runs out.”</p></div>
+  <h4 style="margin-top:22px">Unified keywords for every course video</h4>
+  <div class="warn"><p>A fixed rule for every course video: the same keyword set and the same unified hashtags, in the same order, on every long video and Short across all ten episodes — with nothing added or removed. Episode-specific hashtags (like #PromptEngineering or #MCP) go after the unified hashtags, never before or instead of them.</p></div>
+  <h4 style="margin-top:18px">Unified keywords (Tags) — ready to copy</h4>
+  <div class="prompt">
+        <div class="bar"><span class="t">Unified keywords (Tags) — ready to copy</span><button class="copybtn" data-copy="aac-kw-tags-en">Copy</button></div>
+        <pre id="prompt-aac-kw-tags-en" dir="ltr">AI Learn, كورس AI Agents, AI Agents بالعربي, الذكاء الاصطناعي, تعلم الذكاء الاصطناعي, كورس ذكاء اصطناعي, وكلاء الذكاء الاصطناعي, ChatGPT, Gemini, Claude, LLM, Prompt Engineering, هندسة البرومبت, RAG, MCP, Multi Agent, AI بالعربي, رايفو تك, RAYVO Tech</pre>
+      </div>
+  <h4 style="margin-top:18px">Unified hashtags — ready to copy</h4>
+  <div class="prompt">
+        <div class="bar"><span class="t">Unified hashtags — ready to copy</span><button class="copybtn" data-copy="aac-kw-hashtags-en">Copy</button></div>
+        <pre id="prompt-aac-kw-hashtags-en" dir="ltr">#AILearn #AIAgents #ذكاء_اصطناعي #RAYVOTech</pre>
+      </div>
 </section>
 <section>
   <h3>Per-episode production checklist — 10 episodes × 9 items = 90 items</h3>
@@ -437,7 +449,7 @@ Change: [paste the change description or code here]</pre>
 <section>
   <h3>Related guides on the RAYVO site</h3>
   <div class="aac-links"><a href="/guides/ai-studio-game/?lang=en">Build a Game or App with Google AI Studio From One Prompt</a><a href="/guides/motion-gemini/?lang=en">Motion Graphics With Gemini — Free Skills</a><a href="/guides/antigravity/?lang=en">Getting the Most From Google Antigravity</a></div>
-  <p style="margin-top:16px">Rayvo Tech · Course preparation page and episode plan — the explanation is our own wording, and numeric token/cost examples are illustrative or hypothetical, labeled as written in each place. Last checked: December 14, 2026.</p>
+  <p style="margin-top:16px">Rayvo Tech · Course preparation page and episode plan — the explanation is our own wording, and numeric token/cost examples are illustrative or hypothetical, labeled as written in each place. Last checked: December 15, 2026.</p>
 </section>
 {{SEG:minifoot_en}}
 </div>
