@@ -6,54 +6,63 @@
 <div class="gtabs" data-gtabs role="tablist"><button type="button" class="gtab active" data-gf="all">الكل</button><button type="button" class="gtab" data-gf="tools">شروحات أدوات</button><button type="button" class="gtab" data-gf="gen">برومبتات فيديو مولّدة</button><button type="button" class="gtab" data-gf="code">ريل وفيديو بالكود</button></div>
 <div class="latest" style="margin-top:22px">
   <a class="lcard rv" data-gcat="tools" href="/guides/ai-agents-course/">
+    <img class="l-cover" src="/media/guide-ai-agents-course.jpg" alt="" loading="lazy" width="1200" height="675">
     <span class="l-badge">كورس كامل — AI Agents</span>
     <span class="l-t">كورس AI Agents الكامل من الصفر — الذكاء الاصطناعي والوكلاء بالعربي</span>
     <span class="l-d">10 حلقات من المودل والتوكن وهندسة البرومبت وRAG لحد MCP والذاكرة وMulti-Agent والأمان والتكلفة والإنتاج — كل حلقة بشرح مفصّل ورسم توضيحي وبرومبتات تجريبية جاهزة للنسخ وشورت مرافق، مع ملف إنتاج الحلقة الأولى كاملًا وتشك بوكسات تقدم وإنتاج تتحفظ على جهازك.</span>
     <span class="l-go">افتح الكورس <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5"/><path d="M11 18l-6-6 6-6"/></svg></span>
   </a>
   <a class="lcard rv" data-gcat="tools" href="/guides/antigravity/">
+    <img class="l-cover" src="/media/guide-antigravity.jpg" alt="" loading="lazy" width="1200" height="675">
     <span class="l-badge">دليل</span>
     <span class="l-t">خطة الاستفادة من Google Antigravity في صناعة المحتوى</span>
     <span class="l-d">الدليل العملي اللي يحوّل «وكيل جوجل الخفي» لاستوديو موشن ومونتاج وديزاين بيشتغل بالكود — مجانًا. برومبتات جاهزة، خطة ٧ أيام، و٥ إضافات تفتح الـ٩٩٪ الباقية.</span>
     <span class="l-go">افتح الدليل <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5"/><path d="M11 18l-6-6 6-6"/></svg></span>
   </a>
   <a class="lcard rv" data-gcat="tools" href="/guides/motion-gemini/">
+    <img class="l-cover" src="/media/guide-motion-gemini.jpg" alt="" loading="lazy" width="1200" height="675">
     <span class="l-badge">شرح — موشن جرافيك</span>
     <span class="l-t">موشن جرافيك بـ Gemini — ١١ مهارة مجانية</span>
     <span class="l-d">حزمة مهارات مفتوحة المصدر بتتثبت على Gemini فتطلع فيديوهات موشن جرافيك وريلز كاملة — بالصوت والترجمة المتزامنة — من برومبت واحد: GSAP للحركة، وRemotion للإنتاج والترجمة، وDemoForge وHyperFrames للتجميع، ومهارات تلميع للجودة والأداء — مع خطوات التثبيت في دقيقتين وبرومبت بداية جاهز للنسخ.</span>
     <span class="l-go">افتح الشرح <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5"/><path d="M11 18l-6-6 6-6"/></svg></span>
   </a>
   <a class="lcard rv" data-gcat="tools" href="/guides/motion-prompts/">
+    <img class="l-cover" src="/media/guide-motion-prompts.jpg" alt="" loading="lazy" width="1200" height="675">
     <span class="l-badge">شرح — برومبتات موشن</span>
     <span class="l-t">٧ برومبتات موشن — انسخ والصق على Claude أو Gemini</span>
     <span class="l-d">سبع برومبتات جاهزة للنسخ والتشغيل فورًا، كل واحد يطلع ستايل موشن كامل: تحريك واجهات وأشكال، تايبوجرافي متحرك، شوريل ثلاثي الأبعاد، فيلم إطلاق بستايل آبل، شرح بالرسم والحركة، إعلان فينتدج ذهبي، ولوب واجهات لا نهائي.</span>
     <span class="l-go">افتح الشرح <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5"/><path d="M11 18l-6-6 6-6"/></svg></span>
   </a>
   <a class="lcard rv" data-gcat="tools" href="/guides/pomelli/">
+    <img class="l-cover" src="/media/guide-pomelli.jpg" alt="" loading="lazy" width="1200" height="675">
     <span class="l-badge">شرح — أداة تسويق</span>
     <span class="l-t">Pomelli — محتوى تسويقي ببراندك من غير مصمم</span>
     <span class="l-d">أداة <span dir="ltr">Google Labs &amp; DeepMind</span> لأصحاب المشاريع الصغيرة: ادّيها لينك موقعك فتحلّله وتطلع بروفايل براند Business DNA، وبعدها حملات وأصول إعلانية وفيديوهات طولية بألوان وخطوط براندك — مجانية حاليًا، ومصر مدعومة رسميًا، والنص العربي على التصميمات شغال.</span>
     <span class="l-go">افتح الشرح <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5"/><path d="M11 18l-6-6 6-6"/></svg></span>
   </a>
   <a class="lcard rv" data-gcat="tools" href="/guides/ai-studio-game/">
+    <img class="l-cover" src="/media/guide-ai-studio-game.jpg" alt="" loading="lazy" width="1200" height="675">
     <span class="l-badge">شرح — بناء بالذكاء الاصطناعي</span>
     <span class="l-t">اعمل لعبة أو تطبيق بـ Google AI Studio ببرومبت واحد</span>
     <span class="l-d">وضع <span dir="ltr">Build</span> في <span dir="ltr">Google AI Studio</span>: اوصف فكرتك في برومبت واحد فيبني <span dir="ltr">Gemini</span> لعبة أو تطبيق ويب شغال بمعاينة حية، تعدّل بالشات وتنشر بلينك أو تنزّل الكود — مع برومبتين جاهزين للنسخ: لعبة تفادي ومتتبع مصروفات بواجهة عربي.</span>
     <span class="l-go">افتح الشرح <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5"/><path d="M11 18l-6-6 6-6"/></svg></span>
   </a>
   <a class="lcard rv" data-gcat="tools" href="/guides/blender-mcp-rabbit/">
+    <img class="l-cover" src="/media/guide-blender-mcp-rabbit.jpg" alt="" loading="lazy" width="1200" height="675">
     <span class="l-badge">شرح — Blender MCP</span>
     <span class="l-t">اصنع فيديو 3D في Blender من غير ما تلمس Blender</span>
     <span class="l-d">شرح فيديو الأرنب كامل: وكيل Antigravity كتب سكربت بايثون بنى مرج أخضر كامل في الساعة الذهبية — أرض وممر إجرائي وعشب وورد بـ Geometry Nodes — وحرّك أرنب جاهز (جري وشمّ وانطلاقة) بكاميرا مدارية، والرندر بـ Cycles. مع تحميل جسر Blender MCP وبرومبت المشهد الجاهز للنسخ.</span>
     <span class="l-go">افتح الشرح <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5"/><path d="M11 18l-6-6 6-6"/></svg></span>
   </a>
   <a class="lcard rv" data-gcat="code" href="/guides/reel/">
+    <img class="l-cover" src="/media/guide-reel.jpg" alt="" loading="lazy" width="1200" height="675">
     <span class="l-badge">شرح — ريلز بالكود</span>
     <span class="l-t">إزاي تعمل ريلز بـ Antigravity في ٤ خطوات</span>
     <span class="l-d">شرح مختلف تمامًا عن برومبتات الفيديو المولّدة: هنا الريل بيتبني بالكود على جهازك — Workspace منظمة، ٤ أدوات مجانية (HyperFrames وFFmpeg وWhisper وedge-tts)، و٣ برومبتات جاهزة للنسخ تعلّم Antigravity ستايلك وتطلع الريل.</span>
     <span class="l-go">افتح الشرح <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5"/><path d="M11 18l-6-6 6-6"/></svg></span>
   </a>
   <a class="lcard rv" data-gcat="gen" href="/guides/gemini/">
+    <img class="l-cover" src="/media/guide-gemini.jpg" alt="" loading="lazy" width="1200" height="675">
     <span class="l-badge">برومبتات فيديو مولّدة</span>
     <span class="l-t">أكواد Gemini السينمائية — ٦ تأثيرات جاهزة للنسخ</span>
     <span class="l-d">فيديوهات مولّدة بـGemini: تأثيرات شكلها مونتاج تقيل، بس هي برومبتات بتتكتب في Gemini فتطلع لك المشهد جاهز: أنبوكسينج، زوم، بوابة، والمزيد — انسخ وبدّل اللي بين القوسين بمنتجك.</span>
