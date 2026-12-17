@@ -1,0 +1,1656 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>مختبر الإخراج السينمائي — القواعد الأربعة للأنيميشن</title>
+<style>
+  :root {
+    --bg-deep: #060911;
+    --bg-panel: rgba(13, 18, 30, 0.82);
+    --border-subtle: rgba(255, 255, 255, 0.09);
+    --gold: #f6b93b;
+    --gold-bright: #ffe08a;
+    --gold-dim: rgba(246, 185, 59, 0.22);
+    --text-main: #f3f6fc;
+    --text-muted: #94a3b8;
+    --danger: #f87171;
+  }
+
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  html, body {
+    width: 100%;
+    height: 100%;
+    background: var(--bg-deep);
+    color: var(--text-main);
+    font-family: 'Segoe UI', Tahoma, -apple-system, BlinkMacSystemFont, Roboto, sans-serif;
+    overflow: hidden;
+    user-select: none;
+  }
+
+  .app-shell {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    height: 100%;
+    position: relative;
+  }
+
+  /* Top Bar */
+  .top-bar {
+    position: relative;
+    z-index: 20;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 10px 16px;
+    background: linear-gradient(180deg, rgba(6, 9, 17, 0.94) 0%, rgba(6, 9, 17, 0.6) 100%);
+    border-bottom: 1px solid var(--border-subtle);
+    flex-wrap: wrap;
+  }
+
+  .brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .brand-dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: var(--gold);
+    box-shadow: 0 0 12px var(--gold);
+  }
+
+  .brand-title {
+    font-size: 15px;
+    font-weight: 700;
+    letter-spacing: -0.2px;
+  }
+
+  .brand-sub {
+    font-size: 11px;
+    color: var(--text-muted);
+  }
+
+  .mode-tabs {
+    display: flex;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid var(--border-subtle);
+    border-radius: 999px;
+    padding: 3px;
+    gap: 2px;
+  }
+
+  .mode-btn {
+    border: none;
+    background: transparent;
+    color: var(--text-muted);
+    font-family: inherit;
+    font-size: 12px;
+    font-weight: 600;
+    padding: 6px 12px;
+    border-radius: 999px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    white-space: nowrap;
+  }
+
+  .mode-btn:hover {
+    color: var(--text-main);
+  }
+
+  .mode-btn.active {
+    background: linear-gradient(135deg, #f6b93b, #e58e26);
+    color: #0b0f19;
+    box-shadow: 0 0 14px rgba(246, 185, 59, 0.35);
+  }
+
+  .top-actions {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+  }
+
+  .icon-btn {
+    border: 1px solid var(--border-subtle);
+    background: rgba(255, 255, 255, 0.05);
+    color: var(--text-main);
+    font-family: inherit;
+    font-size: 12px;
+    font-weight: 600;
+    padding: 6px 11px;
+    border-radius: 10px;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    transition: all 0.2s ease;
+  }
+
+  .icon-btn:hover {
+    background: rgba(255, 255, 255, 0.11);
+    border-color: rgba(246, 185, 59, 0.4);
+  }
+
+  .icon-btn.active {
+    background: rgba(246, 185, 59, 0.18);
+    border-color: var(--gold);
+    color: var(--gold-bright);
+  }
+
+  /* Stage */
+  .stage-wrap {
+    position: relative;
+    flex: 1;
+    min-height: 220px;
+    overflow: hidden;
+    cursor: default;
+  }
+
+  .stage-wrap.split-cursor {
+    cursor: ew-resize;
+  }
+
+  canvas#stage {
+    display: block;
+    width: 100%;
+    height: 100%;
+  }
+
+  /* Phase Caption Overlay */
+  .phase-banner {
+    position: absolute;
+    top: 16px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 10;
+    text-align: center;
+    pointer-events: none;
+    max-width: 90%;
+  }
+
+  .phase-tag {
+    display: inline-block;
+    font-size: 11px;
+    font-weight: 700;
+    color: var(--gold-bright);
+    background: rgba(6, 9, 17, 0.72);
+    border: 1px solid rgba(246, 185, 59, 0.35);
+    padding: 3px 10px;
+    border-radius: 999px;
+    margin-bottom: 6px;
+    backdrop-filter: blur(8px);
+  }
+
+  .phase-headline {
+    font-size: clamp(18px, 3vw, 28px);
+    font-weight: 800;
+    line-height: 1.25;
+    text-shadow: 0 4px 20px rgba(0, 0, 0, 0.85);
+  }
+
+  .phase-headline .accent {
+    color: var(--gold);
+  }
+
+  /* Split Labels */
+  .split-badge {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 9;
+    pointer-events: none;
+    padding: 5px 12px;
+    border-radius: 999px;
+    font-size: 12px;
+    font-weight: 700;
+    backdrop-filter: blur(8px);
+    opacity: 0;
+    transition: opacity 0.25s ease;
+  }
+
+  .split-badge.visible {
+    opacity: 1;
+  }
+
+  .split-badge.left {
+    left: 16px;
+    background: rgba(30, 35, 44, 0.85);
+    border: 1px solid rgba(255, 255, 255, 0.16);
+    color: #cbd5e1;
+  }
+
+  .split-badge.right {
+    right: 16px;
+    background: rgba(246, 185, 59, 0.2);
+    border: 1px solid var(--gold);
+    color: var(--gold-bright);
+    box-shadow: 0 0 18px rgba(246, 185, 59, 0.25);
+  }
+
+  /* Eyes-closed overlay */
+  .blind-overlay {
+    position: absolute;
+    inset: 0;
+    background: #03050a;
+    z-index: 15;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 14px;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.35s ease;
+    text-align: center;
+    padding: 20px;
+  }
+
+  .blind-overlay.active {
+    opacity: 1;
+    pointer-events: auto;
+  }
+
+  .blind-title {
+    font-size: 20px;
+    font-weight: 800;
+    color: var(--gold-bright);
+  }
+
+  .blind-desc {
+    font-size: 13px;
+    color: var(--text-muted);
+    max-width: 360px;
+    line-height: 1.6;
+  }
+
+  .sound-prompt {
+    position: absolute;
+    bottom: 14px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 12;
+    background: rgba(246, 185, 59, 0.16);
+    border: 1px solid rgba(246, 185, 59, 0.55);
+    color: var(--gold-bright);
+    font-family: inherit;
+    font-size: 12px;
+    font-weight: 700;
+    padding: 7px 14px;
+    border-radius: 999px;
+    cursor: pointer;
+    backdrop-filter: blur(10px);
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
+    transition: transform 0.15s ease, opacity 0.25s ease;
+  }
+
+  .sound-prompt:hover {
+    transform: translateX(-50%) scale(1.04);
+  }
+
+  .sound-prompt.hidden {
+    opacity: 0;
+    pointer-events: none;
+  }
+
+  /* Bottom Director HUD */
+  .director-hud {
+    position: relative;
+    z-index: 20;
+    background: var(--bg-panel);
+    backdrop-filter: blur(14px);
+    border-top: 1px solid var(--border-subtle);
+    padding: 12px 16px 14px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .tracks-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 8px;
+  }
+
+  .rule-card {
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid var(--border-subtle);
+    border-radius: 12px;
+    padding: 9px 11px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    text-align: right;
+    color: var(--text-main);
+    font-family: inherit;
+  }
+
+  .rule-card:hover {
+    background: rgba(255, 255, 255, 0.06);
+  }
+
+  .rule-card.on {
+    border-color: rgba(246, 185, 59, 0.45);
+    background: linear-gradient(180deg, rgba(246, 185, 59, 0.09) 0%, rgba(255, 255, 255, 0.02) 100%);
+  }
+
+  .rule-card.off {
+    opacity: 0.52;
+  }
+
+  .rule-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 6px;
+  }
+
+  .rule-name {
+    font-size: 13px;
+    font-weight: 700;
+  }
+
+  .rule-pill {
+    font-size: 10px;
+    font-weight: 700;
+    padding: 2px 7px;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.08);
+    color: var(--text-muted);
+  }
+
+  .rule-card.on .rule-pill {
+    background: rgba(246, 185, 59, 0.22);
+    color: var(--gold-bright);
+  }
+
+  .rule-desc {
+    font-size: 11px;
+    color: var(--text-muted);
+    line-height: 1.35;
+  }
+
+  .timeline-bar {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .play-btn {
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    border: 1px solid rgba(246, 185, 59, 0.5);
+    background: linear-gradient(135deg, #f6b93b, #e58e26);
+    color: #090d16;
+    font-size: 14px;
+    font-weight: 900;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    transition: transform 0.15s ease;
+  }
+
+  .play-btn:hover {
+    transform: scale(1.06);
+  }
+
+  .timeline-canvas-wrap {
+    flex: 1;
+    height: 44px;
+    background: rgba(0, 0, 0, 0.35);
+    border: 1px solid var(--border-subtle);
+    border-radius: 10px;
+    overflow: hidden;
+    cursor: pointer;
+    position: relative;
+  }
+
+  canvas#timeline {
+    display: block;
+    width: 100%;
+    height: 100%;
+  }
+
+  .time-readout {
+    font-size: 11px;
+    font-variant-numeric: tabular-nums;
+    color: var(--text-muted);
+    min-width: 58px;
+    text-align: center;
+    direction: ltr;
+  }
+
+  @media (max-width: 760px) {
+    .tracks-grid {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+    .brand-sub {
+      display: none;
+    }
+    .rule-desc {
+      display: none;
+    }
+    .top-bar {
+      padding: 8px 10px;
+    }
+    .director-hud {
+      padding: 10px 10px 12px;
+    }
+  }
+</style>
+</head>
+<body>
+<div class="app-shell">
+  <!-- Top Bar -->
+  <header class="top-bar">
+    <div class="brand">
+      <div class="brand-dot"></div>
+      <div>
+        <div class="brand-title">مختبر الإخراج السينمائي</div>
+        <div class="brand-sub">تطبيق عملي بالكود لقواعد الحركة والإضاءة والكاميرا والصوت</div>
+      </div>
+    </div>
+
+    <div class="mode-tabs" role="tablist" aria-label="وضع العرض">
+      <button class="mode-btn active" id="btnModeDirected" type="button">المُوجَّه (Directed)</button>
+      <button class="mode-btn" id="btnModeSplit" type="button">مقارنة منقسمة</button>
+      <button class="mode-btn" id="btnModeFlat" type="button">برومبت عادي</button>
+    </div>
+
+    <div class="top-actions">
+      <button class="icon-btn" id="btnReplay" type="button" title="إعادة المشهد من البداية">↻ إعادة</button>
+      <button class="icon-btn" id="btnBlindTest" type="button" title="اختبار الصوت بعين مغمضة">🎧 اختبار الصوت</button>
+    </div>
+  </header>
+
+  <!-- Main Stage -->
+  <main class="stage-wrap" id="stageWrap">
+    <canvas id="stage"></canvas>
+
+    <div class="phase-banner" id="phaseBanner">
+      <div class="phase-tag" id="phaseTag">المرحلة 1 من 4</div>
+      <div class="phase-headline" id="phaseHeadline">دخول انسيابي <span class="accent">Ease In / Out</span></div>
+    </div>
+
+    <div class="split-badge left" id="splitLeft">برومبت عادي (One Prompt)</div>
+    <div class="split-badge right" id="splitRight">مُوجَّه (Directed)</div>
+
+    <button class="sound-prompt" id="btnUnlockSound" type="button">
+      <span>🔊</span>
+      <span>اضغط لتفعيل الصوت السينمائي ولحظة الصمت</span>
+    </button>
+
+    <div class="blind-overlay" id="blindOverlay">
+      <div class="blind-title">🎧 اختبار العين المغمضة</div>
+      <div class="blind-desc">
+        قاعدة المخرج: اسمع المشهد مرة وعينك مغمضة عشان تحس بوزن الحركة ولحظة الصمت قبل الذروة.
+      </div>
+      <button class="icon-btn active" id="btnExitBlind" type="button">إظهار الصورة مرة أخرى</button>
+    </div>
+  </main>
+
+  <!-- Bottom Director Controls -->
+  <section class="director-hud">
+    <div class="tracks-grid">
+      <button class="rule-card on" id="toggleMovement" type="button">
+        <div class="rule-top">
+          <span class="rule-name">1. الحركة (Movement)</span>
+          <span class="rule-pill" id="pillMovement">مُفعّل</span>
+        </div>
+        <div class="rule-desc">تسارع وتباطؤ، سحب للخلف قبل القفزة، واستمرارية الذيل والأجنحة.</div>
+      </button>
+
+      <button class="rule-card on" id="toggleLight" type="button">
+        <div class="rule-top">
+          <span class="rule-name">2. الإضاءة (Light)</span>
+          <span class="rule-pill" id="pillLight">مُفعّل</span>
+        </div>
+        <div class="rule-desc">نقطة إضاءة رئيسية واحدة وتباين عالٍ يوجّه العين تلقائياً.</div>
+      </button>
+
+      <button class="rule-card on" id="toggleCamera" type="button">
+        <div class="rule-top">
+          <span class="rule-name">3. الكاميرا (Camera)</span>
+          <span class="rule-pill" id="pillCamera">مُفعّل</span>
+        </div>
+        <div class="rule-desc">بداية ونهاية محددة، تقريب للتشويق، واهتزاز خفيف عند الذروة.</div>
+      </button>
+
+      <button class="rule-card on" id="toggleSound" type="button">
+        <div class="rule-top">
+          <span class="rule-name">4. الصوت (Sound)</span>
+          <span class="rule-pill" id="pillSound">مُفعّل</span>
+        </div>
+        <div class="rule-desc">صوت لكل حركة كبيرة + لحظة صمت درامية تسبق الانفجار.</div>
+      </button>
+    </div>
+
+    <div class="timeline-bar">
+      <button class="play-btn" id="btnPlayPause" type="button" aria-label="تشغيل أو إيقاف">⏸</button>
+      <div class="timeline-canvas-wrap" id="timelineWrap" title="اضغط للتنقل داخل المشهد">
+        <canvas id="timeline"></canvas>
+      </div>
+      <div class="time-readout" id="timeReadout">0.0s / 8.0s</div>
+    </div>
+  </section>
+</div>
+
+<script>
+(function () {
+  'use strict';
+
+  const DURATION = 8.0;
+
+  const state = {
+    mode: 'directed', // 'directed' | 'split' | 'flat'
+    rules: {
+      movement: true,
+      light: true,
+      camera: true,
+      sound: true
+    },
+    playing: true,
+    time: 0,
+    splitRatio: 0.5,
+    draggingSplit: false,
+    blindTest: false,
+    audioUnlocked: false,
+    lastPhase: -1,
+    triggeredCues: {
+      intro: false,
+      anticipation: false,
+      silence: false,
+      burst: false,
+      settle: false
+    }
+  };
+
+  // DOM refs
+  const stageCanvas = document.getElementById('stage');
+  const ctx = stageCanvas.getContext('2d');
+  const stageWrap = document.getElementById('stageWrap');
+  const timelineCanvas = document.getElementById('timeline');
+  const tctx = timelineCanvas.getContext('2d');
+  const timelineWrap = document.getElementById('timelineWrap');
+
+  const phaseTag = document.getElementById('phaseTag');
+  const phaseHeadline = document.getElementById('phaseHeadline');
+  const splitLeft = document.getElementById('splitLeft');
+  const splitRight = document.getElementById('splitRight');
+  const btnUnlockSound = document.getElementById('btnUnlockSound');
+  const blindOverlay = document.getElementById('blindOverlay');
+  const timeReadout = document.getElementById('timeReadout');
+  const btnPlayPause = document.getElementById('btnPlayPause');
+
+  const btnModeDirected = document.getElementById('btnModeDirected');
+  const btnModeSplit = document.getElementById('btnModeSplit');
+  const btnModeFlat = document.getElementById('btnModeFlat');
+  const btnReplay = document.getElementById('btnReplay');
+  const btnBlindTest = document.getElementById('btnBlindTest');
+  const btnExitBlind = document.getElementById('btnExitBlind');
+
+  const ruleButtons = {
+    movement: { btn: document.getElementById('toggleMovement'), pill: document.getElementById('pillMovement') },
+    light: { btn: document.getElementById('toggleLight'), pill: document.getElementById('pillLight') },
+    camera: { btn: document.getElementById('toggleCamera'), pill: document.getElementById('pillCamera') },
+    sound: { btn: document.getElementById('toggleSound'), pill: document.getElementById('pillSound') }
+  };
+
+  // --- Easing & Math Helpers ---
+  const clamp = (v, min, max) => Math.max(min, Math.min(max, v));
+  const lerp = (a, b, t) => a + (b - a) * t;
+  const smoothstep = (e0, e1, x) => {
+    const t = clamp((x - e0) / (e1 - e0), 0, 1);
+    return t * t * (3 - 2 * t);
+  };
+  const easeOutCubic = t => 1 - Math.pow(1 - clamp(t, 0, 1), 3);
+  const easeInOutCubic = t => {
+    const x = clamp(t, 0, 1);
+    return x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2;
+  };
+  const easeOutBack = t => {
+    const x = clamp(t, 0, 1);
+    const c1 = 1.70158;
+    const c3 = c1 + 1;
+    return 1 + c3 * Math.pow(x - 1, 3) + c1 * Math.pow(x - 1, 2);
+  };
+
+  // --- Ember Particle System ---
+  const embers = [];
+  for (let i = 0; i < 85; i++) {
+    embers.push({
+      x: (Math.random() - 0.5) * 650,
+      y: (Math.random() - 0.5) * 520,
+      vx: (Math.random() - 0.5) * 14,
+      vy: -12 - Math.random() * 28,
+      size: 1.2 + Math.random() * 2.8,
+      alpha: Math.random(),
+      phase: Math.random() * Math.PI * 2,
+      burstAngle: Math.random() * Math.PI * 2,
+      burstSpeed: 60 + Math.random() * 240
+    });
+  }
+
+  // --- Web Audio Synthesizer (Pure Code Sound Design) ---
+  let audioCtx = null;
+  let masterGain = null;
+  let padGain = null;
+
+  function initAudio() {
+    if (audioCtx) {
+      if (audioCtx.state === 'suspended') audioCtx.resume();
+      state.audioUnlocked = true;
+      btnUnlockSound.classList.add('hidden');
+      return;
+    }
+    const AC = window.AudioContext || window.webkitAudioContext;
+    if (!AC) return;
+    audioCtx = new AC();
+    masterGain = audioCtx.createGain();
+    masterGain.gain.value = 0.72;
+    masterGain.connect(audioCtx.destination);
+
+    // Subtle dark cinematic drone pad
+    padGain = audioCtx.createGain();
+    padGain.gain.value = 0.0;
+    padGain.connect(masterGain);
+
+    const freqs = [55, 110, 164.81];
+    freqs.forEach((f, idx) => {
+      const osc = audioCtx.createOscillator();
+      const g = audioCtx.createGain();
+      osc.type = idx === 0 ? 'sine' : 'triangle';
+      osc.frequency.value = f;
+      g.gain.value = idx === 0 ? 0.14 : 0.04;
+      const filter = audioCtx.createBiquadFilter();
+      filter.type = 'lowpass';
+      filter.frequency.value = 340;
+      osc.connect(filter);
+      filter.connect(g);
+      g.connect(padGain);
+      osc.start();
+    });
+
+    state.audioUnlocked = true;
+    btnUnlockSound.classList.add('hidden');
+  }
+
+  function soundEnabledNow() {
+    if (!audioCtx || !state.audioUnlocked || !state.playing) return false;
+    if (state.mode === 'flat') return false;
+    return state.rules.sound;
+  }
+
+  function playWhoosh(duration, startFreq, endFreq, vol) {
+    if (!soundEnabledNow()) return;
+    const now = audioCtx.currentTime;
+    const bufferSize = Math.floor(audioCtx.sampleRate * duration);
+    const buffer = audioCtx.createBuffer(1, bufferSize, audioCtx.sampleRate);
+    const data = buffer.getChannelData(0);
+    for (let i = 0; i < bufferSize; i++) {
+      data[i] = (Math.random() * 2 - 1) * 0.5;
+    }
+    const noise = audioCtx.createBufferSource();
+    noise.buffer = buffer;
+
+    const filter = audioCtx.createBiquadFilter();
+    filter.type = 'bandpass';
+    filter.Q.value = 2.4;
+    filter.frequency.setValueAtTime(startFreq, now);
+    filter.frequency.exponentialRampToValueAtTime(endFreq, now + duration);
+
+    const gain = audioCtx.createGain();
+    gain.gain.setValueAtTime(0.001, now);
+    gain.gain.linearRampToValueAtTime(vol, now + duration * 0.65);
+    gain.gain.exponentialRampToValueAtTime(0.001, now + duration);
+
+    noise.connect(filter);
+    filter.connect(gain);
+    gain.connect(masterGain);
+    noise.start(now);
+    noise.stop(now + duration + 0.05);
+  }
+
+  function playImpactBoom() {
+    if (!soundEnabledNow()) return;
+    const now = audioCtx.currentTime;
+
+    // Deep sub-bass drop
+    const sub = audioCtx.createOscillator();
+    const subGain = audioCtx.createGain();
+    sub.type = 'sine';
+    sub.frequency.setValueAtTime(140, now);
+    sub.frequency.exponentialRampToValueAtTime(34, now + 0.75);
+    subGain.gain.setValueAtTime(0.65, now);
+    subGain.gain.exponentialRampToValueAtTime(0.001, now + 1.15);
+    sub.connect(subGain);
+    subGain.connect(masterGain);
+    sub.start(now);
+    sub.stop(now + 1.2);
+
+    // Golden shimmer chord (A major 9th)
+    const notes = [440, 554.37, 659.25, 987.77, 1318.5];
+    notes.forEach((freq, i) => {
+      const osc = audioCtx.createOscillator();
+      const g = audioCtx.createGain();
+      osc.type = i % 2 === 0 ? 'sine' : 'triangle';
+      osc.frequency.setValueAtTime(freq, now + i * 0.03);
+      g.gain.setValueAtTime(0.001, now + i * 0.03);
+      g.gain.linearRampToValueAtTime(0.075 / (1 + i * 0.25), now + 0.08 + i * 0.03);
+      g.gain.exponentialRampToValueAtTime(0.0008, now + 2.1);
+      osc.connect(g);
+      g.connect(masterGain);
+      osc.start(now + i * 0.03);
+      osc.stop(now + 2.2);
+    });
+
+    // Wing burst air blast
+    playWhoosh(0.55, 240, 1400, 0.35);
+  }
+
+  function updateAudioCues(t) {
+    if (!audioCtx || !padGain) return;
+    const active = soundEnabledNow();
+    const now = audioCtx.currentTime;
+
+    // Dramatic silence beat between 3.5s and 4.1s!
+    const isSilenceBeat = t >= 3.5 && t < 4.1;
+    const targetPad = (!active || isSilenceBeat) ? 0.0 : 0.38;
+    padGain.gain.setTargetAtTime(targetPad, now, isSilenceBeat ? 0.03 : 0.18);
+
+    if (!active) return;
+
+    if (t >= 0.1 && !state.triggeredCues.intro) {
+      state.triggeredCues.intro = true;
+      playWhoosh(0.9, 160, 480, 0.18);
+    }
+    if (t >= 2.25 && !state.triggeredCues.anticipation) {
+      state.triggeredCues.anticipation = true;
+      playWhoosh(1.15, 220, 920, 0.24);
+    }
+    if (t >= 4.1 && !state.triggeredCues.burst) {
+      state.triggeredCues.burst = true;
+      playImpactBoom();
+    }
+    if (t >= 5.7 && !state.triggeredCues.settle) {
+      state.triggeredCues.settle = true;
+      playWhoosh(0.7, 520, 190, 0.12);
+    }
+  }
+
+  function resetCues() {
+    state.triggeredCues = {
+      intro: false,
+      anticipation: false,
+      silence: false,
+      burst: false,
+      settle: false
+    };
+  }
+
+  // --- Kinematics Model (Directed vs. Flat Linear) ---
+  function computePose(t, useMovement, useCamera) {
+    if (!useMovement) {
+      // Flat, robotic, constant linear motion ("One Prompt" default)
+      const lin = (t % 2.0) / 2.0;
+      const tri = lin < 0.5 ? lin * 2 : (1 - lin) * 2; // linear triangle wave
+      return {
+        bodyY: lerp(22, -22, tri),
+        bodyScale: 1.0,
+        wingSpread: lerp(0.55, 0.95, tri),
+        wingFlap: lerp(-0.22, 0.28, tri),
+        featherLag: 0,
+        tailWhip: 0,
+        crestLag: 0,
+        glowIntensity: 0.35,
+        burstProgress: 0,
+        silencePulse: 0,
+        camZoom: 1.0,
+        camY: 0,
+        camShakeX: 0,
+        camShakeY: 0
+      };
+    }
+
+    // DIRECTED KINEMATICS (Disney 12 Principles: Ease, Anticipation, Overshoot, Follow-through)
+    let bodyY = 0;
+    let bodyScale = 1.0;
+    let wingSpread = 0.85;
+    let wingFlap = 0;
+    let featherLag = 0;
+    let tailWhip = 0;
+    let crestLag = 0;
+    let glowIntensity = 0.72;
+    let burstProgress = 0;
+    let silencePulse = 0;
+
+    // Camera Choreography
+    let camZoom = 1.0;
+    let camY = 0;
+    let camShakeX = 0;
+    let camShakeY = 0;
+
+    if (t < 2.2) {
+      // Phase 1: Ease-in / Ease-out majestic glide
+      const p = t / 2.2;
+      const e = easeInOutCubic(p);
+      bodyY = lerp(55, -8, e) + Math.sin(p * Math.PI * 2) * 8;
+      wingFlap = Math.sin(p * Math.PI * 2 - 0.3) * 0.32;
+      wingSpread = lerp(0.72, 0.94, easeOutCubic(p));
+      featherLag = Math.cos(p * Math.PI * 2 - 0.3) * 0.26;
+      tailWhip = Math.sin(p * Math.PI * 2 - 1.0) * 0.22;
+      crestLag = -Math.sin(p * Math.PI * 2 - 0.6) * 0.15;
+      glowIntensity = lerp(0.55, 0.85, e);
+
+      camZoom = lerp(0.84, 1.0, e);
+      camY = lerp(24, 0, e);
+    } else if (t < 3.5) {
+      // Phase 2: Anticipation (Pull back before the jump!)
+      const p = (t - 2.2) / 1.3;
+      const e = easeInOutCubic(p);
+      bodyY = lerp(-8, 42, e);
+      bodyScale = lerp(1.0, 0.86, e);
+      wingSpread = lerp(0.94, 0.42, e);
+      wingFlap = lerp(0.0, -0.58, e);
+      featherLag = lerp(0.15, -0.45, e);
+      tailWhip = lerp(0.0, -0.35, e);
+      crestLag = lerp(0.0, 0.38, e);
+      glowIntensity = lerp(0.85, 1.15, e);
+
+      camZoom = lerp(1.0, 1.14, e);
+      camY = lerp(0, 18, e);
+    } else if (t < 4.1) {
+      // Phase 3: Suspended Silence Beat (pure tension before impact)
+      const p = (t - 3.5) / 0.6;
+      const microTremble = Math.sin(p * Math.PI * 10) * 1.5 * p;
+      bodyY = 42 + microTremble;
+      bodyScale = 0.86 - p * 0.03;
+      wingSpread = 0.42 - p * 0.04;
+      wingFlap = -0.58 - p * 0.06;
+      featherLag = -0.45;
+      tailWhip = -0.35 + Math.sin(p * Math.PI) * 0.08;
+      crestLag = 0.42;
+      glowIntensity = lerp(1.15, 1.55, easeInOutCubic(p));
+      silencePulse = p;
+
+      camZoom = lerp(1.14, 1.19, easeOutCubic(p));
+      camY = 18;
+    } else if (t < 5.4) {
+      // Phase 4: Explosive Climax Burst with Overshoot!
+      const p = (t - 4.1) / 1.3;
+      const eBack = easeOutBack(Math.min(1, p * 1.45));
+      const eFast = easeOutCubic(Math.min(1, p * 1.8));
+      bodyY = lerp(42, -26, eBack);
+      bodyScale = lerp(0.83, 1.07, eBack);
+      wingSpread = lerp(0.38, 1.14, eBack);
+      wingFlap = lerp(-0.64, 0.42, eFast) - Math.sin(p * Math.PI) * 0.14;
+      // Outer tips trail behind dramatically
+      featherLag = Math.sin(p * Math.PI * 1.35) * 0.58 * (1 - p * 0.35);
+      tailWhip = Math.sin(p * Math.PI * 1.6 - 0.5) * 0.65 * (1 - p * 0.25);
+      crestLag = -Math.sin(p * Math.PI * 1.4) * 0.45 * (1 - p * 0.3);
+      glowIntensity = lerp(1.85, 1.1, easeOutCubic(p));
+      burstProgress = p;
+
+      // Impact camera pull-back + damped micro-shake
+      camZoom = lerp(1.19, 0.94, easeOutCubic(p));
+      camY = lerp(18, -10, easeOutCubic(p));
+      const shakeAmp = Math.exp(-p * 6.5) * 9.5;
+      camShakeX = Math.sin(t * 95) * shakeAmp;
+      camShakeY = Math.cos(t * 112) * shakeAmp;
+    } else {
+      // Phase 5: Follow-Through & Overlapping Action (Body stops, parts keep settling!)
+      const p = (t - 5.4) / (DURATION - 5.4);
+      const decay = Math.exp(-p * 3.1);
+      bodyY = lerp(-26, -6, easeOutCubic(p));
+      bodyScale = lerp(1.07, 1.0, easeOutCubic(p));
+      wingSpread = lerp(1.14, 0.96, easeOutCubic(p));
+      wingFlap = Math.sin(p * Math.PI * 2.2) * 0.14 * decay;
+      // Delayed harmonic settling on feathers, tail & crest
+      featherLag = Math.sin(p * Math.PI * 3.1 - 0.7) * 0.38 * decay;
+      tailWhip = Math.sin(p * Math.PI * 2.8 - 1.2) * 0.52 * decay;
+      crestLag = Math.sin(p * Math.PI * 3.4 - 0.9) * 0.32 * decay;
+      glowIntensity = lerp(1.1, 0.85, p);
+
+      camZoom = lerp(0.94, 0.98, easeInOutCubic(p));
+      camY = lerp(-10, 0, easeInOutCubic(p));
+    }
+
+    if (!useCamera) {
+      camZoom = 1.0;
+      camY = 0;
+      camShakeX = 0;
+      camShakeY = 0;
+    }
+
+    return {
+      bodyY,
+      bodyScale,
+      wingSpread,
+      wingFlap,
+      featherLag,
+      tailWhip,
+      crestLag,
+      glowIntensity,
+      burstProgress,
+      silencePulse,
+      camZoom,
+      camY,
+      camShakeX,
+      camShakeY
+    };
+  }
+
+  // --- Procedural Phoenix Renderer (100% Code) ---
+  function drawPhoenixScene(W, H, t, opts) {
+    const { useMovement, useLight, useCamera } = opts;
+    const pose = computePose(t, useMovement, useCamera);
+
+    // 1. Background
+    if (useLight) {
+      const bgGrad = ctx.createRadialGradient(W * 0.5, H * 0.48, 20, W * 0.5, H * 0.5, Math.max(W, H) * 0.72);
+      bgGrad.addColorStop(0, '#171d2c');
+      bgGrad.addColorStop(0.45, '#0b0f19');
+      bgGrad.addColorStop(1, '#04060c');
+      ctx.fillStyle = bgGrad;
+    } else {
+      // Uniform cheap flat lighting
+      ctx.fillStyle = '#1b202b';
+    }
+    ctx.fillRect(0, 0, W, H);
+
+    // Subtle viewfinder corners (director aesthetic)
+    const padX = Math.min(W * 0.08, 60);
+    const padY = Math.min(H * 0.1, 50);
+    const cornerLen = 18;
+    ctx.save();
+    ctx.strokeStyle = useLight ? 'rgba(246, 185, 59, 0.28)' : 'rgba(255, 255, 255, 0.14)';
+    ctx.lineWidth = 1.4;
+    const corners = [
+      [padX, padY, 1, 1],
+      [W - padX, padY, -1, 1],
+      [padX, H - padY, 1, -1],
+      [W - padX, H - padY, -1, -1]
+    ];
+    corners.forEach(([cx, cy, dx, dy]) => {
+      ctx.beginPath();
+      ctx.moveTo(cx, cy + dy * cornerLen);
+      ctx.lineTo(cx, cy);
+      ctx.lineTo(cx + dx * cornerLen, cy);
+      ctx.stroke();
+    });
+    ctx.restore();
+
+    const baseScale = Math.min(W, H) / 480;
+
+    ctx.save();
+    // Apply Camera Transform
+    ctx.translate(W * 0.5 + pose.camShakeX, H * 0.51 + pose.camY + pose.camShakeY);
+    ctx.scale(pose.camZoom * baseScale, pose.camZoom * baseScale);
+
+    // 2. Single Focal-Point Atmospheric Bloom (Rule 2: Light)
+    if (useLight) {
+      ctx.save();
+      ctx.globalCompositeOperation = 'lighter';
+      const bloomRadius = 210 * (0.85 + pose.glowIntensity * 0.25);
+      const bloom = ctx.createRadialGradient(0, pose.bodyY - 12, 8, 0, pose.bodyY - 12, bloomRadius);
+      bloom.addColorStop(0, `rgba(255, 224, 130, ${0.42 * pose.glowIntensity})`);
+      bloom.addColorStop(0.28, `rgba(246, 146, 38, ${0.22 * pose.glowIntensity})`);
+      bloom.addColorStop(0.65, `rgba(180, 52, 20, ${0.07 * pose.glowIntensity})`);
+      bloom.addColorStop(1, 'rgba(0, 0, 0, 0)');
+      ctx.fillStyle = bloom;
+      ctx.beginPath();
+      ctx.arc(0, pose.bodyY - 12, bloomRadius, 0, Math.PI * 2);
+      ctx.fill();
+
+      // Silence beat golden tension ring
+      if (pose.silencePulse > 0) {
+        const ringR = lerp(110, 42, easeOutCubic(pose.silencePulse));
+        ctx.strokeStyle = `rgba(255, 218, 121, ${0.65 * Math.sin(pose.silencePulse * Math.PI)})`;
+        ctx.lineWidth = 2;
+        ctx.beginPath();
+        ctx.arc(0, pose.bodyY - 10, ringR, 0, Math.PI * 2);
+        ctx.stroke();
+      }
+
+      // Climax shockwave ring
+      if (pose.burstProgress > 0 && pose.burstProgress < 0.85) {
+        const bp = pose.burstProgress / 0.85;
+        const shockR = lerp(35, 260, easeOutCubic(bp));
+        ctx.strokeStyle = `rgba(255, 210, 110, ${(1 - bp) * 0.55})`;
+        ctx.lineWidth = 3 * (1 - bp) + 0.5;
+        ctx.beginPath();
+        ctx.arc(0, pose.bodyY - 10, shockR, 0, Math.PI * 2);
+        ctx.stroke();
+      }
+      ctx.restore();
+    }
+
+    // 3. Draw Phoenix Centered at bodyY
+    ctx.save();
+    ctx.translate(0, pose.bodyY);
+    ctx.scale(pose.bodyScale, pose.bodyScale);
+
+    // --- 7 Flowing Tail Plumes (with Follow-Through Spring Physics) ---
+    const tailCount = 7;
+    for (let i = 0; i < tailCount; i++) {
+      const norm = (i - (tailCount - 1) / 2) / ((tailCount - 1) / 2); // -1 to 1
+      const distFromCenter = Math.abs(norm);
+      const len = 135 - distFromCenter * 34;
+      const baseAngle = Math.PI / 2 + norm * 0.42;
+      const lagAngle = pose.tailWhip * (0.7 + distFromCenter * 0.6) * (norm >= 0 ? 1 : -1)
+        + Math.sin(t * 2.6 + i * 0.7) * (useMovement ? 0.05 : 0);
+
+      const startX = norm * 9;
+      const startY = 38;
+      const cp1X = startX + Math.cos(baseAngle + lagAngle * 0.5) * len * 0.45;
+      const cp1Y = startY + Math.sin(baseAngle + lagAngle * 0.5) * len * 0.45;
+      const endX = startX + Math.cos(baseAngle + lagAngle) * len;
+      const endY = startY + Math.sin(baseAngle + lagAngle) * len;
+
+      // Tail plume stem
+      ctx.beginPath();
+      ctx.moveTo(startX, startY);
+      ctx.quadraticCurveTo(cp1X, cp1Y, endX, endY);
+      if (useLight) {
+        const tg = ctx.createLinearGradient(startX, startY, endX, endY);
+        tg.addColorStop(0, '#c0481e');
+        tg.addColorStop(0.65, '#f08c2b');
+        tg.addColorStop(1, '#ffe28a');
+        ctx.strokeStyle = tg;
+        ctx.lineWidth = 3.2 - distFromCenter * 0.9;
+      } else {
+        ctx.strokeStyle = '#735747';
+        ctx.lineWidth = 3.0;
+      }
+      ctx.lineCap = 'round';
+      ctx.stroke();
+
+      // Glowing tail eye-orb at tip
+      if (useLight) {
+        ctx.save();
+        ctx.globalCompositeOperation = 'lighter';
+        const orbR = 14 - distFromCenter * 2.5;
+        const orbGrad = ctx.createRadialGradient(endX, endY, 1, endX, endY, orbR);
+        orbGrad.addColorStop(0, '#ffffff');
+        orbGrad.addColorStop(0.32, '#ffe082');
+        orbGrad.addColorStop(0.68, 'rgba(246, 130, 30, 0.55)');
+        orbGrad.addColorStop(1, 'rgba(246, 130, 30, 0)');
+        ctx.fillStyle = orbGrad;
+        ctx.beginPath();
+        ctx.arc(endX, endY, orbR, 0, Math.PI * 2);
+        ctx.fill();
+        ctx.restore();
+
+        ctx.fillStyle = '#fff5cc';
+        ctx.beginPath();
+        ctx.ellipse(endX, endY, 4.2, 6.2, baseAngle + lagAngle - Math.PI / 2, 0, Math.PI * 2);
+        ctx.fill();
+      } else {
+        ctx.fillStyle = '#8b6a56';
+        ctx.beginPath();
+        ctx.ellipse(endX, endY, 4.5, 6.5, baseAngle - Math.PI / 2, 0, Math.PI * 2);
+        ctx.fill();
+      }
+    }
+
+    // --- Articulated Layered Wings (Left & Right) ---
+    [-1, 1].forEach(side => {
+      ctx.save();
+      ctx.scale(side, 1);
+
+      const shoulderX = 10;
+      const shoulderY = -12;
+      const spread = pose.wingSpread;
+      const flap = pose.wingFlap;
+
+      // 3 Layers of Feathers: Primary (outer), Secondary (mid), Coverts (inner glow)
+      const layers = [
+        { count: 11, minLen: 88, maxLen: 162, width: 11.5, yOff: 0, darkColor: '#694b3b', c0: '#6e1d1b', c1: '#c84b20', c2: '#f6a83b' },
+        { count: 9, minLen: 56, maxLen: 112, width: 10.5, yOff: -4, darkColor: '#7a5846', c0: '#9e2e1b', c1: '#e66c22', c2: '#ffd06b' },
+        { count: 7, minLen: 32, maxLen: 68, width: 9.5, yOff: -7, darkColor: '#886450', c0: '#d8661f', c1: '#f8ad3c', c2: '#fff0b3' }
+      ];
+
+      layers.forEach((layer, lIdx) => {
+        for (let i = 0; i < layer.count; i++) {
+          const frac = i / (layer.count - 1); // 0 = inner, 1 = wingtip
+          // Progressive phase lag so outer feathers whip after inner wing
+          const tipLag = pose.featherLag * Math.pow(frac, 1.55);
+          const angle = lerp(0.82, -0.58, frac) * spread + flap * (0.65 + frac * 0.55) + tipLag;
+          const fLen = lerp(layer.minLen, layer.maxLen, Math.pow(frac, 0.7)) * (0.75 + spread * 0.3);
+          const archX = shoulderX + frac * 42 * spread;
+          const archY = shoulderY + layer.yOff - Math.sin(frac * Math.PI) * 16 + flap * frac * 28;
+
+          ctx.save();
+          ctx.translate(archX, archY);
+          ctx.rotate(angle);
+
+          ctx.beginPath();
+          ctx.moveTo(0, -layer.width * 0.38);
+          ctx.quadraticCurveTo(fLen * 0.52, -layer.width * 0.72, fLen, 0);
+          ctx.quadraticCurveTo(fLen * 0.52, layer.width * 0.62, 0, layer.width * 0.38);
+          ctx.closePath();
+
+          if (useLight) {
+            const fg = ctx.createLinearGradient(0, 0, fLen, 0);
+            fg.addColorStop(0, layer.c0);
+            fg.addColorStop(0.55, layer.c1);
+            fg.addColorStop(1, layer.c2);
+            ctx.fillStyle = fg;
+            ctx.fill();
+
+            // Rim highlight on top edge of feather
+            ctx.strokeStyle = `rgba(255, 232, 160, ${0.22 + (lIdx === 2 ? 0.32 : 0.12) * pose.glowIntensity})`;
+            ctx.lineWidth = 0.9;
+            ctx.stroke();
+          } else {
+            ctx.fillStyle = layer.darkColor;
+            ctx.fill();
+          }
+          ctx.restore();
+        }
+      });
+      ctx.restore();
+    });
+
+    // --- Sculpted Torso, Neck & Head ---
+    ctx.beginPath();
+    ctx.moveTo(0, -68); // head top
+    ctx.bezierCurveTo(13, -64, 15, -42, 20, -14); // right neck/chest
+    ctx.bezierCurveTo(23, 12, 13, 36, 0, 48); // right lower body
+    ctx.bezierCurveTo(-13, 36, -23, 12, -20, -14); // left lower body
+    ctx.bezierCurveTo(-15, -42, -13, -64, 0, -68); // left neck
+    ctx.closePath();
+
+    if (useLight) {
+      const bodyGrad = ctx.createRadialGradient(0, -14, 3, 0, -4, 64);
+      bodyGrad.addColorStop(0, '#fffce6');
+      bodyGrad.addColorStop(0.28, '#ffd466');
+      bodyGrad.addColorStop(0.62, '#e3641c');
+      bodyGrad.addColorStop(1, '#7c1f14');
+      ctx.fillStyle = bodyGrad;
+    } else {
+      ctx.fillStyle = '#8b6652';
+    }
+    ctx.fill();
+
+    // Beak & Crown Crest Plumes
+    ctx.fillStyle = useLight ? '#fff2b2' : '#9c7863';
+    ctx.beginPath();
+    ctx.moveTo(-4, -64);
+    ctx.lineTo(0, -76);
+    ctx.lineTo(4, -64);
+    ctx.closePath();
+    ctx.fill();
+
+    // 3 Crest Plumes with Follow-Through
+    [-1, 0, 1].forEach(c => {
+      const cx = c * 3;
+      const cy = -66;
+      const cAngle = -Math.PI / 2 + c * 0.36 + pose.crestLag * 0.7;
+      const cLen = c === 0 ? 28 : 22;
+      const ex = cx + Math.cos(cAngle) * cLen;
+      const ey = cy + Math.sin(cAngle) * cLen;
+      ctx.beginPath();
+      ctx.moveTo(cx, cy);
+      ctx.quadraticCurveTo(cx + c * 6, cy - cLen * 0.55, ex, ey);
+      ctx.strokeStyle = useLight ? '#ffe082' : '#8b6652';
+      ctx.lineWidth = 2;
+      ctx.stroke();
+
+      ctx.fillStyle = useLight ? '#ffffff' : '#9c7863';
+      ctx.beginPath();
+      ctx.arc(ex, ey, 2.8, 0, Math.PI * 2);
+      ctx.fill();
+    });
+
+    // Intense Core Hotspot (Single Bright Spot Rule!)
+    if (useLight) {
+      ctx.save();
+      ctx.globalCompositeOperation = 'lighter';
+      const coreR = 38 * (0.85 + pose.glowIntensity * 0.25);
+      const core = ctx.createRadialGradient(0, -14, 1, 0, -14, coreR);
+      core.addColorStop(0, 'rgba(255, 255, 255, 0.95)');
+      core.addColorStop(0.35, 'rgba(255, 224, 128, 0.62)');
+      core.addColorStop(1, 'rgba(246, 130, 30, 0)');
+      ctx.fillStyle = core;
+      ctx.beginPath();
+      ctx.arc(0, -14, coreR, 0, Math.PI * 2);
+      ctx.fill();
+      ctx.restore();
+    }
+
+    ctx.restore(); // end phoenix local transform
+
+    // 4. Floating Golden Ember Particles (Only when Light is ON)
+    if (useLight) {
+      ctx.save();
+      ctx.globalCompositeOperation = 'lighter';
+      embers.forEach(p => {
+        let px = p.x + Math.sin(t * 1.1 + p.phase) * 18;
+        let py = ((p.y + t * p.vy + 260) % 520) - 260;
+
+        // Burst push during climax
+        if (pose.burstProgress > 0) {
+          const push = easeOutCubic(pose.burstProgress) * p.burstSpeed * 0.55;
+          px += Math.cos(p.burstAngle) * push;
+          py += Math.sin(p.burstAngle) * push;
+        }
+
+        const twinkle = 0.35 + 0.65 * Math.abs(Math.sin(t * 2.8 + p.phase));
+        const r = p.size * (0.8 + pose.glowIntensity * 0.3);
+        ctx.fillStyle = `rgba(255, 214, 112, ${twinkle * 0.78})`;
+        ctx.beginPath();
+        ctx.arc(px, py, r, 0, Math.PI * 2);
+        ctx.fill();
+      });
+      ctx.restore();
+    }
+
+    ctx.restore(); // end camera transform
+
+    // 5. Cinematic Vignette (Focuses eye to center bright spot)
+    if (useLight) {
+      const vig = ctx.createRadialGradient(W * 0.5, H * 0.5, Math.min(W, H) * 0.28, W * 0.5, H * 0.5, Math.max(W, H) * 0.74);
+      vig.addColorStop(0, 'rgba(0,0,0,0)');
+      vig.addColorStop(1, 'rgba(2, 4, 9, 0.76)');
+      ctx.fillStyle = vig;
+      ctx.fillRect(0, 0, W, H);
+    }
+  }
+
+  // --- Update Phase Caption ---
+  function updatePhaseBanner(t) {
+    let idx = 0;
+    let tag = '';
+    let html = '';
+
+    if (state.mode === 'flat') {
+      tag = 'برومبت عادي (بدون إخراج)';
+      html = 'سرعة ثابتة وإضاءة مسطّحة <span class="accent">بلا روح</span>';
+      idx = 99;
+    } else if (state.mode === 'split') {
+      tag = 'اسحب الخط الفاصل للمقارنة';
+      html = 'نفس الكود — <span class="accent">الإخراج هو الفرق</span>';
+      idx = 98;
+    } else if (t < 2.2) {
+      idx = 0;
+      tag = '1 / 4 — الحركة والكاميرا';
+      html = 'دخول انسيابي <span class="accent">Ease In / Out</span> مع تقريب ناعم';
+    } else if (t < 3.5) {
+      idx = 1;
+      tag = '2 / 4 — التحضير (Anticipation)';
+      html = 'سحب خفيف للخلف <span class="accent">قبل القفزة</span>';
+    } else if (t < 4.1) {
+      idx = 2;
+      tag = '3 / 4 — لحظة الصمت (Silence Beat)';
+      html = 'سكون تام <span class="accent">يضاعف وزن الذروة</span>';
+    } else if (t < 5.4) {
+      idx = 3;
+      tag = '4 / 4 — الذروة والصوت والإضاءة';
+      html = 'بؤرة ضوء واحدة + <span class="accent">ضربة صوتية واهتزاز كاميرا</span>';
+    } else {
+      idx = 4;
+      tag = 'الاستمرارية (Follow-Through)';
+      html = 'الجسم يثبت.. <span class="accent">والذيل والأجنحة تكمل الحركة</span>';
+    }
+
+    if (idx !== state.lastPhase) {
+      state.lastPhase = idx;
+      phaseTag.textContent = tag;
+      phaseHeadline.innerHTML = html;
+    }
+  }
+
+  // --- Render 4-Track Director Timeline ---
+  function drawTimeline() {
+    const W = timelineCanvas.width;
+    const H = timelineCanvas.height;
+    const dpr = window.devicePixelRatio || 1;
+    tctx.clearRect(0, 0, W, H);
+
+    const progress = state.time / DURATION;
+    const rows = [
+      { key: 'movement', y: H * 0.22 },
+      { key: 'light', y: H * 0.44 },
+      { key: 'camera', y: H * 0.66 },
+      { key: 'sound', y: H * 0.86 }
+    ];
+
+    const isFlat = state.mode === 'flat';
+
+    rows.forEach((row, rIdx) => {
+      const enabled = !isFlat && state.rules[row.key];
+      tctx.save();
+      tctx.strokeStyle = enabled ? '#f6b93b' : 'rgba(148, 163, 184, 0.28)';
+      tctx.lineWidth = 1.6 * dpr;
+
+      if (row.key === 'movement') {
+        tctx.beginPath();
+        for (let x = 0; x <= W; x += 4) {
+          const p = x / W;
+          const amp = enabled ? (Math.sin(p * Math.PI * 3.5) * 4.5 * dpr * (p > 0.44 && p < 0.51 ? 0.15 : 1)) : 0;
+          const yy = row.y + amp;
+          if (x === 0) tctx.moveTo(x, yy);
+          else tctx.lineTo(x, yy);
+        }
+        tctx.stroke();
+      } else if (row.key === 'light') {
+        const barH = 4 * dpr;
+        if (enabled) {
+          const lg = tctx.createLinearGradient(0, 0, W, 0);
+          lg.addColorStop(0, 'rgba(246, 185, 59, 0.25)');
+          lg.addColorStop(0.45, 'rgba(246, 185, 59, 0.55)');
+          lg.addColorStop(0.54, '#fff2b2');
+          lg.addColorStop(0.75, 'rgba(246, 185, 59, 0.45)');
+          lg.addColorStop(1, 'rgba(246, 185, 59, 0.25)');
+          tctx.fillStyle = lg;
+        } else {
+          tctx.fillStyle = 'rgba(148, 163, 184, 0.22)';
+        }
+        tctx.fillRect(0, row.y - barH / 2, W, barH);
+      } else if (row.key === 'camera') {
+        tctx.beginPath();
+        for (let x = 0; x <= W; x += 4) {
+          const p = x / W;
+          const curve = enabled ? Math.sin(p * Math.PI * 2.1 - 0.5) * 4 * dpr : 0;
+          const yy = row.y + curve;
+          if (x === 0) tctx.moveTo(x, yy);
+          else tctx.lineTo(x, yy);
+        }
+        tctx.stroke();
+      } else if (row.key === 'sound') {
+        const bars = 68;
+        const step = W / bars;
+        for (let i = 0; i < bars; i++) {
+          const p = i / bars;
+          // Silence beat gap between 0.43 and 0.51
+          const inSilence = p >= 0.435 && p <= 0.51;
+          const inBurst = p > 0.51 && p < 0.68;
+          let h = 2 * dpr;
+          if (enabled) {
+            if (inSilence) h = 1 * dpr;
+            else if (inBurst) h = (6 + Math.abs(Math.sin(i * 1.9)) * 7) * dpr;
+            else h = (2 + Math.abs(Math.sin(i * 1.3)) * 4) * dpr;
+          }
+          tctx.fillStyle = enabled ? (inSilence ? 'rgba(255,255,255,0.2)' : '#f6b93b') : 'rgba(148,163,184,0.25)';
+          tctx.fillRect(i * step, row.y - h / 2, Math.max(1.5, step * 0.55), h);
+        }
+      }
+      tctx.restore();
+    });
+
+    // Playhead
+    const px = progress * W;
+    tctx.strokeStyle = '#ffffff';
+    tctx.lineWidth = 2 * dpr;
+    tctx.beginPath();
+    tctx.moveTo(px, 0);
+    tctx.lineTo(px, H);
+    tctx.stroke();
+
+    timeReadout.textContent = `${state.time.toFixed(1)}s / ${DURATION.toFixed(1)}s`;
+  }
+
+  // --- Main Render Loop ---
+  let rafId = null;
+  let lastTs = 0;
+
+  function renderFrame(ts) {
+    if (!lastTs) lastTs = ts;
+    const dt = Math.min(0.05, (ts - lastTs) / 1000);
+    lastTs = ts;
+
+    if (state.playing) {
+      state.time += dt;
+      if (state.time >= DURATION) {
+        state.time = state.time % DURATION;
+        resetCues();
+      }
+    }
+
+    updateAudioCues(state.time);
+    updatePhaseBanner(state.time);
+
+    const W = stageCanvas.clientWidth;
+    const H = stageCanvas.clientHeight;
+    if (W > 0 && H > 0) {
+      ctx.save();
+      const dpr = window.devicePixelRatio || 1;
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+
+      if (state.mode === 'directed') {
+        drawPhoenixScene(W, H, state.time, {
+          useMovement: state.rules.movement,
+          useLight: state.rules.light,
+          useCamera: state.rules.camera
+        });
+      } else if (state.mode === 'flat') {
+        drawPhoenixScene(W, H, state.time, {
+          useMovement: false,
+          useLight: false,
+          useCamera: false
+        });
+      } else {
+        // Split Comparison Mode: Left = Flat (One Prompt), Right = Directed
+        const splitX = W * state.splitRatio;
+
+        ctx.save();
+        ctx.beginPath();
+        ctx.rect(0, 0, splitX, H);
+        ctx.clip();
+        drawPhoenixScene(W, H, state.time, {
+          useMovement: false,
+          useLight: false,
+          useCamera: false
+        });
+        ctx.restore();
+
+        ctx.save();
+        ctx.beginPath();
+        ctx.rect(splitX, 0, W - splitX, H);
+        ctx.clip();
+        drawPhoenixScene(W, H, state.time, {
+          useMovement: state.rules.movement,
+          useLight: state.rules.light,
+          useCamera: state.rules.camera
+        });
+        ctx.restore();
+
+        // Glowing Divider Line + Drag Handle
+        ctx.save();
+        const lineGrad = ctx.createLinearGradient(splitX, 0, splitX, H);
+        lineGrad.addColorStop(0, 'rgba(246, 185, 59, 0.15)');
+        lineGrad.addColorStop(0.5, '#ffe08a');
+        lineGrad.addColorStop(1, 'rgba(246, 185, 59, 0.15)');
+        ctx.strokeStyle = lineGrad;
+        ctx.lineWidth = 2.5;
+        ctx.beginPath();
+        ctx.moveTo(splitX, 0);
+        ctx.lineTo(splitX, H);
+        ctx.stroke();
+
+        // Center Handle Circle
+        ctx.fillStyle = '#0b0f19';
+        ctx.strokeStyle = '#f6b93b';
+        ctx.lineWidth = 2.5;
+        ctx.beginPath();
+        ctx.arc(splitX, H * 0.5, 16, 0, Math.PI * 2);
+        ctx.fill();
+        ctx.stroke();
+
+        ctx.fillStyle = '#ffe08a';
+        ctx.font = 'bold 13px sans-serif';
+        ctx.textAlign = 'center';
+        ctx.textBaseline = 'middle';
+        ctx.fillText('⇄', splitX, H * 0.5 + 0.5);
+        ctx.restore();
+      }
+      ctx.restore();
+    }
+
+    drawTimeline();
+    rafId = requestAnimationFrame(renderFrame);
+  }
+
+  // --- Resize Handler ---
+  function resizeCanvases() {
+    const dpr = window.devicePixelRatio || 1;
+    const sw = stageWrap.clientWidth;
+    const sh = stageWrap.clientHeight;
+    stageCanvas.width = Math.max(1, Math.floor(sw * dpr));
+    stageCanvas.height = Math.max(1, Math.floor(sh * dpr));
+
+    const tw = timelineWrap.clientWidth;
+    const th = timelineWrap.clientHeight;
+    timelineCanvas.width = Math.max(1, Math.floor(tw * dpr));
+    timelineCanvas.height = Math.max(1, Math.floor(th * dpr));
+  }
+
+  // --- UI State Sync ---
+  function syncUI() {
+    btnModeDirected.classList.toggle('active', state.mode === 'directed');
+    btnModeSplit.classList.toggle('active', state.mode === 'split');
+    btnModeFlat.classList.toggle('active', state.mode === 'flat');
+
+    const isSplit = state.mode === 'split';
+    splitLeft.classList.toggle('visible', isSplit);
+    splitRight.classList.toggle('visible', isSplit);
+    stageWrap.classList.toggle('split-cursor', isSplit);
+
+    Object.keys(ruleButtons).forEach(key => {
+      const { btn, pill } = ruleButtons[key];
+      const active = state.mode !== 'flat' && state.rules[key];
+      btn.classList.toggle('on', active);
+      btn.classList.toggle('off', !active);
+      pill.textContent = active ? 'مُفعّل' : 'مُعطّل';
+    });
+
+    btnPlayPause.textContent = state.playing ? '⏸' : '▶';
+    blindOverlay.classList.toggle('active', state.blindTest);
+    btnBlindTest.classList.toggle('active', state.blindTest);
+    state.lastPhase = -1;
+  }
+
+  // --- Event Listeners ---
+  btnModeDirected.addEventListener('click', () => {
+    state.mode = 'directed';
+    syncUI();
+  });
+
+  btnModeSplit.addEventListener('click', () => {
+    state.mode = 'split';
+    syncUI();
+  });
+
+  btnModeFlat.addEventListener('click', () => {
+    state.mode = 'flat';
+    syncUI();
+  });
+
+  Object.keys(ruleButtons).forEach(key => {
+    ruleButtons[key].btn.addEventListener('click', () => {
+      if (state.mode === 'flat') state.mode = 'directed';
+      state.rules[key] = !state.rules[key];
+      if (key === 'sound' && state.rules.sound) initAudio();
+      syncUI();
+    });
+  });
+
+  btnReplay.addEventListener('click', () => {
+    initAudio();
+    state.time = 0;
+    state.playing = true;
+    resetCues();
+    syncUI();
+  });
+
+  btnPlayPause.addEventListener('click', () => {
+    initAudio();
+    state.playing = !state.playing;
+    syncUI();
+  });
+
+  btnUnlockSound.addEventListener('click', () => {
+    initAudio();
+    state.rules.sound = true;
+    state.time = 0;
+    resetCues();
+    syncUI();
+  });
+
+  btnBlindTest.addEventListener('click', () => {
+    initAudio();
+    state.blindTest = !state.blindTest;
+    if (state.blindTest) {
+      state.rules.sound = true;
+      if (state.mode === 'flat') state.mode = 'directed';
+      state.time = 0;
+      state.playing = true;
+      resetCues();
+    }
+    syncUI();
+  });
+
+  btnExitBlind.addEventListener('click', () => {
+    state.blindTest = false;
+    syncUI();
+  });
+
+  // Scrub Timeline
+  timelineWrap.addEventListener('click', e => {
+    const rect = timelineWrap.getBoundingClientRect();
+    const ratio = clamp((e.clientX - rect.left) / rect.width, 0, 1);
+    state.time = ratio * DURATION;
+    resetCues();
+  });
+
+  // Drag Split Divider
+  function updateSplitFromPointer(clientX) {
+    const rect = stageWrap.getBoundingClientRect();
+    state.splitRatio = clamp((clientX - rect.left) / rect.width, 0.1, 0.9);
+  }
+
+  stageWrap.addEventListener('pointerdown', e => {
+    if (state.mode !== 'split') return;
+    state.draggingSplit = true;
+    updateSplitFromPointer(e.clientX);
+  });
+
+  window.addEventListener('pointermove', e => {
+    if (!state.draggingSplit) return;
+    updateSplitFromPointer(e.clientX);
+  });
+
+  window.addEventListener('pointerup', () => {
+    state.draggingSplit = false;
+  });
+
+  window.addEventListener('resize', resizeCanvases);
+
+  window.onload = function () {
+    resizeCanvases();
+    syncUI();
+    if (rafId) cancelAnimationFrame(rafId);
+    rafId = requestAnimationFrame(renderFrame);
+  };
+})();
+</script>
+</body>
+</html>
