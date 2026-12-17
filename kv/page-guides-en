@@ -6,63 +6,63 @@
 <div class="gtabs" data-gtabs role="tablist"><button type="button" class="gtab active" data-gf="all">All</button><button type="button" class="gtab" data-gf="tools">Tool Guides</button><button type="button" class="gtab" data-gf="gen">AI-Generated Video Prompts</button><button type="button" class="gtab" data-gf="code">Code Reels &amp; Video</button></div>
 <div class="latest" style="margin-top:22px">
   <a class="lcard rv" data-gcat="tools" href="/guides/ai-agents-course/?lang=en">
-    <img class="l-cover" src="/media/guide-ai-agents-course.jpg" alt="" loading="lazy" width="1200" height="675">
+    <img class="l-cover" src="/media/guide-ai-agents-course.jpg?v=2" alt="" loading="lazy" width="1200" height="675">
     <span class="l-badge">Full course — AI Agents</span>
     <span class="l-t">The Complete AI Agents Course From Zero</span>
     <span class="l-d">10 episodes from model and tokens, prompt engineering and RAG to MCP, memory, multi-agent systems, safety, cost and production — each episode with detailed explanation, a diagram, copy-ready practice prompts and a companion Short, plus the full Episode 1 production file and progress checkboxes saved on your device.</span>
     <span class="l-go">Open the course <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5"/><path d="M11 18l-6-6 6-6"/></svg></span>
   </a>
   <a class="lcard rv" data-gcat="tools" href="/guides/antigravity/?lang=en">
-    <img class="l-cover" src="/media/guide-antigravity.jpg" alt="" loading="lazy" width="1200" height="675">
+    <img class="l-cover" src="/media/guide-antigravity.jpg?v=2" alt="" loading="lazy" width="1200" height="675">
     <span class="l-badge">Guide</span>
     <span class="l-t">The Google Antigravity Playbook for Content Creation</span>
     <span class="l-d">The practical playbook that turns Google's hidden agent into a motion, editing &amp; design studio that works in code — free. Ready prompts, a 7-day plan, and 5 plugins that unlock the other 99%.</span>
     <span class="l-go">Open the guide <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5"/><path d="M11 18l-6-6 6-6"/></svg></span>
   </a>
   <a class="lcard rv" data-gcat="tools" href="/guides/motion-gemini/?lang=en">
-    <img class="l-cover" src="/media/guide-motion-gemini.jpg" alt="" loading="lazy" width="1200" height="675">
+    <img class="l-cover" src="/media/guide-motion-gemini.jpg?v=2" alt="" loading="lazy" width="1200" height="675">
     <span class="l-badge">Tutorial — Motion graphics</span>
     <span class="l-t">Motion Graphics with Gemini — 11 Free Skills</span>
     <span class="l-d">An open-source skills pack that installs on Gemini and produces complete motion-graphics videos and reels — with voiceover and synced captions — from a single prompt: GSAP for motion, Remotion for production and captions, DemoForge &amp; HyperFrames for assembly, and polish skills for quality and performance — with two-minute install steps and a copy-ready starter prompt.</span>
     <span class="l-go">Open the tutorial <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5"/><path d="M11 18l-6-6 6-6"/></svg></span>
   </a>
   <a class="lcard rv" data-gcat="tools" href="/guides/motion-prompts/?lang=en">
-    <img class="l-cover" src="/media/guide-motion-prompts.jpg" alt="" loading="lazy" width="1200" height="675">
+    <img class="l-cover" src="/media/guide-motion-prompts.jpg?v=2" alt="" loading="lazy" width="1200" height="675">
     <span class="l-badge">Tutorial — Motion prompts</span>
     <span class="l-t">7 Motion Prompts — Copy &amp; Paste on Claude or Gemini</span>
     <span class="l-d">Seven copy-ready prompts that run instantly, each producing a complete motion style: UI shape morphing, kinetic typography, a 3D showreel, an Apple-style launch film, a drawn explainer, a golden vintage ad, and an endless UI loop.</span>
     <span class="l-go">Open the tutorial <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5"/><path d="M11 18l-6-6 6-6"/></svg></span>
   </a>
   <a class="lcard rv" data-gcat="tools" href="/guides/pomelli/?lang=en">
-    <img class="l-cover" src="/media/guide-pomelli.jpg" alt="" loading="lazy" width="1200" height="675">
+    <img class="l-cover" src="/media/guide-pomelli.jpg?v=2" alt="" loading="lazy" width="1200" height="675">
     <span class="l-badge">Tutorial — Marketing tool</span>
     <span class="l-t">Pomelli — On-Brand Marketing Content Without a Designer</span>
     <span class="l-d">Google Labs &amp; DeepMind's tool for small businesses: give it your website link and it builds a Business DNA brand profile, then campaigns, ad assets and vertical videos in your brand colors and fonts — currently free, Egypt officially supported, and Arabic text on designs works.</span>
     <span class="l-go">Open the tutorial <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5"/><path d="M11 18l-6-6 6-6"/></svg></span>
   </a>
   <a class="lcard rv" data-gcat="tools" href="/guides/ai-studio-game/?lang=en">
-    <img class="l-cover" src="/media/guide-ai-studio-game.jpg" alt="" loading="lazy" width="1200" height="675">
+    <img class="l-cover" src="/media/guide-ai-studio-game.jpg?v=2" alt="" loading="lazy" width="1200" height="675">
     <span class="l-badge">Tutorial — AI building</span>
     <span class="l-t">Build a Game or an App with Google AI Studio from One Prompt</span>
     <span class="l-d">Build mode in Google AI Studio: describe your idea in one prompt and Gemini builds a working game or web app with a live preview — refine in chat, publish with a link or download the code. Includes two copy-ready prompts: a dodge game and an Arabic-UI expense tracker.</span>
     <span class="l-go">Open the tutorial <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5"/><path d="M11 18l-6-6 6-6"/></svg></span>
   </a>
   <a class="lcard rv" data-gcat="tools" href="/guides/blender-mcp-rabbit/?lang=en">
-    <img class="l-cover" src="/media/guide-blender-mcp-rabbit.jpg" alt="" loading="lazy" width="1200" height="675">
+    <img class="l-cover" src="/media/guide-blender-mcp-rabbit.jpg?v=2" alt="" loading="lazy" width="1200" height="675">
     <span class="l-badge">Tutorial — Blender MCP</span>
     <span class="l-t">Make a 3D Video in Blender Without Touching Blender</span>
     <span class="l-d">The full rabbit-video walkthrough: an Antigravity agent wrote a Python script that built a complete golden-hour meadow in Blender — procedural terrain and trail, Geometry Nodes grass and flowers — and animated a ready-made rabbit (run, sniff, sprint) with an orbiting camera, rendered in Cycles. Includes the Blender MCP Bridge download and the ready scene prompt.</span>
     <span class="l-go">Open the tutorial <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5"/><path d="M11 18l-6-6 6-6"/></svg></span>
   </a>
   <a class="lcard rv" data-gcat="code" href="/guides/reel/?lang=en">
-    <img class="l-cover" src="/media/guide-reel.jpg" alt="" loading="lazy" width="1200" height="675">
+    <img class="l-cover" src="/media/guide-reel.jpg?v=2" alt="" loading="lazy" width="1200" height="675">
     <span class="l-badge">Tutorial — Coded reels</span>
     <span class="l-t">How to Make Reels with Antigravity in 4 Steps</span>
     <span class="l-d">Completely different from generated-video prompts: here the reel is built in code on your own machine — a tidy workspace, 4 free tools (HyperFrames, FFmpeg, Whisper &amp; edge-tts), and 3 copy-ready prompts that teach Antigravity your style and render the reel.</span>
     <span class="l-go">Open the tutorial <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5"/><path d="M11 18l-6-6 6-6"/></svg></span>
   </a>
   <a class="lcard rv" data-gcat="gen" href="/guides/gemini/?lang=en">
-    <img class="l-cover" src="/media/guide-gemini.jpg" alt="" loading="lazy" width="1200" height="675">
+    <img class="l-cover" src="/media/guide-gemini.jpg?v=2" alt="" loading="lazy" width="1200" height="675">
     <span class="l-badge">Generated-video prompts</span>
     <span class="l-t">Cinematic Gemini Codes — 6 copy-ready effects</span>
     <span class="l-d">AI-generated videos from Gemini: effects that look like heavy editing, but they are prompts you paste into Gemini to get the scene ready-made: unboxing, zoom, portal and more — copy and swap the brackets with your product.</span>
