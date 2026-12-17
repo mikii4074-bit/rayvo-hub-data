@@ -1,0 +1,36 @@
+<div class="backrow"><a href="/guides/">→ كل الشروحات</a></div>
+<div class="page-head">
+  <h1>صوت مصري واقعي ببلاش — طريقتين جاهزين دلوقتي</h1>
+  <p class="lead2">دليل Rayvo Tech · صوت للريلز والقصص والدوبلاج · 17 ديسمبر 2026</p>
+  <p class="lead2">عايز تعليق صوتي بالمصري يطلع طبيعي وواقعي، من غير تسجيل ومن غير ما تدفع؟ عندك طريقتين جاهزين تبدأ بيهم دلوقتي: <bdi>Google AI Studio</bdi>؛ وكمان <bdi>Google Gemini</bdi> في وضع <bdi>Task Mode</bdi>. وطريقة تالتة — <bdi>Instant</bdi> — جاية قريبًا تحت.</p>
+  <div class="cta"><a class="primary" style="color:#14100a;background:linear-gradient(90deg,#f0b93c,#ffd970);box-shadow:0 10px 26px rgba(240,185,60,.35);text-decoration:none;font-weight:900;border-radius:999px;padding:11px 26px;display:inline-block;min-height:44px" href="https://aistudio.google.com/generate-speech" target="_blank" rel="noopener noreferrer">ابدأ بالطريقة الأولى</a></div>
+</div>
+
+<section><h3>الطريقة الأولى — <bdi>Google AI Studio</bdi> — حد يومي:</h3>
+<p>توليد صوت مصري طبيعي وواقعي من صفحة <bdi>Generate Speech</bdi>، بحد يومي على الحساب.</p></section>
+<div class="step"><div class="dot">١</div><div class="body"><h4>ادخل بحساب جوجل وافتح <bdi>Generate Speech</bdi></h4><p>افتح الرابط وسجّل دخولك بحساب جوجل: <a href="https://aistudio.google.com/generate-speech" target="_blank" rel="noopener noreferrer" dir="ltr" style="color:var(--goldtx);font-weight:800">aistudio.google.com/generate-speech</a></p></div></div>
+<div class="step"><div class="dot">٢</div><div class="body"><h4>الصق السكريبت بالمصري واختار الصوت</h4><p>اكتب السكريبت بالمصري زي ما بيتنطق بالظبط — كل ما كتبته بلهجته الطبيعية، طلع الصوت أقرب للواقع — وبعدين اختار الصوت اللي يناسب الفيديو.</p></div></div>
+<div class="step"><div class="dot">٣</div><div class="body"><h4>ولّد ونزّل الملف</h4><p>ولّد الصوت ونزّل الملف، وحطّه على الفيديو على طول. خلي بالك: فيه حد يومي على الحساب، فجهّز سكريبتاتك قبل ما تبدأ عشان ما يضيعش الحد في تجارب.</p></div></div>
+
+<section><h3>الطريقة التانية — <bdi>Google Gemini</bdi> في وضع <bdi>Task Mode</bdi>:</h3>
+<p>هنا إنت بتوصف نبرة الصوت اللي عايزها، وبعدها <bdi>Gemini</bdi> بيولّد الصوت على الوصف ده.</p></section>
+<div class="step"><div class="dot">١</div><div class="body"><h4>افتح <bdi>Gemini</bdi> وادخل وضع <bdi>Task Mode</bdi></h4><p>افتح الرابط وفعّل وضع <bdi>Task Mode</bdi>: <a href="https://gemini.google.com" target="_blank" rel="noopener noreferrer" dir="ltr" style="color:var(--goldtx);font-weight:800">gemini.google.com</a></p></div></div>
+<div class="step"><div class="dot">٢</div><div class="body"><h4>اكتب السكريبت ووصف نبرة الصوت</h4><p>اكتب السكريبت بالمصري، ومعاه وصف واضح للنبرة: حماسية للريلز؟ هادية للقصص؟ سريعة ولا على مهلها؟ كل ما الوصف كان أدق، النتيجة قربت من اللي في دماغك.</p></div></div>
+<div class="step"><div class="dot">٣</div><div class="body"><h4>ولّد واسمع وعدّل</h4><p><bdi>Gemini</bdi> بيولّد الصوت على وصفك — اسمعه، ولو النبرة مش مظبوطة عدّل الوصف وولّد تاني لحد ما توصل للنتيجة اللي عايزها.</p></div></div>
+
+<section><h3>جرّب بنص جاهز:</h3>
+<pre id="prompt-egyptianvoice" dir="rtl" style="white-space:pre-wrap;letter-spacing:0">أهلًا بيكم في رايڤو تك! النهاردة هنجرّب صوت مصري واقعي ببلاش، من غير ما نسجّل ولا نركّب مايك.</pre>
+<button class="copybtn" data-copy="egyptianvoice" type="button">انسخ النص التجريبي</button>
+<p>الصقه في أي طريقة من الاتنين واسمع النتيجة بنفسك، وبعدين بدّله بسكريبتك.</p></section>
+
+<div style="border:1.5px dashed rgba(240,185,60,.65);border-radius:18px;padding:20px;margin:16px 0;background:linear-gradient(135deg,rgba(240,185,60,.16),rgba(240,185,60,.04))">
+  <span style="display:inline-block;background:#f0b93c;color:#14100a;font-weight:900;border-radius:999px;padding:2px 14px;font-size:14px">قريبًا</span>
+  <h3 style="margin:12px 0 6px">الطريقة التالتة — <bdi>Instant</bdi></h3>
+  <p>أصوات مصرية بجميع اللهجات — شباب وكبار وحتى أطفال — ممتازة للريلز والقصص والدوبلاج. الرابط هيتضاف هنا أول ما يجهز، فخليك متابع الصفحة دي.</p>
+</div>
+
+<section><h3>أنهي طريقة تبدأ بيها؟</h3>
+<p>لو عايز أسرع بداية: <bdi>Google AI Studio</bdi> — الصق، اختار الصوت، نزّل. ولو النبرة نفسها هي اللي فارقة معاك: <bdi>Gemini</bdi> في وضع <bdi>Task Mode</bdi> واوصفها بكلامك. جرّب الاتنين بنفس السكريبت وقارن بودانك.</p>
+<div class="cta"><a class="primary" style="color:#14100a;background:linear-gradient(90deg,#f0b93c,#ffd970);box-shadow:0 10px 26px rgba(240,185,60,.35);text-decoration:none;font-weight:900;border-radius:999px;padding:11px 26px;display:inline-block;min-height:44px" href="https://aistudio.google.com/generate-speech" target="_blank" rel="noopener noreferrer">جرّب الصوت المصري دلوقتي</a></div>
+</section>
+{{SEG:minifoot_ar}}

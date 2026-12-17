@@ -1,0 +1,36 @@
+<div class="backrow"><a href="/guides/?lang=en">← All guides</a></div>
+<div class="page-head">
+  <h1>Realistic Egyptian Voice for Free — Two Methods Ready Now</h1>
+  <p class="lead2">Rayvo Tech guide · Voice for reels, stories, and dubbing · December 17, 2026</p>
+  <p class="lead2">Want Egyptian-dialect voiceover that sounds natural and realistic — no recording, no payment? Two methods are ready to start with right now: Google AI Studio and Google Gemini in Task Mode. A third method — Instant — is coming soon below.</p>
+  <div class="cta"><a class="primary" style="color:#14100a;background:linear-gradient(90deg,#f0b93c,#ffd970);box-shadow:0 10px 26px rgba(240,185,60,.35);text-decoration:none;font-weight:900;border-radius:999px;padding:11px 26px;display:inline-block;min-height:44px" href="https://aistudio.google.com/generate-speech" target="_blank" rel="noopener noreferrer">Start with method one</a></div>
+</div>
+
+<section><h3>Method 1 — Google AI Studio (daily limit):</h3>
+<p>Generate natural, realistic Egyptian voice from the Generate Speech page, with a daily limit per account.</p></section>
+<div class="step"><div class="dot">1</div><div class="body"><h4>Sign in with Google and open Generate Speech</h4><p>Open the link and sign in with your Google account: <a href="https://aistudio.google.com/generate-speech" target="_blank" rel="noopener noreferrer" style="color:var(--goldtx);font-weight:800">aistudio.google.com/generate-speech</a></p></div></div>
+<div class="step"><div class="dot">2</div><div class="body"><h4>Paste your script in Egyptian dialect and pick a voice</h4><p>Write the script exactly as it is spoken in Egyptian dialect — the more natural the wording, the more realistic the voice — then choose the voice that fits your video.</p></div></div>
+<div class="step"><div class="dot">3</div><div class="body"><h4>Generate and download</h4><p>Generate the voice, download the file, and drop it onto your video. Note the daily account limit — prepare your scripts before you start so the limit is not spent on trial runs.</p></div></div>
+
+<section><h3>Method 2 — Google Gemini in Task Mode:</h3>
+<p>Here you describe the tone you want, and Gemini generates the voice from that description.</p></section>
+<div class="step"><div class="dot">1</div><div class="body"><h4>Open Gemini and enter Task Mode</h4><p>Open the link and switch to Task Mode: <a href="https://gemini.google.com" target="_blank" rel="noopener noreferrer" style="color:var(--goldtx);font-weight:800">gemini.google.com</a></p></div></div>
+<div class="step"><div class="dot">2</div><div class="body"><h4>Write the script and describe the tone</h4><p>Write your script in Egyptian dialect plus a clear tone description: energetic for reels? Calm for stories? Fast or relaxed? The more precise the description, the closer the result.</p></div></div>
+<div class="step"><div class="dot">3</div><div class="body"><h4>Generate, listen, adjust</h4><p>Gemini generates the voice from your description — listen, and if the tone is off, refine the description and generate again until it lands.</p></div></div>
+
+<section><h3>Try it with a ready sample:</h3>
+<pre id="prompt-egyptianvoice-en" dir="ltr" style="white-space:pre-wrap">Welcome to Rayvo Tech! Today we are trying a realistic Egyptian voice for free — no recording, no microphone setup.</pre>
+<button class="copybtn" data-copy="egyptianvoice-en" type="button">Copy the sample text</button>
+<p>Paste it into either method and hear the result yourself, then swap in your own script.</p></section>
+
+<div style="border:1.5px dashed rgba(240,185,60,.65);border-radius:18px;padding:20px;margin:16px 0;background:linear-gradient(135deg,rgba(240,185,60,.16),rgba(240,185,60,.04))">
+  <span style="display:inline-block;background:#f0b93c;color:#14100a;font-weight:900;border-radius:999px;padding:2px 14px;font-size:14px">Coming soon</span>
+  <h3 style="margin:12px 0 6px">Method 3 — Instant</h3>
+  <p>Egyptian voices in all dialects — young, old, and even children — great for reels, stories, and dubbing. The link will be added here as soon as it is ready, so keep an eye on this page.</p>
+</div>
+
+<section><h3>Which method should you start with?</h3>
+<p>Fastest start: Google AI Studio — paste, pick a voice, download. If the tone itself is what matters: Gemini in Task Mode, described in your own words. Try both with the same script and compare with your own ears.</p>
+<div class="cta"><a class="primary" style="color:#14100a;background:linear-gradient(90deg,#f0b93c,#ffd970);box-shadow:0 10px 26px rgba(240,185,60,.35);text-decoration:none;font-weight:900;border-radius:999px;padding:11px 26px;display:inline-block;min-height:44px" href="https://aistudio.google.com/generate-speech" target="_blank" rel="noopener noreferrer">Try the Egyptian voice now</a></div>
+</section>
+{{SEG:minifoot_en}}
