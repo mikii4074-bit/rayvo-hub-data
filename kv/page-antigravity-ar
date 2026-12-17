@@ -1,0 +1,503 @@
+<div class="chipsbar"><nav data-nav="ar">
+      <a href="#what">إيه هو؟</a>
+      <a href="#setup">الإعداد</a>
+      <a href="#recipe">سير الشغل</a>
+      <a href="#prompts">البرومبتات</a>
+      <a href="#quota">الكوتا</a>
+      <a href="#week">خطة ٧ أيام</a>
+      <a href="#plugins">الإضافات</a>
+    </nav></div>
+<header class="hero">
+  <div class="brand">RAYVO TECH</div>
+  <h1>خطة الاستفادة من <span class="gold">Google Antigravity</span><br>في صناعة المحتوى</h1>
+  <p class="sub">الدليل العملي اللي يحوّل «وكيل جوجل الخفي» لاستوديو موشن ومونتاج وديزاين بيشتغل بالكود — مجانًا.</p>
+  <div class="save"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 21l-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg> ده الملف اللي تحفظ الفيديو عشانه — ارجع له خطوة بخطوة وانت بتشتغل</div>
+  <div class="cta">
+    <span class="nbs-wrap"><a class="primary nbs" href="#week">ابدأ بخطة ٧ أيام <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5"/><path d="M11 18l-6-6 6-6"/></svg></a></span>
+    <span class="nbs-wrap"><a class="ghost nbs" href="#prompts"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg> انسخ البرومبتات الجاهزة</a></span>
+  </div>
+  <div class="meta">
+    <span><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 20v-6"/><path d="M12 20V8"/><path d="M18 20V4"/></svg> المستوى: من الصفر</span>
+    <span><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.59 13.41 11 3H4v7l9.59 9.59a2 2 0 0 0 2.82 0l4.18-4.18a2 2 0 0 0 0-2.82z"/><circle cx="7.5" cy="7.5" r="1.2" fill="currentColor" stroke="none"/></svg> التكلفة: مجاني للأفراد</span>
+    <span><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="14" rx="2"/><path d="M10 9.3v4.4l4.2-2.2z" fill="currentColor" stroke="none"/><path d="M8 21h8"/></svg> الناتج: موشن + مونتاج + أغلفة</span>
+  </div>
+</header>
+
+<!-- Channels -->
+
+{{SEG:channels_ar}}
+<nav class="toc">
+  <h2><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M9 6h11"/><path d="M9 12h11"/><path d="M9 18h11"/><circle cx="4" cy="6" r="1.3" fill="currentColor" stroke="none"/><circle cx="4" cy="12" r="1.3" fill="currentColor" stroke="none"/><circle cx="4" cy="18" r="1.3" fill="currentColor" stroke="none"/></svg> هتلاقي في الخطة دي:</h2>
+  <ol>
+    <li><a href="#what">إيه هو Antigravity؟</a></li>
+    <li><a href="#setup">التجهيز من الصفر</a></li>
+    <li><a href="#law">القانون الذهبي</a></li>
+    <li><a href="#recipe">وصفة الشغل — ٤ خطوات</a></li>
+    <li><a href="#prompts">٣ برومبتات جاهزة للنسخ</a></li>
+    <li><a href="#quota">إدارة الكوتا المجانية</a></li>
+    <li><a href="#export">الإكسبورت لكل منصة</a></li>
+    <li><a href="#mistakes">أخطاء شائعة</a></li>
+    <li><a href="#week">خطة ٧ أيام للبدء</a></li>
+    <li><a href="#plugins">٥ إضافات تفتح الـ٩٩٪ الباقية</a></li>
+    <li><a href="/presets/">بريستس جلاس جاهزة — ٦ قوائم + ٦ دروب داونات قابلة للتعديل والنسخ</a></li>
+    <li><a href="/guides/gemini/">أكواد Gemini السينمائية — ٦ تأثيرات ببرومبتات جاهزة للنسخ</a></li>
+  </ol>
+</nav>
+
+<!-- 1 -->
+
+<section id="what">
+  <h2><span class="num">١</span> إيه هو Antigravity وليه هو «الوحش الخفي»؟</h2>
+  <p class="lead">Google Antigravity هو بيئة تطوير «وكيلة» (Agentic) من جوجل مبنية على نماذج Gemini: مش روبوت دردشة بيرد عليك، لكن وكيل ذكاء اصطناعي <b>بيخطط وينفّذ بنفسه</b> — بيكتب كود، يشغّل أوامر، يفتح متصفح، ويتحقق من النتيجة قدامك.</p>
+  <div class="grid">
+    <div class="mini rv">
+      <h4><svg class="icn" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="7" cy="7" r="2.4"/><circle cx="17" cy="9" r="2.4"/><circle cx="10" cy="17" r="2.4"/><path d="M9.2 8.2 14.8 8.8M8.3 9.2l1 5.6M16.2 11.2l-4.2 4"/></svg> بيخطط قبل ما ينفّذ</h4>
+      <p>بتديله مهمة، فيكتب لك خطة تنفيذ (Implementation Plan) تراجعها وتوافق عليها — وبعدين ينفّذها خطوة خطوة ويعرض لك «أدلة شغل» (Artifacts): لقطات وتسجيلات من المتصفح تثبت اللي عمله.</p>
+    </div>
+    <div class="mini rv">
+      <h4><svg class="icn" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M3 19a6 6 0 0 1 12 0"/><path d="M16 5.2a3.5 3.5 0 0 1 0 5.9M18.6 13.7A6 6 0 0 1 21 19"/></svg> أكتر من وكيل في نفس الوقت</h4>
+      <p>واجهة الـ <span class="en">Manager / Mission Control</span> بتخليك تشغّل كذا وكيل بالتوازي على مهام مختلفة: واحد يبني المشهد، وواحد يكتب السكربت، وواحد يراجع — وانت المدير.</p>
+    </div>
+    <div class="mini rv">
+      <h4><svg class="icn" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3c2.5 2.6 3.9 5.7 3.9 9s-1.4 6.4-3.9 9c-2.5-2.6-3.9-5.7-3.9-9S9.5 5.6 12 3z"/></svg> متصفح مدمج بيتحقق بنفسه</h4>
+      <p>الوكيل بيفتح شغله في متصفح Chrome مدمج، يجرّب، يقرأ الأخطاء، ويصلّح — يعني المراجعة البصرية مش على ضميرك لوحدك.</p>
+    </div>
+    <div class="mini rv">
+      <h4><svg class="icn" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M15.5 8.5l-7 7"/><circle cx="9" cy="9" r="1.1"/><circle cx="15" cy="15" r="1.1"/></svg> مجاني للأفراد</h4>
+      <p>بحساب جوجل شخصي عادي، من غير بطاقة ائتمان: إكمال تلقائي (Tab) وأوامر غير محدودة، وكوتا وكيل بتتجدد أسبوعيًا. خطط Google AI Pro وUltra بترفع الحدود وبتجدّد الكوتا كل ٥ ساعات لحد سقف أسبوعي.</p>
+    </div>
+  </div>
+  <p style="margin-top:12px">الفرق الجوهري: أدوات الشات بتديك <b>نصيحة</b>… Antigravity بيديك <b>ملفات شغالة</b>. ودي بالظبط النقطة اللي بتخليه وحش خفي لصنّاع المحتوى — لو عرفت توجّهه صح، زي ما هنعمل في الخطة دي.</p>
+</section>
+
+<!-- 2 -->
+
+<section id="setup">
+  <h2><span class="num">٢</span> التجهيز: من الصفر لأول مشروع</h2>
+  <p class="lead">التجهيز كله بياخد أقل من ربع ساعة، ومش محتاج أي خبرة برمجة.</p>
+  <ul class="checklist">
+    <li><b>حساب جوجل عادي (Gmail)</b> — هو ده مفتاح الدخول. الخطة الفردية مجانية بالكامل ومفيش بطاقة مطلوبة.</li>
+    <li><b>نزّل التطبيق</b> من الموقع الرسمي <span class="en">antigravity.google</span> — متاح على Windows وmacOS وLinux. (فيه كمان نسخة IDE ومحرّكات/إضافات لمحررات تانية وCLI اسمه <span class="en">agy</span> — ابدأ بالتطبيق الأساسي).</li>
+    <li><b>سجّل دخول بحساب جوجل</b> من نافذة المتصفح اللي هتفتح تلقائيًا، وادّي التطبيق صلاحية الوصول لفولدر المشروع اللي هتشتغل عليه.</li>
+    <li><b>اختر واجهة الـ Manager</b> للمهام الكبيرة (تخطيط + وكلاء متوازيين)، وواجهة الـ Editor لما تحب تعدّل بنفسك — الاتنين على نفس المشروع.</li>
+    <li><b>فعّل وضع التخطيط (Planning Mode)</b> كافتراضي لشغلك: الوكيل يكتب الخطة الأول وانت توافق قبل ما يلمس أي ملف. دي أهم عادة في الخطة كلها.</li>
+    <li><b>ثبّت FFmpeg على جهازك</b> (أداة مجانية لمعالجة الفيديو) — الوكيل هيستخدمه في المونتاج والريندر والإكسبورت بدل ما تحتاج برامج مدفوعة.</li>
+    <li><b>جهّز Google Chrome</b> لو هتستخدم وكيل المتصفح المدمج للمراجعة البصرية.</li>
+  </ul>
+  <div class="warn"><b>تنبيه:</b> أول تشغيل هيطلب منك إعدادات أذونات التنفيذ (مين يشغّل الأوامر وإمتى). خليك في الوضع الآمن الافتراضي في الأول: الوكيل يقترح وانت توافق — لحد ما تثق في سير الشغل.</div>
+</section>
+
+<!-- 3 -->
+
+<section id="law">
+  <h2><span class="num">٣</span> القانون الذهبي: هو بيشتغل بالكود</h2>
+  <div class="goldbox rv">
+    <h3><svg class="icn" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v18M8 21h8M12 6H7m5 0h5"/><path d="M7 6 4.5 12a3.2 3.2 0 0 0 5 0L7 6zM17 6l-2.5 6a3.2 3.2 0 0 0 5 0L17 6z"/></svg> افهم طبيعته… تكسب قوته</h3>
+    <p>Antigravity <b>مش برنامج مونتاج</b> ولا «زر بيطلع فيديو». هو وكيل بيشتغل <b>بالكود</b>: فالموشن جرافيك بيطلع مشروع HTML/CSS/JS متحرك بيترندر لفيديو، والمونتاج بيطلع سكربتات FFmpeg بتقص وتركّب بدقة فريم، والديزاين بيطلع ملفات HTML/SVG بتتعدّل بأي متغير.</p>
+    <p><b>دي مش نقطة ضعف — دي القوة نفسها:</b></p>
+    <ul>
+      <li>أي تعديل = تغيير سطر أو متغير، مش إعادة بناء من الصفر.</li>
+      <li>نفس المشروع بيطلع نسخ بأي أبعاد: ريلز، شورتس، يوتيوب — من مصدر واحد.</li>
+      <li>الترجمة والنصوص بتتزامن بالأرقام، مش بتقدير العين.</li>
+      <li>القوالب بتتكرر: مشهد نجح مرة = قالب جاهز لكل فيديوهاتك الجاية.</li>
+    </ul>
+    <p>اللي يتعامل معاه كأنه شات وخلاص هيحبط… واللي يتعامل معاه كأنه <b>فريق إنتاج بيكتب كود</b> هيطلع منه شغل استوديو.</p>
+  </div>
+</section>
+
+<!-- 4 -->
+
+<section id="recipe">
+  <h2><span class="num">٤</span> وصفة الشغل: ٤ خطوات لأي فيديو</h2>
+  <p class="lead">دي الوصفة اللي بتتكرر مع كل مشروع — موشن، مونتاج، أو غلاف. الترتيب مهم، ومتخطّاش خطوة.</p>
+
+  <div class="step rv">
+    <div class="dot">أ</div>
+    <div class="body">
+      <h4>جهّز الخام في فولدر واحد</h4>
+      <p>اعمل فولدر للمشروع وحط فيه كل حاجة قبل ما تكلم الوكيل:</p>
+      <ul>
+        <li><b>الكليبات الخام</b> بأسماء واضحة (<span class="en">clip-01-intro.mp4</span>…) مش أسماء عشوائية.</li>
+        <li><b>ملف الصوت النهائي</b> (التعليق الصوتي) — ده المرجع اللي كل حاجة هتتزامن عليه.</li>
+        <li><b>داتا البراند في ملف واحد</b> اسمه <span class="en">brand.md</span>: ألوانك (أكواد Hex)، خطوطك، اللوجو، أسلوب الكابشن، والسطر الختامي بتاعك.</li>
+        <li><b>النص/السيناريو</b> لو موجود — حتى لو مسودة.</li>
+      </ul>
+      <p>القاعدة: الوكيل شاطر على قد ما الخامات مرتبة. فولدر نضيف = نتيجة نضيفة.</p>
+    </div>
+  </div>
+
+  <div class="step rv">
+    <div class="dot">ب</div>
+    <div class="body">
+      <h4>خلّيه يخطط الأول — قبل أي تنفيذ</h4>
+      <p>ممنوع تطلب النتيجة النهائية من أول رسالة. ابدأ دايمًا ببرومبت التخطيط ده (انسخه زي ما هو وعدّل اللي بين القوسين):</p>
+      <div class="card-media"><img src="/img/plan.svg" alt="" loading="lazy"></div>
+<div class="prompt">
+        <div class="bar"><span class="t"><svg class="icn" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="4.5" width="12" height="16.5" rx="2"/><path d="M9.5 4.5v-2h5v2"/><path d="M9.5 11h5M9.5 15h3.5"/></svg> برومبت التخطيط — انسخ والصق</span><span class="nbs-wrap"><button class="copybtn nbs" data-copy="plan">انسخ</button></span></div>
+        <pre id="prompt-plan">قبل ما تكتب أي كود أو تعدّل أي ملف:
+١) ادرس كل الملفات الموجودة في فولدر المشروع الحالي، ولخّص لي فهمك لها في نقاط قصيرة (الخامات، الصوت، داتا البراند في brand.md).
+٢) اكتب خطة تنفيذ من ٥ إلى ٧ خطوات مرقّمة لإنتاج [وصف الناتج المطلوب: مثال — فيديو موشن جرافيك عمودي 1080×1920 مدته حوالي ٦٠ ثانية]، واذكر في كل خطوة: المدخلات، اللي هتنفّذه، والمخرج المتوقع.
+٣) اذكر أي افتراضات أو أسئلة عندك قبل البدء.
+٤) توقّف تمامًا بعد كتابة الخطة واستنّى موافقتي الصريحة — ممنوع التنفيذ قبل ما أقول «نفّذ».</pre>
+      </div>
+      <p style="margin-top:10px">راجع الخطة بعينك: لو خطوة غلط، صحّحها بكلمة واحدة دلوقتي — أرخص بكتير من تصحيحها بعد التنفيذ.</p>
+    </div>
+  </div>
+
+  <div class="step rv">
+    <div class="dot">ج</div>
+    <div class="body">
+      <h4>التنفيذ على مراحل — ومراجعة كل مرحلة</h4>
+      <ul>
+        <li>وافق على الخطة، وخلّيه ينفّذ <b>مرحلة واحدة</b> ثم يعرض الناتج (Artifact) قبل ما يكمل.</li>
+        <li>لو مرحلة طلعت غلط: اطلب تعديل <b>المرحلة دي بس</b> — متخليهوش يعيد المشروع كله.</li>
+        <li>اكتب ملاحظاتك كنقاط محددة («النص بيظهر بدري ثانيتين» مش «المشهد وحش») — الوكيل بيتصرف بدقة على قد دقة ملاحظتك.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="step rv">
+    <div class="dot">د</div>
+    <div class="body">
+      <h4>المراجعة البصرية في المتصفح قبل الإكسبورت</h4>
+      <ul>
+        <li>اطلب منه يفتح الناتج في المتصفح المدمج ويعرض لك <b>لقطات من لحظات محددة</b> (أول ثانية، منتصف كل مشهد، آخر فريم).</li>
+        <li>كبّر اللقطات بعينك: النص مقروء؟ مفيش عنصر مقصوص؟ الألوان هي ألوان البراند؟</li>
+        <li>مفيش إكسبورت قبل ما تشوف بعينك — «الكود سليم» مش معناها «الصورة سليمة».</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- 5 -->
+
+<section id="prompts">
+  <h2><span class="num">٥</span> ٣ برومبتات جاهزة للنسخ</h2>
+  <p class="lead">دي أهم صفحة في الملف: ٣ برومبتات كاملة، انسخ أي واحد والصقه بعد ما الخطة تتوافق — وعدّل بس اللي بين القوسين المعقوفين [ ].</p>
+
+  <h3><svg class="icn" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M8 4v16M16 4v16M3 9h5M3 15h5M16 9h5M16 15h5"/></svg> البرومبت الأول: موشن جرافيك لفيديو شرح</h3>
+  <div class="card-media"><img src="/img/motion.svg" alt="" loading="lazy"></div>
+<div class="prompt">
+    <div class="bar"><span class="t">برومبت موشن جرافيك — انسخ والصق</span><span class="nbs-wrap"><button class="copybtn nbs" data-copy="motion">انسخ</button></span></div>
+    <pre id="prompt-motion">تصرّف كمهندس موشن جرافيك. ابنِ فيديو شرح متحركًا كمشروع HTML/CSS/JS داخل فولدر المشروع، بالمواصفات دي:
+- الأبعاد: 1080×1920 (عمودي)، 30 فريم/ثانية، والمدة الإجمالية مطابقة لملف الصوت voice.mp3 الموجود في الفولدر.
+- اقرأ ملف brand.md والتزم بألوانه وخطوطه حرفيًا في كل المشاهد.
+- قسّم الفيديو لمشاهد حسب نص التعليق، وكل مشهد عناصر مرسومة برمجيًا (أشكال، أيقونات SVG، أرقام وعدادات) بتتحرك فعليًا — ممنوع صور ثابتة مع زوم.
+- الكابشن: النص يظهر كلمة كلمة متزامنًا مع نطقها في الصوت، بحركة دخول واضحة، ومن غير ما يغطي العنصر الأساسي في المشهد.
+- كل مشهد «يتحوّل» للمشهد اللي بعده بحركة مستمرة (مش قطع مفاجئ).
+- نفّذ على مراحل: ابنِ المشهد الأول فقط، واعرض لي لقطات منه للمراجعة قبل ما تكمل الباقي.
+- في النهاية: رندر المشروع فريمات وجمّعها بـ FFmpeg مع ملف الصوت إلى ملف [video-final.mp4]، واعرض لي تقريرًا بالمدة والحجم ولقطات من ٣ لحظات مختلفة.</pre>
+  </div>
+
+  <h3><svg class="icn" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6" cy="7" r="2.5"/><circle cx="6" cy="17" r="2.5"/><path d="M8.2 9.2 20 17M8.2 14.8 20 7"/></svg> البرومبت الثاني: مونتاج وترجمة متزامنة</h3>
+  <div class="card-media"><img src="/img/edit.svg" alt="" loading="lazy"></div>
+<div class="prompt">
+    <div class="bar"><span class="t">برومبت مونتاج + ترجمة — انسخ والصق</span><span class="nbs-wrap"><button class="copybtn nbs" data-copy="edit">انسخ</button></span></div>
+    <pre id="prompt-edit">تصرّف كمونتير محترف يعمل بـ FFmpeg. في فولدر المشروع هتلاقي الكليبات الخام مرقّمة وملف التعليق الصوتي voice.mp3 وملف النص script.txt.
+نفّذ الآتي بالترتيب:
+١) حلّل مدة كل كليب ومدة الصوت، واكتب لي أولًا جدول تقطيع (من ثانية كام لكام في كل كليب) قبل أي تنفيذ.
+٢) بعد موافقتي: قصّ وركّب الكليبات حسب الجدول في فيديو واحد بأبعاد 1080×1920 من غير تغيير سرعة أي كليب.
+٣) ولّد ملف ترجمة عربية SRT متزامن مع نطق الصوت فعليًا (مش تقسيم متساوٍ)، كل سطر بحد أقصى ٧ كلمات، واحرقه على الفيديو بخط Cairo عريض أبيض بحواف داكنة في الثلث السفلي من غير ما يغطي العنصر الأساسي.
+٤) اظبط مستوى الصوت النهائي على ‎-16 LUFS‎.
+٥) المخرج: [video-subbed.mp4] + ملف الترجمة منفصلًا [subs.srt]، وتقرير فيه: المدة النهائية، وأي كليب اضطررت تقصّره أو تطوّله وليه.</pre>
+  </div>
+
+  <h3><svg class="icn" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="8.3" cy="10" r=".9" fill="currentColor" stroke="none"/><circle cx="12" cy="7.3" r=".9" fill="currentColor" stroke="none"/><circle cx="15.7" cy="10" r=".9" fill="currentColor" stroke="none"/><path d="M12 21c-1.1 0-1.8-.8-1.8-1.8 0-1.3 1.1-1.7 2.2-2.1 1-.4 1.9-1 1.9-2.2"/></svg> البرومبت الثالث: أغلفة وهوية بصرية</h3>
+  <div class="card-media"><img src="/img/cover.svg" alt="" loading="lazy"></div>
+<div class="prompt">
+    <div class="bar"><span class="t">برومبت أغلفة وهوية — انسخ والصق</span><span class="nbs-wrap"><button class="copybtn nbs" data-copy="cover">انسخ</button></span></div>
+    <pre id="prompt-cover">تصرّف كمصمم أغلفة سوشيال ميديا. اقرأ ملف brand.md (الألوان والخطوط واللوجو) والتزم به بالكامل.
+صمّم لي ٣ بدائل مختلفة لغلاف فيديو بعنوان: [اكتب عنوان الفيديو هنا]
+- كل بديل ملف HTML/CSS مستقل يُرندر لصورة PNG بأبعاد 1280×720 (غلاف يوتيوب)، ونسخة منه بأبعاد 1080×1920 (كفر ريلز).
+- العنوان بخط عربي عريض جدًا، بحد أقصى ٥ كلمات في السطر، ومقروء بوضوح من مسافة تصغير الصورة لربع حجمها.
+- كل بديل بفكرة بصرية مختلفة: (١) عنصر واحد ضخم + عنوان، (٢) مقارنة قبل/بعد، (٣) رقم أو نتيجة صادمة في المقدمة.
+- اللوجو في ركن ثابت، وممنوع أي لون خارج ألوان brand.md.
+- اعرض لي البدائل الثلاثة كلقطات للمراجعة أولًا، وبعد اختياري صدّر البديل الفائز بجودة كاملة.</pre>
+  </div>
+  <div class="okbox"><b>قاعدة ذهبية للبرومبتات:</b> كل ما البرومبت حدّد (الأبعاد + المرجع الصوتي + ملف البراند + التنفيذ على مراحل + شكل المخرج النهائي) قلّت التعديلات. الغموض هو اللي بيحرّق الكوتا.</div>
+</section>
+
+<!-- 6 -->
+
+<section id="quota">
+  <h2><span class="num">٦</span> إدارة الكوتا المجانية: متحرقهاش على الفاضي</h2>
+  <p class="lead">الخطة الفردية المجانية بتديك كوتا وكيل «مجدية» <b>بتتجدد أسبوعيًا</b>، بينما الإكمال التلقائي (Tab) والأوامر غير محدودة. جوجل مش بتنشر رقم ثابت — الكوتا بتتناسب مع حجم الشغل اللي الوكيل عمله فعلًا، فطريقة شغلك هي اللي بتحدد الكوتا تكفيك ولا لأ.</p>
+  <div class="grid">
+    <div class="mini rv"><h4><svg class="icn" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg> قسّم الشغل على جلسات</h4><p>خطط أسبوعك: مشروع كبير واحد أو مشروعين صغيرين في الكوتة الواحدة، وسيب هامش للتعديلات — التعديلات جزء من الشغل مش رفاهية.</p></div>
+    <div class="mini rv"><h4><svg class="icn" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="12.5" width="8" height="7" rx="1"/><rect x="13" y="12.5" width="8" height="7" rx="1"/><rect x="8" y="4" width="8" height="7" rx="1"/></svg> ابدأ بالمشاهد الصعبة</h4><p>المشهد الأصعب والأهم يتعمل الأول وانت الكوتا كاملة. لو الكوتا خلصت، يبقى اللي ناقص هو السهل اللي يتعمل يدويًا أو الأسبوع الجاي.</p></div>
+    <div class="mini rv"><h4><svg class="icn" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 3h4M11 3v5.4L5.9 17.8A2 2 0 0 0 7.7 21h8.6a2 2 0 0 0 1.8-3.2L13 8.4V3"/><path d="M8.2 14.5h7.6"/></svg> التجارب بره الكوتا</h4><p>جرّب الأفكار والعناوين والتقسيمات على ورقة أو في ملف نصي الأول. الوكيل للتنفيذ المحسوب، مش للعصف الذهني العشوائي.</p></div>
+    <div class="mini rv"><h4><svg class="icn" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20l1-4L16.5 4.5a2.1 2.1 0 0 1 3 3L8 19l-4 1z"/><path d="M14.5 6.5l3 3"/></svg> التعديلات الصغيرة بإيدك</h4><p>تغيير كلمة أو لون؟ اعمله بنفسك في المحرر بالإكمال التلقائي غير المحدود، ووفّر جلسات الوكيل للمهام اللي محتاجة تخطيط وتنفيذ فعلي.</p></div>
+    <div class="mini rv"><h4><svg class="icn" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="4.5" width="12" height="16.5" rx="2"/><path d="M9.5 4.5v-2h5v2"/><path d="M9.5 11h5M9.5 15h3.5"/></svg> الخطة بتوفر أكتر ما تتخيل</h4><p>جلسة واحدة بخطة معتمدة أوفر بكتير من ٥ جلسات تصحيح ورا بعض. ده سبب إن برومبت التخطيط في الخطوة ٤ مش اختياري.</p></div>
+    <div class="mini rv"><h4><svg class="icn" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg> راقب مؤشر الكوتا</h4><p>تابع استهلاكك من داخل التطبيق/الـ CLI، وقبل أي مهمة كبيرة اسأل نفسك: «دي تستاهل من كوتة الأسبوع؟» لو الإجابة لأ، أجّلها.</p></div>
+  </div>
+  <p style="margin-top:12px">ولو شغلك كبر: خطة <b>Google AI Pro</b> بتجدّد الكوتا كل ٥ ساعات لحد سقف أسبوعي أعلى، و<b>Ultra</b> بتوصل لأضعافها — بس ابدأ بالمجاني واثبت إن سير الشغل نافع قبل ما تدفع مليم.</p>
+</section>
+
+<!-- 7 -->
+
+<section id="export">
+  <h2><span class="num">٧</span> الإكسبورت: كل منصة بمقاسها</h2>
+  <p class="lead">لأن مصدرك كود، الإكسبورت مش «حفظ باسم» — هو ريندر جديد بنفس المشروع بمقاس المنصة. اطلب من الوكيل سكربت إكسبورت واحد يطلع كل النسخ مرة واحدة.</p>
+  <div class="tablewrap">
+  <table>
+    <tr><th>المنصة</th><th>الأبعاد</th><th>ملحوظات</th></tr>
+    <tr><td><b>ريلز إنستجرام / شورتس يوتيوب / تيك توك</b></td><td><span class="en">1080×1920</span> (عمودي 9:16) — 30fps</td><td>خلي النص والعناصر المهمة بعيد عن أعلى وأسفل الشاشة (أماكن أزرار المنصة والكابشن بتاعها).</td></tr>
+    <tr><td><b>يوتيوب — فيديو طويل</b></td><td><span class="en">1920×1080</span> (1080p) أو <span class="en">3840×2160</span> (4K)</td><td>الـ 4K بيدي يوتيوب ترميزًا أفضل حتى لو مصدرك أقل — اطلبه لو جهازك يستحمل وقت الريندر.</td></tr>
+    <tr><td><b>فيسبوك</b></td><td><span class="en">1080×1920</span> للريلز، و<span class="en">1920×1080</span> للفيديو العادي</td><td>نفس نسخ إنستجرام ويوتيوب غالبًا تكفي.</td></tr>
+    <tr><td><b>الأغلفة</b></td><td><span class="en">1280×720</span> ليوتيوب، و<span class="en">1080×1920</span> لكفر الريلز</td><td>صدّر PNG، وراجع المقاس المصغّر قبل النشر.</td></tr>
+  </table>
+  </div>
+  <h3><svg class="icn" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.5 18h5M10.5 21h3"/><path d="M12 3a6 6 0 0 1 3.5 10.9c-.7.5-1 1.1-1.1 2.1h-4.8c-.1-1-.4-1.6-1.1-2.1A6 6 0 0 1 12 3z"/></svg> فكرة مشروع CapCut القابل للتعديل</h3>
+  <p>مش لازم الناتج النهائي يكون فيديو مقفول. اطلب من الوكيل يصدّر لك <b>«حزمة تعديل»</b> بدل ملف واحد: كل مشهد كليب منفصل مرقّم + ملف الترجمة SRT + الأصول (اللوجو والصور والأصوات) في فولدر واحد مرتب. كده تقدر تركّب الحزمة في <b>CapCut</b> وتعدّل التوقيتات والنصوص والموسيقى بإيدك في أي وقت — الكود عمل الشغل التقيل، واللمسة الأخيرة الإنسانية عليك.</p>
+</section>
+
+<!-- 8 -->
+
+<section id="mistakes">
+  <h2><span class="num">٨</span> أخطاء شائعة بتضيّع الكوتا والنتيجة</h2>
+  <ul class="xlist">
+    <li><b>شات عشوائي من غير خطة:</b> تبدأ بـ«اعملي فيديو حلو» وتفضل تصلّح في الفراغ. الحل: برومبت التخطيط أولًا، دائمًا.</li>
+    <li><b>طلب النتيجة النهائية من أول رسالة:</b> «اعمل الفيديو كامل وصدّره» = أخطاء متراكمة في كل المراحل وهتكتشفها في الآخر. نفّذ مرحلة وراجع، ثم اللي بعدها.</li>
+    <li><b>نسيان داتا البراند:</b> من غير brand.md كل مشروع هيطلع بألوان وخطوط مختلفة، وهوية قناتك هتتفتت. الملف بيتعمل مرة واحدة وبيتستخدم على طول.</li>
+    <li><b>خامات مسماة عشوائيًا:</b> ملفات اسمها «final2_REAL.mp4» بتخلي الوكيل (وانت) يتلخبط. رقّم وسمِّ بوضوح من الأول.</li>
+    <li><b>قبول الناتج من غير ما تشوفه:</b> «تمام» على تقرير نصي من غير لقطات = مفاجآت بعد النشر. راجع بعينك في المتصفح قبل أي إكسبورت.</li>
+    <li><b>ملاحظات غامضة:</b> «المشهد مش حلو» لا تصلح شيئًا. حدّد: إيه الغلط، فين، وإمتى بالثانية.</li>
+    <li><b>حرق الكوتا في أول الأسبوع:</b> تجارب يوم السبت تسيبك عاجز قدام مشروع الخميس المهم. وزّع وابدأ بالأصعب.</li>
+  </ul>
+</section>
+
+<!-- 9 -->
+
+<section id="week">
+  <h2><span class="num">٩</span> خطة ٧ أيام للبدء</h2>
+  <p class="lead">أسبوع واحد منظم يحوّلك من «سمعت عن الأداة» لـ«نشرت أول فيديو بيها». كل يوم مهمة واحدة واضحة:</p>
+  <div class="day"><div class="d"><b>اليوم ١</b><span>التجهيز</span></div><div class="c"><h4>ثبّت وجهّز هويتك</h4><p>نزّل Antigravity وسجّل دخول، ثبّت FFmpeg، واعمل ملف brand.md الخاص بقناتك (ألوان، خطوط، لوجو، أسلوب كابشن). مفيش إنتاج النهاردة — التأسيس بس.</p></div></div>
+  <div class="day"><div class="d"><b>اليوم ٢</b><span>أول موشن</span></div><div class="c"><h4>مشهد واحد صغير</h4><p>خد ١٥ ثانية من فكرة فيديو، وجهّز فولدر خام مرتب، وشغّل برومبت التخطيط ثم برومبت الموشن. الهدف: أول مشهد متحرك شغال، مش فيديو كامل.</p></div></div>
+  <div class="day"><div class="d"><b>اليوم ٣</b><span>أول مونتاج</span></div><div class="c"><h4>قصّ وركّب وزامن</h4><p>ببرومبت المونتاج: جدول تقطيع، تركيب، وترجمة عربية متزامنة على كليبات عندك أصلًا. راجع التزامن بعينك على ٣ لحظات على الأقل.</p></div></div>
+  <div class="day"><div class="d"><b>اليوم ٤</b><span>أغلفة</span></div><div class="c"><h4>٣ بدائل وغلاف فائز</h4><p>ببرومبت الأغلفة: طلّع ٣ بدائل لفيديو جاي، اختر واحدًا، وصدّره بالمقاسين (يوتيوب + ريلز). احفظ المشروع كقالب — ده قالب أغلفة قناتك من هنا ورايح.</p></div></div>
+  <div class="day"><div class="d"><b>اليوم ٥</b><span>المراجعة</span></div><div class="c"><h4>فيديو كامل + مراجعة بصرية</h4><p>جمّع شغل اليومين ٢ و٣ في فيديو كامل قصير، وراجعه في المتصفح لقطة لقطة. دوّن كل ملاحظة كنقطة محددة بالثانية، ونفّذ جولة تعديلات واحدة مركّزة.</p></div></div>
+  <div class="day"><div class="d"><b>اليوم ٦</b><span>الإكسبورت</span></div><div class="c"><h4>كل النسخ مرة واحدة</h4><p>ابنِ سكربت الإكسبورت: نسخة ريلز/شورتس 1080×1920 + نسخة يوتيوب + حزمة تعديل CapCut. تحقق من كل نسخة بمشاهدة سريعة قبل ما تعتبرها نهائية.</p></div></div>
+  <div class="day"><div class="d"><b>اليوم ٧</b><span>النشر</span></div><div class="c"><h4>انشر ودوّن الدرس</h4><p>انشر أول فيديو، واكتب في ملف ملاحظات: إيه اللي أكل كوتا على الفاضي، وأي برومبت هتعدّله المرة الجاية. القوالب والملاحظات دي هي رأس مالك الحقيقي للأسبوع التاني.</p></div></div>
+</section>
+
+
+<!-- 10 -->
+
+<section id="plugins">
+  <h2><span class="num">١٠</span> ٥ إضافات تفتح الـ٩٩٪ الباقية من Antigravity</h2>
+  <p class="lead">لو بتستخدم Antigravity زي ما هو، فأنت بتستخدم ١٪ بس من قوته. الخمس إضافات دول بيفتحوا الباقي: تنفيذ ذاتي وانت نايم، مراجعة كود قبل النشر، مراجع تصميم حقيقية، تخطيط بالمواصفات، وتوثيق محدّث لحظة بلحظة. كل أداة تحت بشرح كامل: إيه هي، وتركيبها خطوة بخطوة، وبتشتغل بيها إزاي فعليًا.</p>
+
+  <div class="step rv">
+    <div class="dot">١</div>
+    <div class="body">
+      <h4>Ralph Loop — خلّيه يبني مهمة ورا مهمة لوحده</h4>
+      <p>نظام تنفيذ ذاتي متكرر بييجي مدمج جوه إضافة <span class="en">AutoAntigravity</span> (اللي بتضيف كمان القبول التلقائي لخطوات الوكيل وإشعارات تيليجرام). بيقرأ ملف مهام <span class="en">PRD.md</span> مكتوب بعلامات صح، وينفّذ مهمة واحدة في كل جولة بجلسة جديدة نضيفة — فمبيتخنقش بامتلاء سياق محادثة واحدة — وبعدين يختبر النتيجة، ويسجّلها في <span class="en">progress.txt</span>، ويعمل <span class="en">commit</span> تلقائي في <span class="en">Git</span>، وينتقل للي بعدها، لحد ما القائمة تخلص أو يوصل لحد الجولات الأقصى (٥٠ افتراضيًا).</p>
+      <p><b>التركيب في Antigravity — خطوة بخطوة:</b></p>
+      <ol>
+        <li><b>فعّل وضع التصحيح أولًا (مطلوب):</b> شغّل Antigravity بعَلَم <span class="en" dir="ltr">--remote-debugging-port=9559</span> — في ويندوز ضيفه في خانة <span class="en">Target</span> في خصائص اختصار البرنامج، وفي ماك شغّل بالأمر <span class="en" dir="ltr">open -a "Antigravity" --args --remote-debugging-port=9559</span>، وفي لينكس ضيفه لسطر <span class="en">Exec</span> في ملف <span class="en">.desktop</span>.</li>
+        <li>افتح لوحة <span class="en">Extensions</span> من الشريط الجانبي في Antigravity، وابحث عن <span class="en">AutoAntigravity</span>، ودوس <span class="en">Install</span>.</li>
+        <li>لو عايز القبول التلقائي للخطوات والأوامر كمان، فعّله من مؤشر <span class="en">AutoAccept</span> في شريط الحالة تحت، أو بـ<span class="en">Ctrl+Shift+P</span> واختيار <span class="en">AutoAntigravity: Toggle Auto Accept</span>.</li>
+      </ol>
+      <p><b>التشغيل:</b> اكتب مهامك في ملف <span class="en">PRD.md</span> في جذر مساحة العمل بصيغة <span class="en">- [ ] المهمة</span> — دي نسخة جاهزة تبدأ بيها وتعدّل عليها:</p>
+      <div class="prompt">
+        <div class="bar"><span class="t"><svg class="icn" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="4.5" width="12" height="16.5" rx="2"/><path d="M9.5 4.5v-2h5v2"/><path d="M9.5 11h5M9.5 15h3.5"/></svg> ملف PRD جاهز — انسخ والصق</span><span class="nbs-wrap"><button class="copybtn nbs" data-copy="ralph">انسخ</button></span></div>
+        <pre id="prompt-ralph" dir="ltr"># PRD — Pricing page for a product site
+- [ ] Scaffold the page structure and base stylesheet
+- [ ] Build the three-tier plans table (Free / Pro / Team)
+- [ ] Add a collapsible FAQ section
+- [ ] Wire the buy buttons to the checkout page
+- [ ] Write component tests and review the result</pre>
+      </div>
+      <ul>
+        <li><b>ابدأ اللوب:</b> <span class="en">Ctrl+Shift+P</span> ثم <span class="en">AutoAntigravity: Start Ralph Loop</span> — والإيقاف في أي وقت بنفس الطريقة بأمر <span class="en">AutoAntigravity: Stop Ralph Loop</span>.</li>
+        <li><b>حركة سريعة:</b> من لوحة الإضافة الجانبية ثبّت وورك فلو <span class="en">/write-prd</span>، وبعدها اطلب من الوكيل نفسه يكتب لك الـ<span class="en">PRD</span> من وصفك للمشروع بدل ما تكتبه بنفسك.</li>
+        <li><b>مهام متوازية:</b> علّم أي مهمة بـ<span class="en">#parallel</span> وهتتنفّذ في <span class="en">git worktree</span> منفصل وتتدمج تلقائيًا — بشرط إن مهام نفس المجموعة متلمسش نفس الملفات.</li>
+      </ul>
+      <p><b>مثال عملي:</b> قبل ما تنام، اكتب في <span class="en">PRD.md</span> مهام صفحة أسعار كاملة زي النسخة اللي فوق وشغّل اللوب وسيبه. الصبح هتلاقي كل مهمة اتنفّذت واتختبرت واتسجّلت في <span class="en">progress.txt</span>، وكل خطوة بـ<span class="en">commit</span> لوحده تقدر ترجع له لو حاجة مش عاجباك.</p>
+      <ul>
+        <li><b>الرابط:</b> <span class="en" dir="ltr"><a href="https://open-vsx.org/extension/shinepcs/auto-antigravity" target="_blank" rel="noopener">open-vsx.org/extension/shinepcs/auto-antigravity</a></span></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="step rv">
+    <div class="dot">٢</div>
+    <div class="body">
+      <h4>CodeRabbit — مراجعة كود بالذكاء الاصطناعي قبل ما تنشر</h4>
+      <p>خدمة مراجعة كود بالذكاء الاصطناعي: أول ما تفتح <span class="en">Pull Request</span> على <span class="en">GitHub</span> أو <span class="en">GitLab</span> أو <span class="en">Azure DevOps</span> أو <span class="en">Bitbucket</span>، بتقرأ التغييرات في سياق المشروع كله وبتسيب ملخصًا وشرحًا ملفًا بملف وتعليقات على السطور مع إصلاحات مقترحة، وبتشغّل أكتر من ٤٠ أداة فحص وتحليل أمني في نفس الجولة. وبتتعلم من ردودك على تعليقاتها، فملاحظاتها بتبقى أدق مع الوقت. وليها ٣ واجهات: تطبيق الـ<span class="en">PRs</span>، وإضافة محرر رسمية بتدعم Antigravity نفسه، و<span class="en">CLI</span> يراجع شغلك المحلي قبل ما يبقى <span class="en">PR</span> أصلًا.</p>
+      <p><b>التركيب — خطوة بخطوة:</b></p>
+      <ol>
+        <li><b>لمراجعة الـPRs:</b> ادخل على <span class="en">app.coderabbit.ai</span> وسجّل بحساب <span class="en">GitHub</span> أو <span class="en">GitLab</span> بتاعك.</li>
+        <li>ثبّت تطبيق <span class="en">CodeRabbit</span> على حسابك واختار الريبهات اللي عايزها تتراجع — من اللحظة دي أي <span class="en">PR</span> جديد بيتراجع تلقائيًا أول ما يتفتح.</li>
+        <li><b>للمراجعة وانت بتكتب:</b> من لوحة <span class="en">Extensions</span> في Antigravity ابحث عن <span class="en">CodeRabbit</span> وثبّتها — التوثيق الرسمي بيعدّ Antigravity ضمن المحررات المدعومة صراحة — وسجّل دخولك من جوه الإضافة.</li>
+        <li><b>اختياري — الـCLI</b> للمراجعة من التيرمنال قبل الرفع (بيحتاج حساب CodeRabbit من الخطوة الأولى):</li>
+      </ol>
+      <div class="prompt">
+        <div class="bar"><span class="t"><svg class="icn" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 7 5 5-5 5"/><path d="M12.5 17H19"/></svg> تثبيت CodeRabbit CLI — انسخ والصق</span><span class="nbs-wrap"><button class="copybtn nbs" data-copy="coderabbit">انسخ</button></span></div>
+        <pre id="prompt-coderabbit" dir="ltr">curl -fsSL https://cli.coderabbit.ai/install.sh | sh
+coderabbit auth login
+coderabbit review --uncommitted</pre>
+      </div>
+      <p><b>الاستخدام الفعلي:</b> افتح <span class="en">PR</span> وهتلاقي المراجعة وصلت لوحدها. عملت تعديلات وعايز جولة جديدة؟ علّق على الـ<span class="en">PR</span> بـ<span class="en" dir="ltr">@coderabbitai review</span>. ومن جوه Antigravity شغّل مراجعة الإضافة على تغييراتك غير المحفوظة ودوس <span class="en">Fix with AI</span> وخلّي الوكيل يطبّق الإصلاحات المقترحة بنفسه. ولو عايز قواعد مراجعة خاصة بمشروعك، بتتكتب في ملف <span class="en">.coderabbit.yaml</span> في جذر الريبو.</p>
+      <p><b>مثال عملي:</b> شغّلت Ralph Loop بالليل على ١٢ مهمة وخلّصهم وانت نايم. قبل ما تعمل <span class="en">merge</span>، افتح <span class="en">PR</span> بالتغييرات دي — CodeRabbit هيلقط الـ<span class="en">bug</span> اللي الوكيل عمله وهو بيصلّح مهمة تانية، وانت تراجع الملخص والتعليقات المهمة بس بدل ما تقرأ كل سطر بنفسك.</p>
+      <ul>
+        <li><b>الرابط:</b> <span class="en" dir="ltr"><a href="https://coderabbit.ai" target="_blank" rel="noopener">coderabbit.ai</a></span></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="step rv">
+    <div class="dot">٣</div>
+    <div class="body">
+      <h4>Mobbin — شاشات تطبيقات حقيقية وسير استخدام حقيقي</h4>
+      <p>أكبر مكتبة شاشات تطبيقات حقيقية في العالم: أكتر من ٦٠٠ ألف شاشة ومئات آلاف سير الاستخدام (<span class="en">Flows</span>) من أكتر من ١٤٠٠ تطبيق وموقع منشورين فعليًا، مصنّفة حسب نمط الشاشة والعنصر والتطبيق. قيمتها إنك بتشوف أنجح المنتجات حلّت شاشة الدفع أو الاشتراك أو الإعدادات إزاي في الحقيقة، مش رسومات تصوّرية من مصممين.</p>
+      <p><b>بصراحة قبل أي خطوات:</b> Mobbin مش إضافة بتتثبّت جوه Antigravity، والتكامل الحقيقي بتاعها ليه طريقين — اختار اللي يناسبك:</p>
+      <ol>
+        <li><b>الطريق الرسمي — سيرفر Mobbin MCP</b> (بيحتاج خطة Mobbin مدفوعة): Mobbin بتوفّر سيرفر <span class="en">MCP</span> رسمي بيخلي الوكيل يبحث في المكتبة من جوه المحادثة. افتح إعدادات <span class="en">MCP</span> من لوحة الوكيل في Antigravity (قائمة «…» ثم <span class="en">MCP Servers</span> ثم <span class="en">Manage MCP Servers</span> ثم <span class="en">View raw config</span>) وضيف السيرفر ده لملف <span class="en">mcp_config.json</span>:</li>
+      </ol>
+      <div class="prompt">
+        <div class="bar"><span class="t"><svg class="icn" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 14a5 5 0 0 0 7.1 0l2.4-2.4a5 5 0 0 0-7.1-7.1L11 5.9"/><path d="M14 10a5 5 0 0 0-7.1 0L4.5 12.4a5 5 0 0 0 7.1 7.1L13 18.1"/></svg> إعداد Mobbin MCP — انسخ والصق</span><span class="nbs-wrap"><button class="copybtn nbs" data-copy="mobbin">انسخ</button></span></div>
+        <pre id="prompt-mobbin" dir="ltr">{
+  "mcpServers": {
+    "mobbin": {
+      "serverUrl": "https://api.mobbin.com/mcp"
+    }
+  }
+}</pre>
+      </div>
+      <ol start="2">
+        <li>احفظ الملف وافتح محادثة جديدة؛ أول مرة تستخدم السيرفر هيفتح لك صفحة تسجيل دخول Mobbin في المتصفح (<span class="en">OAuth</span>) — وافق، وبعدها أدوات البحث في المكتبة بتبقى متاحة للوكيل.</li>
+        <li><b>الطريق اليدوي المجاني:</b> تصفّح <span class="en">mobbin.com</span>، احفظ الشاشات اللي عاجباك في <span class="en">Collection</span> ونزّلها في فولدر <span class="en">design-refs/</span> جوه مشروعك، وارفقها للوكيل كمرجع تصميم قبل ما يبني أي واجهة.</li>
+      </ol>
+      <p><b>مثال عملي:</b> بدل ما تقول للوكيل «اعمل شاشة اشتراك حلوة»، قوله: «ابحث في Mobbin عن شاشات <span class="en">Paywall</span> في تطبيقات الاشتراكات، اختار أكتر نمطين مقنعين، وابنِ شاشة الاشتراك عندنا بنفس بنيتهم — ترتيب الخطط، وإبراز التجربة المجانية، ومكان زرار الإغلاق». النتيجة بتطلع مبنية على أنماط مجرّبة في منتجات حقيقية بدل ذوق الوكيل.</p>
+      <ul>
+        <li><b>الرابط:</b> <span class="en" dir="ltr"><a href="https://mobbin.com" target="_blank" rel="noopener">mobbin.com</a></span></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="step rv">
+    <div class="dot">٤</div>
+    <div class="body">
+      <h4>Conductor — تطوير بالمواصفات: من السياق للتنفيذ</h4>
+      <p>إضافة رسمية مفتوحة المصدر من <span class="en">Google</span> بتفرض أسلوب «التطوير بالمواصفات» (<span class="en">Spec-Driven Development</span>): بدل البرومبتات العشوائية اللي بتضيع مع قفل الجلسة، سياق المشروع ومواصفات كل ميزة وخطتها بيعيشوا كملفات <span class="en">Markdown</span> جوه الريبو في فولدر <span class="en">conductor/</span>، والوكيل ينفّذ ضد الخطة وبيعلّم على المهام وهو شغال — فالشغل بيبقى قابل للمراجعة والاستكمال في أي جلسة. الشعار: «قيس مرتين… واكتب كود مرة واحدة».</p>
+      <p><b>التركيب — خطوة بخطوة:</b></p>
+      <ol>
+        <li>افتح التيرمنال جوه Antigravity ونفّذ أمر التثبيت الرسمي (بيحتاج أداة سطر أوامر Antigravity ‏<span class="en">agy</span> مثبّتة على جهازك):</li>
+      </ol>
+      <div class="card-media"><img src="/img/conductor.svg" alt="" loading="lazy"></div>
+      <div class="prompt">
+        <div class="bar"><span class="t"><svg class="icn" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18V5l10-2v13"/><circle cx="6.5" cy="18" r="2.5"/><circle cx="16.5" cy="16" r="2.5"/></svg> تثبيت Conductor — انسخ والصق</span><span class="nbs-wrap"><button class="copybtn nbs" data-copy="conductor">انسخ</button></span></div>
+        <pre id="prompt-conductor" dir="ltr">agy plugins install https://github.com/gemini-cli-extensions/conductor</pre>
+      </div>
+      <ol start="2">
+        <li>افتح جلسة <span class="en">agy</span> جديدة واكتب <span class="en">/conductor</span> — لو ظهرت قائمة أوامر Conductor يبقى التثبيت نجح.</li>
+      </ol>
+      <p><b>الاستخدام الفعلي — دورة الشغل الكاملة:</b></p>
+      <ol>
+        <li><b>إعداد المشروع (مرة واحدة لكل مشروع):</b> شغّل <span class="en">/conductor:conductor-setup</span> وهيقودك بأسئلة لبناء سياق المشروع، ويولّد ملفات <span class="en">conductor/product.md</span> (المنتج ومستخدميه) و<span class="en">product-guidelines.md</span> (الهوية والأسلوب) و<span class="en">tech-stack.md</span> (التقنيات) و<span class="en">workflow.md</span> (أسلوب الشغل) و<span class="en">tracks.md</span> (سجل المسارات).</li>
+        <li><b>مسار جديد لأي ميزة أو إصلاح:</b> <span class="en">/conductor:conductor-new-track</span> مع وصف الميزة — بيولّد <span class="en">conductor/tracks/&lt;id&gt;/spec.md</span> (المواصفات: هنبني إيه وليه) و<span class="en">plan.md</span> (خطة تنفيذ بمراحل ومهام). راجع الخطة وعدّلها قبل ما يتكتب أي كود.</li>
+        <li><b>التنفيذ:</b> <span class="en">/conductor:conductor-implement</span> والوكيل هيمشي على <span class="en">plan.md</span> مهمة مهمة ويعلّم عليها. وللمتابعة في أي وقت: <span class="en">/conductor:conductor-status</span>، ولمراجعة الشغل ضد الخطة والإرشادات: <span class="en">/conductor:conductor-review</span>، وللتراجع الآمن عن مسار أو مرحلة أو مهمة: <span class="en">/conductor:conductor-revert</span>.</li>
+      </ol>
+      <div class="prompt">
+        <div class="bar"><span class="t"><svg class="icn" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg> أوامر Conductor الأساسية — انسخ والصق</span><span class="nbs-wrap"><button class="copybtn nbs" data-copy="conductor-cmds">انسخ</button></span></div>
+        <pre id="prompt-conductor-cmds" dir="ltr">/conductor:conductor-setup
+/conductor:conductor-new-track "Add a dark mode toggle to the settings page"
+/conductor:conductor-implement</pre>
+      </div>
+      <p><b>مثال عملي:</b> عايز تضيف «تسجيل دخول بجوجل» لتطبيقك. من غير Conductor هتكتب برومبت طويل وتصلّح ورا الوكيل خمس مرات. بيه: أمر <span class="en">new-track</span> بيطلّع لك مواصفات فيها الحالات الحدّية (إلغاء التفويض، ربط حساب موجود أصلًا) وخطة من ٣ مراحل؛ توافق عليها، و<span class="en">implement</span> ينفّذها مرحلة مرحلة وانت بتراجع الفروقات بس.</p>
+      <ul>
+        <li><b>الرابط:</b> <span class="en" dir="ltr"><a href="https://github.com/gemini-cli-extensions/conductor" target="_blank" rel="noopener">github.com/gemini-cli-extensions/conductor</a></span></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="step rv">
+    <div class="dot">٥</div>
+    <div class="body">
+      <h4>Context7 — توثيق محدّث للوكيل في لحظتها</h4>
+      <p>سيرفر <span class="en">MCP</span> من <span class="en">Upstash</span> بيوصّل الوكيل بأحدث توثيق وأمثلة كود لأي مكتبة أو فريموورك لحظة ما يحتاجها، مرتّبة حسب الإصدار اللي شغال بيه مشروعك. بدل ما الوكيل يكتب كود من ذاكرته — اللي ممكن تكون لإصدار قديم أو أسماء دوال مخترعة أصلًا — بيستعلم بأداتين: واحدة لتحديد المكتبة بدقة وواحدة لجلب التوثيق والأمثلة ذات الصلة بسؤالك، فالكود بيطلع على آخر إصدار حقيقي.</p>
+      <p><b>التركيب — خطوة بخطوة:</b></p>
+      <ol>
+        <li>من لوحة الوكيل في Antigravity افتح قائمة «…» ثم <span class="en">MCP Servers</span> ثم <span class="en">Manage MCP Servers</span> ثم <span class="en">View raw config</span> — هيفتح ملف <span class="en">mcp_config.json</span> (الملف العام على جهازك في <span class="en" dir="ltr">~/.gemini/config/mcp_config.json</span>).</li>
+        <li>ضيف السيرفر ده جوه <span class="en">mcpServers</span> (النسخة المحلية بتحتاج <span class="en">Node.js</span> حديث مثبّت على جهازك):</li>
+      </ol>
+      <div class="card-media"><img src="/img/context7.svg" alt="" loading="lazy"></div>
+      <div class="prompt">
+        <div class="bar"><span class="t"><svg class="icn" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6C10.5 4.5 8.5 4 4 4v14c4.5 0 6.5.5 8 2 1.5-1.5 3.5-2 8-2V4c-4.5 0-6.5.5-8 2z"/><path d="M12 6v14"/></svg> إعداد Context7 — انسخ والصق</span><span class="nbs-wrap"><button class="copybtn nbs" data-copy="context7">انسخ</button></span></div>
+        <pre id="prompt-context7" dir="ltr">{
+  "mcpServers": {
+    "context7": {
+      "command": "npx",
+      "args": ["-y", "@upstash/context7-mcp"]
+    }
+  }
+}</pre>
+      </div>
+      <ol start="3">
+        <li>احفظ الملف وافتح محادثة جديدة — السيرفر بيظهر في قائمة <span class="en">MCP Servers</span> وأدواته بتبقى متاحة للوكيل. واختياريًا: مفتاح <span class="en">API</span> مجاني من <span class="en">context7.com/dashboard</span> بيرفع حدود الاستخدام، وبيتضاف للأمر بـ<span class="en">--api-key</span>.</li>
+        <li><b>بديل سحابي من غير تشغيل محلي:</b> نفس الملف بيقبل النسخة المستضافة — وفي Antigravity السيرفرات البعيدة بتتكتب بـ<span class="en">serverUrl</span> مش <span class="en">url</span>:</li>
+      </ol>
+      <div class="prompt">
+        <div class="bar"><span class="t"><svg class="icn" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c2.5 2.3 3.8 5.2 3.8 8.5s-1.3 6.2-3.8 8.5c-2.5-2.3-3.8-5.2-3.8-8.5s1.3-6.2 3.8-8.5z"/></svg> النسخة السحابية — انسخ والصق</span><span class="nbs-wrap"><button class="copybtn nbs" data-copy="context7-remote">انسخ</button></span></div>
+        <pre id="prompt-context7-remote" dir="ltr">{
+  "mcpServers": {
+    "context7": {
+      "serverUrl": "https://mcp.context7.com/mcp"
+    }
+  }
+}</pre>
+      </div>
+      <p><b>الاستخدام الفعلي:</b> اختم أي برومبت فيه مكتبة أو <span class="en">API</span> بعبارة <span class="en">use context7</span> والوكيل هيجيب التوثيق الحالي قبل ما يكتب سطر واحد. والأقوى: ضيف قاعدة دائمة في إعدادات الوكيل (<span class="en">Rules</span>) تطلب استخدام Context7 تلقائيًا في أي سؤال توثيق أو إعداد — وبكده مش هتحتاج تكتبها كل مرة.</p>
+      <div class="prompt">
+        <div class="bar"><span class="t"><svg class="icn" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.5 8.5 0 0 1-12.4 7.6L3 21l1.9-5.6A8.5 8.5 0 1 1 21 11.5z"/></svg> برومبت الاستخدام — انسخ والصق</span><span class="nbs-wrap"><button class="copybtn nbs" data-copy="context7-use">انسخ</button></span></div>
+        <pre id="prompt-context7-use" dir="ltr">Build a checkout page with Stripe Checkout using the latest official Stripe library, and verify the function names against the current docs. use context7</pre>
+      </div>
+      <p><b>مثال عملي:</b> مشروعك اترقّى لإصدار جديد من مكتبة واجهات، والوكيل لسه بيقترح دوال الإصدار القديم وبيطلع لك أخطاء تشغيل. بـContext7 بيقرأ توثيق الإصدار الحالي نفسه قبل ما يكتب، فالأخطاء دي بتختفي من أول مرة بدل جولات التجربة والتصليح.</p>
+      <ul>
+        <li><b>الرابط:</b> <span class="en" dir="ltr"><a href="https://context7.com" target="_blank" rel="noopener">context7.com</a></span></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="goldbox rv">
+    <h3>الترتيب الذكي للتثبيت</h3>
+    <p>ابدأ بـ<b>Context7</b> (بيحسّن كل حاجة بعدها)، بعدين <b>Conductor</b> عشان أي مشروع كبير يبقى له خطة، بعدين <b>Ralph Loop</b> للتنفيذ الذاتي، و<b>CodeRabbit</b> للمراجعة، و<b>Mobbin</b> خليه مفتوح دايمًا وانت بتصمم.</p>
+  </div>
+</section>
+
+
+<!-- 11 · Glass Presets -->
+
+<section id="sources">
+  <h2><span class="num">§</span> المصادر</h2>
+  <p class="lead">كل معلومة تقنية في الدليل ده (طبيعة الأداة، مجانيتها، الكوتا الأسبوعية، تجديد الخطط المدفوعة كل ٥ ساعات، أنظمة التشغيل وطريقة التنزيل) مبنية على المصادر دي — راجعها بنفسك وتأكد، خصوصًا إن الخطط والحدود بتتغيّر من وقت للتاني. (اتراجعت في ديسمبر ٢٠٢٦.)</p>
+  <h3>مصادر رسمية — Google / Antigravity</h3>
+  <ul>
+    <li><b>إعلان إطلاق Google Antigravity الرسمي</b> — تعريف المنصة كبيئة تطوير وكيلة وإتاحتها مجانًا في نسخة المعاينة العامة:<br><span class="en" dir="ltr"><a href="https://antigravity.google/blog/introducing-google-antigravity?utm_source=deepmind.google&utm_medium=referral&utm_campaign=gdm&utm_content=" target="_blank" rel="noopener">antigravity.google/blog/introducing-google-antigravity</a></span></li>
+    <li><b>صفحة «الخطط» في التوثيق الرسمي</b> — الكوتا الأساسية: الخطة المجانية بكوتا أسبوعية وإكمال Tab غير محدود، وخطتا Pro وUltra بتجديد كل ٥ ساعات حتى السقف الأسبوعي:<br><span class="en" dir="ltr"><a href="https://antigravity.google/docs/plans" target="_blank" rel="noopener">antigravity.google/docs/plans</a></span></li>
+    <li><b>صفحة الأسعار الرسمية</b> — مقارنة الخطط الفردية وGoogle AI Pro وUltra:<br><span class="en" dir="ltr"><a href="https://antigravity.google/pricing" target="_blank" rel="noopener">antigravity.google/pricing</a></span></li>
+    <li><b>صفحة التنزيل الرسمية</b> — نسخ Windows وmacOS وLinux ومتطلبات التشغيل الدنيا:<br><span class="en" dir="ltr"><a href="https://antigravity.google/download" target="_blank" rel="noopener">antigravity.google/download</a></span></li>
+    <li><b>إعلان تغييرات خطط Antigravity</b> — تحديثات فئات Ultra ودمج حدود الاستخدام في حد واحد مشترك:<br><span class="en" dir="ltr"><a href="https://antigravity.google/blog/changes-to-antigravity-plans/" target="_blank" rel="noopener">antigravity.google/blog/changes-to-antigravity-plans</a></span></li>
+    <li><b>مدونة جوجل الرسمية: Gemini 3 للمطورين</b> — إطلاق Antigravity مع Gemini 3 في ١٨ نوفمبر ٢٠٢٥ وفكرة «المطور كمهندس معماري يدير وكلاء عبر المحرر والطرفية والمتصفح»:<br><span class="en" dir="ltr"><a href="https://blog.google/innovation-and-ai/technology/developers-tools/gemini-3-developers/%23:~:text=Start%2520building%2520with%2520Gemini%25203,-Nov%252018%252C%25202025/" target="_blank" rel="noopener">blog.google — Gemini 3 for developers</a></span></li>
+  </ul>
+  <h3>شروحات ومقارنات مستقلة (للتحقق المتقاطع وخطوات الإعداد)</h3>
+  <ul>
+    <li><b>Fastero — دليل Antigravity الشامل</b> (الأسطح الخمسة، النماذج حسب الخطة، حدود كل فئة):<br><span class="en" dir="ltr"><a href="https://fastero.com/blog/google-antigravity" target="_blank" rel="noopener">fastero.com/blog/google-antigravity</a></span></li>
+    <li><b>Tailkits — Antigravity vs Cursor</b> (مقارنة الأسعار والكوتا الأسبوعية بين الأدوات):<br><span class="en" dir="ltr"><a href="https://tailkits.com/compare/antigravity-vs-cursor/" target="_blank" rel="noopener">tailkits.com/compare/antigravity-vs-cursor</a></span></li>
+    <li><b>Lilach Bullock — Is Google Antigravity Free?</b> (تفاصيل الخطة الفردية المجانية وحدودها):<br><span class="en" dir="ltr"><a href="https://www.lilachbullock.com/is-google-antigravity-free/" target="_blank" rel="noopener">lilachbullock.com/is-google-antigravity-free</a></span></li>
+    <li><b>GUVI — How to Set Up and Use Google Antigravity</b> (خطوات الإعداد وواجهتا Editor وManager):<br><span class="en" dir="ltr"><a href="https://www.guvi.in/blog/set-up-and-use-google-antigravity/" target="_blank" rel="noopener">guvi.in/blog/set-up-and-use-google-antigravity</a></span></li>
+    <li><b>Layer3Labs — How to Use Google Antigravity</b> (سير العمل بوضع التخطيط ومراجعة الأدلة/Artifacts):<br><span class="en" dir="ltr"><a href="https://www.layer3labs.io/guides/how-to-use-google-antigravity" target="_blank" rel="noopener">layer3labs.io/guides/how-to-use-google-antigravity</a></span></li>
+    <li><b>AI Agent Guidebook — Installing Google Antigravity</b> (خطوات التثبيت وتسجيل الدخول لكل سطح: التطبيق والـ CLI والإضافات):<br><span class="en" dir="ltr"><a href="https://github.com/ai-curriculum-project/ai-agent-guidebook/blob/HEAD/guides/antigravity/installation.md" target="_blank" rel="noopener">github.com/ai-curriculum-project/ai-agent-guidebook — installation.md</a></span></li>
+  </ul>
+  <p style="color:var(--mut);font-size:14.5px">ملحوظة: أرقام الخطط والحدود قابلة للتغيير من جوجل في أي وقت — صفحة «الخطط» الرسمية هي المرجع النهائي دائمًا.</p>
+</section>
+
+<!-- 10 -->
+
+<footer>
+  <div class="outro">تابع رايڤو تك قبل ما الوقت يفوتك 🚀</div>
+  <p>الخطة دي اختصار لطريق اتعلمناه بالممارسة: جهّز خامك، خلّي الوكيل يخطط، راجع بعينك، ومتحرقش كوتتك على الفاضي.<br>ابدأ بيوم واحد من خطة الأسبوع — وبعد ٧ أيام هيكون عندك أول فيديو معمول بـ Antigravity من الألف للياء.</p>
+  <p style="margin-top:14px;font-size:14px">RAYVO Tech — دليل المشاهد المرافق لفيديو Google Antigravity</p>
+  <p class="smallprint">© RAYVO Tech — دليل تعليمي مستقل من إنتاج القناة. Google وAntigravity وGemini علامات تجارية مملوكة لشركة Google، والخطط والحدود المذكورة قابلة للتغيير من جوجل في أي وقت.</p>
+</footer>

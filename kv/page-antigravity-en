@@ -1,0 +1,503 @@
+<div class="chipsbar"><nav data-nav="en" style="display:none">
+      <a href="#what-en">What is it?</a>
+      <a href="#setup-en">Setup</a>
+      <a href="#recipe-en">Workflow</a>
+      <a href="#prompts-en">Prompts</a>
+      <a href="#quota-en">Quota</a>
+      <a href="#week-en">7-Day Plan</a>
+      <a href="#plugins-en">Plugins</a>
+    </nav></div>
+<header class="hero">
+  <div class="brand">RAYVO TECH</div>
+  <h1>The Playbook for Using <span class="gold">Google Antigravity</span><br>in Content Creation</h1>
+  <p class="sub">The practical guide that turns “Google’s hidden agent” into a motion, editing &amp; design studio that works in code — for free.</p>
+  <div class="save"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 21l-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg> This is the file worth saving the video for — come back to it step by step while you work</div>
+  <div class="cta">
+    <span class="nbs-wrap"><a class="primary nbs" href="#week-en">Start the 7-Day Plan <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></a></span>
+    <span class="nbs-wrap"><a class="ghost nbs" href="#prompts-en"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg> Copy the ready prompts</a></span>
+  </div>
+  <div class="meta">
+    <span><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 20v-6"/><path d="M12 20V8"/><path d="M18 20V4"/></svg> Level: From zero</span>
+    <span><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.59 13.41 11 3H4v7l9.59 9.59a2 2 0 0 0 2.82 0l4.18-4.18a2 2 0 0 0 0-2.82z"/><circle cx="7.5" cy="7.5" r="1.2" fill="currentColor" stroke="none"/></svg> Cost: Free for individuals</span>
+    <span><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="14" rx="2"/><path d="M10 9.3v4.4l4.2-2.2z" fill="currentColor" stroke="none"/><path d="M8 21h8"/></svg> Output: Motion + Editing + Covers</span>
+  </div>
+</header>
+
+<!-- Channels EN -->
+
+{{SEG:channels_en}}
+<nav class="toc">
+  <h2><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M9 6h11"/><path d="M9 12h11"/><path d="M9 18h11"/><circle cx="4" cy="6" r="1.3" fill="currentColor" stroke="none"/><circle cx="4" cy="12" r="1.3" fill="currentColor" stroke="none"/><circle cx="4" cy="18" r="1.3" fill="currentColor" stroke="none"/></svg> Inside this playbook:</h2>
+  <ol>
+    <li><a href="#what-en">What is Antigravity?</a></li>
+    <li><a href="#setup-en">Setup from scratch</a></li>
+    <li><a href="#law-en">The Golden Law</a></li>
+    <li><a href="#recipe-en">The Workflow Recipe — 4 steps</a></li>
+    <li><a href="#prompts-en">3 ready-to-copy prompts</a></li>
+    <li><a href="#quota-en">Managing the free quota</a></li>
+    <li><a href="#export-en">Exporting for every platform</a></li>
+    <li><a href="#mistakes-en">Common mistakes</a></li>
+    <li><a href="#week-en">The 7-day starter plan</a></li>
+    <li><a href="#plugins-en">5 plugins that unlock the other 99%</a></li>
+    <li><a href="/presets/?lang=en">Ready glass presets — 6 menus + 6 dropdowns, editable & copyable</a></li>
+    <li><a href="/guides/gemini/?lang=en">Gemini cinematic codes — 6 effects with ready-to-copy prompts</a></li>
+  </ol>
+</nav>
+
+<!-- 1 EN -->
+
+<section id="what-en">
+  <h2><span class="num">1</span> What is Antigravity — and why is it the “hidden beast”?</h2>
+  <p class="lead">Google Antigravity is an “agentic” development environment from Google, built on Gemini models: not a chatbot that answers you, but an AI agent that <b>plans and executes by itself</b> — it writes code, runs commands, opens a browser, and verifies the result right in front of you.</p>
+  <div class="grid">
+    <div class="mini rv">
+      <h4><svg class="icn" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="7" cy="7" r="2.4"/><circle cx="17" cy="9" r="2.4"/><circle cx="10" cy="17" r="2.4"/><path d="M9.2 8.2 14.8 8.8M8.3 9.2l1 5.6M16.2 11.2l-4.2 4"/></svg> It plans before it executes</h4>
+      <p>Give it a task and it writes you an implementation plan to review and approve — then executes it step by step, showing you “work artifacts”: screenshots and browser recordings that prove what it did.</p>
+    </div>
+    <div class="mini rv">
+      <h4><svg class="icn" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M3 19a6 6 0 0 1 12 0"/><path d="M16 5.2a3.5 3.5 0 0 1 0 5.9M18.6 13.7A6 6 0 0 1 21 19"/></svg> More than one agent at the same time</h4>
+      <p>The <b>Manager / Mission Control</b> interface lets you run several agents in parallel on different tasks: one builds the scene, one writes the script, one reviews — and you’re the manager.</p>
+    </div>
+    <div class="mini rv">
+      <h4><svg class="icn" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3c2.5 2.6 3.9 5.7 3.9 9s-1.4 6.4-3.9 9c-2.5-2.6-3.9-5.7-3.9-9S9.5 5.6 12 3z"/></svg> A built-in browser that verifies itself</h4>
+      <p>The agent opens its work in a built-in Chrome browser, tests it, reads the errors, and fixes them — so visual review isn’t left to your conscience alone.</p>
+    </div>
+    <div class="mini rv">
+      <h4><svg class="icn" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M15.5 8.5l-7 7"/><circle cx="9" cy="9" r="1.1"/><circle cx="15" cy="15" r="1.1"/></svg> Free for individuals</h4>
+      <p>With a regular personal Google account, no credit card: unlimited Tab completions and commands, and an agent quota that renews weekly. Google AI Pro and Ultra plans raise the limits and refresh the quota every 5 hours up to a weekly cap.</p>
+    </div>
+  </div>
+  <p style="margin-top:12px">The core difference: chat tools give you <b>advice</b>… Antigravity gives you <b>working files</b>. And that’s exactly what makes it a hidden beast for content creators — if you steer it right, like we’ll do in this playbook.</p>
+</section>
+
+<!-- 2 EN -->
+
+<section id="setup-en">
+  <h2><span class="num">2</span> Setup: from zero to your first project</h2>
+  <p class="lead">The whole setup takes less than 15 minutes, and needs zero programming experience.</p>
+  <ul class="checklist">
+    <li><b>A regular Google account (Gmail)</b> — that’s your key in. The individual plan is completely free and no card is required.</li>
+    <li><b>Download the app</b> from the official site <span class="en">antigravity.google</span> — available on Windows, macOS and Linux. (There’s also an IDE version, extensions for other editors, and a CLI called <span class="en">agy</span> — start with the main app.)</li>
+    <li><b>Sign in with your Google account</b> in the browser window that opens automatically, and grant the app access to the project folder you’ll work in.</li>
+    <li><b>Pick the Manager interface</b> for big tasks (planning + parallel agents), and the Editor interface when you want to edit by hand — both work on the same project.</li>
+    <li><b>Enable Planning Mode</b> by default for your work: the agent writes the plan first and you approve before it touches any file. This is the most important habit in the whole playbook.</li>
+    <li><b>Install FFmpeg on your machine</b> (a free video-processing tool) — the agent will use it for editing, rendering and exporting instead of paid software.</li>
+    <li><b>Have Google Chrome ready</b> if you’ll use the built-in browser agent for visual review.</li>
+  </ul>
+  <div class="warn"><b>Warning:</b> On first run you’ll be asked for execution-permission settings (who runs commands and when). Stay in the safe default mode at first: the agent suggests and you approve — until you trust the workflow.</div>
+</section>
+
+<!-- 3 EN -->
+
+<section id="law-en">
+  <h2><span class="num">3</span> The Golden Law: it works in code</h2>
+  <div class="goldbox rv">
+    <h3><svg class="icn" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v18M8 21h8M12 6H7m5 0h5"/><path d="M7 6 4.5 12a3.2 3.2 0 0 0 5 0L7 6zM17 6l-2.5 6a3.2 3.2 0 0 0 5 0L17 6z"/></svg> Understand its nature… and you win its power</h3>
+    <p>Antigravity is <b>not an editing program</b> nor a “button that makes a video”. It’s an agent that works <b>in code</b>: motion graphics come out as an animated HTML/CSS/JS project rendered into video, editing comes out as FFmpeg scripts that cut and assemble with frame accuracy, and design comes out as HTML/SVG files you can tweak with any variable.</p>
+    <p><b>That’s not a weakness — that IS the power:</b></p>
+    <ul>
+      <li>Any edit = changing a line or a variable, not rebuilding from scratch.</li>
+      <li>The same project outputs versions at any dimensions: Reels, Shorts, YouTube — from a single source.</li>
+      <li>Subtitles and text sync by numbers, not by eyeballing.</li>
+      <li>Templates repeat: a scene that worked once = a ready template for all your future videos.</li>
+    </ul>
+    <p>Whoever treats it like a chat and nothing more will get frustrated… and whoever treats it like a <b>production team that writes code</b> will get studio-grade work out of it.</p>
+  </div>
+</section>
+
+<!-- 4 EN -->
+
+<section id="recipe-en">
+  <h2><span class="num">4</span> The Workflow Recipe: 4 steps for any video</h2>
+  <p class="lead">This is the recipe that repeats with every project — motion, editing, or a cover. Order matters; don’t skip a step.</p>
+
+  <div class="step rv">
+    <div class="dot">A</div>
+    <div class="body">
+      <h4>Prepare the raw material in one folder</h4>
+      <p>Make a project folder and put everything in it before you talk to the agent:</p>
+      <ul>
+        <li><b>Raw clips</b> with clear names (<span class="en">clip-01-intro.mp4</span>…) not random names.</li>
+        <li><b>The final audio file</b> (the voiceover) — that’s the reference everything syncs to.</li>
+        <li><b>Your brand data in one file</b> called <span class="en">brand.md</span>: your colors (Hex codes), fonts, logo, caption style, and your closing line.</li>
+        <li><b>The text/script</b> if you have one — even a draft.</li>
+      </ul>
+      <p>The rule: the agent is only as good as the material is organized. A clean folder = a clean result.</p>
+    </div>
+  </div>
+
+  <div class="step rv">
+    <div class="dot">B</div>
+    <div class="body">
+      <h4>Make it plan first — before any execution</h4>
+      <p>Never ask for the final result in your first message. Always start with this planning prompt (copy it as-is and edit what’s in brackets):</p>
+      <div class="card-media"><img src="/img/plan.svg" alt="" loading="lazy"></div>
+<div class="prompt">
+        <div class="bar"><span class="t"><svg class="icn" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="4.5" width="12" height="16.5" rx="2"/><path d="M9.5 4.5v-2h5v2"/><path d="M9.5 11h5M9.5 15h3.5"/></svg> The planning prompt — copy &amp; paste</span><span class="nbs-wrap"><button class="copybtn nbs" data-copy="plan-en">Copy</button></span></div>
+        <pre id="prompt-plan-en">Before you write any code or edit any file:
+1) Study all the files in the current project folder, and summarize your understanding of them in short bullet points (the raw material, the audio, the brand data in brand.md).
+2) Write an implementation plan of 5 to 7 numbered steps to produce [describe the required output: e.g. — a vertical motion-graphics video 1080×1920, about 60 seconds long], and for each step state: the inputs, what you’ll do, and the expected output.
+3) State any assumptions or questions you have before starting.
+4) Stop completely after writing the plan and wait for my explicit approval — no execution before I say “execute”.</pre>
+      </div>
+      <p style="margin-top:10px">Review the plan with your own eyes: if a step is wrong, fix it with one word now — much cheaper than fixing it after execution.</p>
+    </div>
+  </div>
+
+  <div class="step rv">
+    <div class="dot">C</div>
+    <div class="body">
+      <h4>Execute in stages — and review each stage</h4>
+      <ul>
+        <li>Approve the plan, and have it execute <b>one stage only</b>, then show the result (Artifact) before continuing.</li>
+        <li>If a stage comes out wrong: ask for an edit to <b>that stage only</b> — don’t let it redo the whole project.</li>
+        <li>Write your notes as specific points (“the text appears two seconds early”, not “the scene is bad”) — the agent acts with the same precision as your notes.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="step rv">
+    <div class="dot">D</div>
+    <div class="body">
+      <h4>Visual review in the browser before export</h4>
+      <ul>
+        <li>Ask it to open the result in the built-in browser and show you <b>screenshots from specific moments</b> (the first second, the middle of each scene, the last frame).</li>
+        <li>Zoom into the screenshots with your own eyes: is the text readable? Nothing cropped? Are the colors your brand colors?</li>
+        <li>No export before you see it with your own eyes — “the code is fine” doesn’t mean “the picture is fine”.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- 5 EN -->
+
+<section id="prompts-en">
+  <h2><span class="num">5</span> 3 ready-to-copy prompts</h2>
+  <p class="lead">This is the most important page in the file: 3 complete prompts — copy any one and paste it after the plan is approved, and only edit what’s in square brackets [ ].</p>
+
+  <h3><svg class="icn" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M8 4v16M16 4v16M3 9h5M3 15h5M16 9h5M16 15h5"/></svg> Prompt 1: Motion graphics for an explainer video</h3>
+  <div class="card-media"><img src="/img/motion.svg" alt="" loading="lazy"></div>
+<div class="prompt">
+    <div class="bar"><span class="t">Motion graphics prompt — copy &amp; paste</span><span class="nbs-wrap"><button class="copybtn nbs" data-copy="motion-en">Copy</button></span></div>
+    <pre id="prompt-motion-en">Act as a motion graphics engineer. Build an animated explainer video as an HTML/CSS/JS project inside the project folder, with these specs:
+- Dimensions: 1080×1920 (vertical), 30 fps, and the total duration matching the voice.mp3 audio file in the folder.
+- Read the brand.md file and follow its colors and fonts literally in every scene.
+- Split the video into scenes based on the voiceover script, and in each scene use programmatically drawn elements (shapes, SVG icons, numbers and counters) that actually move — no still images with zoom.
+- Captions: the text appears word by word in sync with its pronunciation in the audio, with a clear entrance motion, and without covering the main element of the scene.
+- Each scene “transforms” into the next with continuous motion (no sudden cuts).
+- Execute in stages: build the first scene only, and show me screenshots of it for review before you continue with the rest.
+- Finally: render the project into frames and assemble them with FFmpeg together with the audio file into [video-final.mp4], and show me a report with the duration, the size, and screenshots from 3 different moments.</pre>
+  </div>
+
+  <h3><svg class="icn" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6" cy="7" r="2.5"/><circle cx="6" cy="17" r="2.5"/><path d="M8.2 9.2 20 17M8.2 14.8 20 7"/></svg> Prompt 2: Editing + synced subtitles</h3>
+  <div class="card-media"><img src="/img/edit.svg" alt="" loading="lazy"></div>
+<div class="prompt">
+    <div class="bar"><span class="t">Editing + subtitles prompt — copy &amp; paste</span><span class="nbs-wrap"><button class="copybtn nbs" data-copy="edit-en">Copy</button></span></div>
+    <pre id="prompt-edit-en">Act as a professional editor working with FFmpeg. In the project folder you’ll find the raw clips numbered, the voiceover file voice.mp3, and the script file script.txt.
+Do the following in order:
+1) Analyze the duration of every clip and of the audio, and first write me a cutting table (from which second to which second in each clip) before any execution.
+2) After my approval: cut and assemble the clips according to the table into one video at 1080×1920, without changing the speed of any clip.
+3) Generate an Arabic SRT subtitle file synced to the actual pronunciation of the audio (not an even split), each line a maximum of 7 words, and burn it onto the video in a bold white Cairo font with dark edges, in the lower third, without covering the main element.
+4) Set the final audio level to -16 LUFS.
+5) Output: [video-subbed.mp4] + the subtitle file separately [subs.srt], and a report with: the final duration, and any clip you had to shorten or lengthen, and why.</pre>
+  </div>
+
+  <h3><svg class="icn" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="8.3" cy="10" r=".9" fill="currentColor" stroke="none"/><circle cx="12" cy="7.3" r=".9" fill="currentColor" stroke="none"/><circle cx="15.7" cy="10" r=".9" fill="currentColor" stroke="none"/><path d="M12 21c-1.1 0-1.8-.8-1.8-1.8 0-1.3 1.1-1.7 2.2-2.1 1-.4 1.9-1 1.9-2.2"/></svg> Prompt 3: Covers &amp; visual identity</h3>
+  <div class="card-media"><img src="/img/cover.svg" alt="" loading="lazy"></div>
+<div class="prompt">
+    <div class="bar"><span class="t">Covers &amp; identity prompt — copy &amp; paste</span><span class="nbs-wrap"><button class="copybtn nbs" data-copy="cover-en">Copy</button></span></div>
+    <pre id="prompt-cover-en">Act as a social media cover designer. Read the brand.md file (colors, fonts, logo) and follow it completely.
+Design me 3 different alternatives for a video cover titled: [write the video title here]
+- Each alternative is a standalone HTML/CSS file rendered to a PNG image at 1280×720 (YouTube cover), plus a version of it at 1080×1920 (Reels cover).
+- The title in a very bold Arabic font, a maximum of 5 words per line, and clearly readable when the image is shrunk to a quarter of its size.
+- Each alternative with a different visual idea: (1) one huge element + title, (2) a before/after comparison, (3) a shocking number or result up front.
+- The logo in a fixed corner, and no color outside the brand.md colors.
+- Show me the three alternatives as screenshots for review first, and after I choose, export the winning alternative at full quality.</pre>
+  </div>
+  <div class="okbox"><b>The golden rule for prompts:</b> the more the prompt specifies (dimensions + the audio reference + the brand file + staged execution + the final output form), the fewer edits you’ll need. Vagueness is what burns the quota.</div>
+</section>
+
+<!-- 6 EN -->
+
+<section id="quota-en">
+  <h2><span class="num">6</span> Managing the free quota: don’t burn it for nothing</h2>
+  <p class="lead">The free individual plan gives you a “workable” agent quota that <b>renews weekly</b>, while Tab completion and commands are unlimited. Google doesn’t publish a fixed number — the quota is proportional to the actual work the agent did, so how you work decides whether the quota is enough for you or not.</p>
+  <div class="grid">
+    <div class="mini rv"><h4><svg class="icn" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg> Split the work into sessions</h4><p>Plan your week: one big project or two small ones per quota, and leave room for edits — edits are part of the work, not a luxury.</p></div>
+    <div class="mini rv"><h4><svg class="icn" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="12.5" width="8" height="7" rx="1"/><rect x="13" y="12.5" width="8" height="7" rx="1"/><rect x="8" y="4" width="8" height="7" rx="1"/></svg> Start with the hard scenes</h4><p>The hardest, most important scene gets made first while your quota is full. If the quota runs out, what’s left is the easy stuff that can be done by hand or next week.</p></div>
+    <div class="mini rv"><h4><svg class="icn" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 3h4M11 3v5.4L5.9 17.8A2 2 0 0 0 7.7 21h8.6a2 2 0 0 0 1.8-3.2L13 8.4V3"/><path d="M8.2 14.5h7.6"/></svg> Experiments outside the quota</h4><p>Try ideas, titles and breakdowns on paper or in a text file first. The agent is for calculated execution, not random brainstorming.</p></div>
+    <div class="mini rv"><h4><svg class="icn" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20l1-4L16.5 4.5a2.1 2.1 0 0 1 3 3L8 19l-4 1z"/><path d="M14.5 6.5l3 3"/></svg> Small edits by hand</h4><p>Changing a word or a color? Do it yourself in the editor with the unlimited Tab completion, and save the agent sessions for tasks that need real planning and execution.</p></div>
+    <div class="mini rv"><h4><svg class="icn" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="4.5" width="12" height="16.5" rx="2"/><path d="M9.5 4.5v-2h5v2"/><path d="M9.5 11h5M9.5 15h3.5"/></svg> A plan saves more than you think</h4><p>One session with an approved plan is far cheaper than 5 correction sessions in a row. That’s why the planning prompt in Step 4 isn’t optional.</p></div>
+    <div class="mini rv"><h4><svg class="icn" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg> Watch the quota meter</h4><p>Track your usage inside the app/CLI, and before any big task ask yourself: “Is this worth a chunk of the week’s quota?” If the answer is no, postpone it.</p></div>
+  </div>
+  <p style="margin-top:12px">And if your work grows: the <b>Google AI Pro</b> plan refreshes the quota every 5 hours up to a higher weekly cap, and <b>Ultra</b> multiplies it — but start with the free plan and prove the workflow works before you pay a cent.</p>
+</section>
+
+<!-- 7 EN -->
+
+<section id="export-en">
+  <h2><span class="num">7</span> Export: every platform at its size</h2>
+  <p class="lead">Because your source is code, export isn’t “save as” — it’s a new render of the same project at the platform’s size. Ask the agent for one export script that produces all versions at once.</p>
+  <div class="tablewrap">
+  <table>
+    <tr><th>Platform</th><th>Dimensions</th><th>Notes</th></tr>
+    <tr><td><b>Instagram Reels / YouTube Shorts / TikTok</b></td><td><span class="en">1080×1920</span> (vertical 9:16) — 30fps</td><td>Keep text and key elements away from the top and bottom of the screen (where the platform’s buttons and its own captions sit).</td></tr>
+    <tr><td><b>YouTube — long video</b></td><td><span class="en">1920×1080</span> (1080p) or <span class="en">3840×2160</span> (4K)</td><td>4K gives YouTube better encoding even if your source is lower — ask for it if your machine can handle the render time.</td></tr>
+    <tr><td><b>Facebook</b></td><td><span class="en">1080×1920</span> for Reels, and <span class="en">1920×1080</span> for regular video</td><td>The same Instagram and YouTube versions are usually enough.</td></tr>
+    <tr><td><b>Covers</b></td><td><span class="en">1280×720</span> for YouTube, and <span class="en">1080×1920</span> for the Reels cover</td><td>Export PNG, and check the thumbnail size before publishing.</td></tr>
+  </table>
+  </div>
+  <h3><svg class="icn" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.5 18h5M10.5 21h3"/><path d="M12 3a6 6 0 0 1 3.5 10.9c-.7.5-1 1.1-1.1 2.1h-4.8c-.1-1-.4-1.6-1.1-2.1A6 6 0 0 1 12 3z"/></svg> The editable CapCut project idea</h3>
+  <p>The final output doesn’t have to be a locked video. Ask the agent to export an <b>“edit pack”</b> instead of a single file: each scene as a separate numbered clip + the SRT subtitle file + the assets (logo, images, sounds) in one organized folder. Then you can assemble the pack in <b>CapCut</b> and adjust timings, text and music by hand at any time — the code did the heavy lifting, and the final human touch is yours.</p>
+</section>
+
+<!-- 8 EN -->
+
+<section id="mistakes-en">
+  <h2><span class="num">8</span> Common mistakes that waste quota and results</h2>
+  <ul class="xlist">
+    <li><b>Random chat with no plan:</b> you start with “make me a nice video” and keep fixing in the void. The fix: the planning prompt first, always.</li>
+    <li><b>Asking for the final result in the first message:</b> “Make the whole video and export it” = errors piling up at every stage, discovered at the very end. Execute a stage, review, then the next.</li>
+    <li><b>Forgetting the brand data:</b> without brand.md every project comes out with different colors and fonts, and your channel identity fragments. The file is made once and used forever.</li>
+    <li><b>Randomly named assets:</b> files named “final2_REAL.mp4” confuse the agent (and you). Number and name clearly from the start.</li>
+    <li><b>Accepting output without seeing it:</b> a “looks good” on a text report with no screenshots = surprises after publishing. Review with your own eyes in the browser before any export.</li>
+    <li><b>Vague notes:</b> “the scene isn’t good” fixes nothing. Specify: what’s wrong, where, and at which second.</li>
+    <li><b>Burning the quota at the start of the week:</b> Saturday’s experiments leave you helpless in front of Thursday’s important project. Spread it out and start with the hardest.</li>
+  </ul>
+</section>
+
+<!-- 9 EN -->
+
+<section id="week-en">
+  <h2><span class="num">9</span> The 7-day starter plan</h2>
+  <p class="lead">One organized week turns you from “heard about the tool” to “published my first video with it”. Each day has one clear task:</p>
+  <div class="day"><div class="d"><b>Day 1</b><span>Setup</span></div><div class="c"><h4>Install and set up your identity</h4><p>Download Antigravity and sign in, install FFmpeg, and create your channel’s brand.md file (colors, fonts, logo, caption style). No production today — foundation only.</p></div></div>
+  <div class="day"><div class="d"><b>Day 2</b><span>First motion</span></div><div class="c"><h4>One small scene</h4><p>Take 15 seconds of a video idea, prepare a tidy raw-material folder, and run the planning prompt then the motion prompt. Goal: your first working animated scene, not a full video.</p></div></div>
+  <div class="day"><div class="d"><b>Day 3</b><span>First edit</span></div><div class="c"><h4>Cut, assemble, sync</h4><p>With the editing prompt: a cutting table, assembly, and synced Arabic subtitles on clips you already have. Check the sync with your eyes at at least 3 moments.</p></div></div>
+  <div class="day"><div class="d"><b>Day 4</b><span>Covers</span></div><div class="c"><h4>3 alternatives and a winning cover</h4><p>With the covers prompt: produce 3 alternatives for an upcoming video, pick one, and export it at both sizes (YouTube + Reels). Save the project as a template — that’s your channel’s cover template from now on.</p></div></div>
+  <div class="day"><div class="d"><b>Day 5</b><span>Review</span></div><div class="c"><h4>A full video + visual review</h4><p>Combine days 2 and 3’s work into one short full video, and review it in the browser shot by shot. Write every note as a specific point with a timestamp, and run one focused round of edits.</p></div></div>
+  <div class="day"><div class="d"><b>Day 6</b><span>Export</span></div><div class="c"><h4>All versions at once</h4><p>Build the export script: a 1080×1920 Reels/Shorts version + a YouTube version + a CapCut edit pack. Verify each version with a quick watch before calling it final.</p></div></div>
+  <div class="day"><div class="d"><b>Day 7</b><span>Publish</span></div><div class="c"><h4>Publish and note the lesson</h4><p>Publish your first video, and write in a notes file: what wasted quota for nothing, and which prompt you’ll adjust next time. Those templates and notes are your real capital for week two.</p></div></div>
+</section>
+
+
+<!-- 10 EN -->
+
+<section id="plugins-en">
+  <h2><span class="num">10</span> 5 plugins that unlock the other 99% of Antigravity</h2>
+  <p class="lead">If you use Antigravity as-is, you are only using 1% of its power. These five plugins unlock the rest: autonomous execution while you sleep, code review before you ship, real design references, spec-driven planning, and documentation that is up to date to the minute. Each tool below gets the full treatment: what it is, step-by-step installation, and how you actually work with it.</p>
+
+  <div class="step rv">
+    <div class="dot">1</div>
+    <div class="body">
+      <h4>Ralph Loop — let it build, one task at a time</h4>
+      <p>An iterative autonomous execution system built into the <span class="en">AutoAntigravity</span> extension (which also adds auto-accept for agent steps and Telegram notifications). It reads a task file (<span class="en">PRD.md</span>, written as checkboxes) and executes one task per iteration in a fresh, clean session — so it never chokes on a single conversation's context limit — then tests the result, logs it to <span class="en">progress.txt</span>, makes an automatic <span class="en">Git</span> commit, and moves to the next task, until the list is done or it hits the iteration cap (50 by default).</p>
+      <p><b>Install in Antigravity — step by step:</b></p>
+      <ol>
+        <li><b>Enable debug mode first (required):</b> launch Antigravity with the <span class="en" dir="ltr">--remote-debugging-port=9559</span> flag — on Windows, add it to the <span class="en">Target</span> field in the shortcut's Properties; on Mac, launch with <span class="en" dir="ltr">open -a "Antigravity" --args --remote-debugging-port=9559</span>; on Linux, add it to the <span class="en">Exec</span> line of the <span class="en">.desktop</span> file.</li>
+        <li>Open the <span class="en">Extensions</span> panel in Antigravity's sidebar, search for <span class="en">AutoAntigravity</span>, and click <span class="en">Install</span>.</li>
+        <li>For auto-accept of steps and commands too, turn it on from the <span class="en">AutoAccept</span> indicator in the bottom status bar, or press <span class="en">Ctrl+Shift+P</span> and choose <span class="en">AutoAntigravity: Toggle Auto Accept</span>.</li>
+      </ol>
+      <p><b>Run it:</b> write your tasks in a <span class="en">PRD.md</span> file at the workspace root, in <span class="en">- [ ] task</span> format — here is a ready-made one to start from and edit:</p>
+      <div class="prompt">
+        <div class="bar"><span class="t"><svg class="icn" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="4.5" width="12" height="16.5" rx="2"/><path d="M9.5 4.5v-2h5v2"/><path d="M9.5 11h5M9.5 15h3.5"/></svg> Ready PRD file — copy &amp; paste</span><span class="nbs-wrap"><button class="copybtn nbs" data-copy="ralph-en">Copy</button></span></div>
+        <pre id="prompt-ralph-en" dir="ltr"># PRD — Pricing page for a product site
+- [ ] Scaffold the page structure and base stylesheet
+- [ ] Build the three-tier plans table (Free / Pro / Team)
+- [ ] Add a collapsible FAQ section
+- [ ] Wire the buy buttons to the checkout page
+- [ ] Write component tests and review the result</pre>
+      </div>
+      <ul>
+        <li><b>Start the loop:</b> <span class="en">Ctrl+Shift+P</span>, then <span class="en">AutoAntigravity: Start Ralph Loop</span> — stop it any time the same way with <span class="en">AutoAntigravity: Stop Ralph Loop</span>.</li>
+        <li><b>Shortcut:</b> install the <span class="en">/write-prd</span> workflow from the extension's sidebar panel, and the agent itself will draft the <span class="en">PRD</span> from your project description instead of you writing it.</li>
+        <li><b>Parallel tasks:</b> tag any task with <span class="en">#parallel</span> and it runs in a separate <span class="en">git worktree</span> and merges automatically — as long as tasks in the same group don't touch the same files.</li>
+      </ul>
+      <p><b>Practical example:</b> before you sleep, write the tasks for a complete pricing page in <span class="en">PRD.md</span> (like the sample above), start the loop, and leave it. In the morning every task is built, tested, and logged in <span class="en">progress.txt</span> — each step as its own commit you can roll back if you don't like it.</p>
+      <ul>
+        <li><b>Link:</b> <span class="en" dir="ltr"><a href="https://open-vsx.org/extension/shinepcs/auto-antigravity" target="_blank" rel="noopener">open-vsx.org/extension/shinepcs/auto-antigravity</a></span></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="step rv">
+    <div class="dot">2</div>
+    <div class="body">
+      <h4>CodeRabbit — AI-powered code reviews, before you ship</h4>
+      <p>An AI code review service: the moment you open a pull request on <span class="en">GitHub</span>, <span class="en">GitLab</span>, <span class="en">Azure DevOps</span> or <span class="en">Bitbucket</span>, it reads the changes against the context of your whole codebase and leaves a summary, a file-by-file walkthrough, line-level comments with suggested fixes, and runs 40+ linters and security analyzers in the same pass. It learns from your replies to its comments, so its feedback gets sharper over time. It has three faces: the PR app, an official editor extension that explicitly supports Antigravity itself, and a CLI that reviews your local work before it ever becomes a PR.</p>
+      <p><b>Install — step by step:</b></p>
+      <ol>
+        <li><b>For PR reviews:</b> go to <span class="en">app.coderabbit.ai</span> and sign in with your <span class="en">GitHub</span> or <span class="en">GitLab</span> account.</li>
+        <li>Install the <span class="en">CodeRabbit</span> app on your account and pick the repositories you want reviewed — from that moment, every new PR is reviewed automatically as soon as it opens.</li>
+        <li><b>For review while you write:</b> in Antigravity's <span class="en">Extensions</span> panel, search for <span class="en">CodeRabbit</span> and install it — the official docs explicitly list Antigravity among the supported editors — then sign in from inside the extension.</li>
+        <li><b>Optional — the CLI</b>, to review from the terminal before you push (needs the CodeRabbit account from step 1):</li>
+      </ol>
+      <div class="prompt">
+        <div class="bar"><span class="t"><svg class="icn" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 7 5 5-5 5"/><path d="M12.5 17H19"/></svg> Install the CodeRabbit CLI — copy &amp; paste</span><span class="nbs-wrap"><button class="copybtn nbs" data-copy="coderabbit-en">Copy</button></span></div>
+        <pre id="prompt-coderabbit-en" dir="ltr">curl -fsSL https://cli.coderabbit.ai/install.sh | sh
+coderabbit auth login
+coderabbit review --uncommitted</pre>
+      </div>
+      <p><b>Real usage:</b> open a PR and the review arrives on its own. Made changes and want a fresh round? Comment <span class="en" dir="ltr">@coderabbitai review</span> on the PR. Inside Antigravity, run the extension's review on your uncommitted changes and hit <span class="en">Fix with AI</span> to let the agent apply the suggested fixes itself. And if you want project-specific review rules, they live in a <span class="en">.coderabbit.yaml</span> file at the repo root.</p>
+      <p><b>Practical example:</b> you ran Ralph Loop overnight on 12 tasks and it finished them all while you slept. Before you merge, open a PR with those changes — CodeRabbit will catch the bug the agent introduced while fixing a different task, and you review just the summary and the important comments instead of reading every line yourself.</p>
+      <ul>
+        <li><b>Link:</b> <span class="en" dir="ltr"><a href="https://coderabbit.ai" target="_blank" rel="noopener">coderabbit.ai</a></span></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="step rv">
+    <div class="dot">3</div>
+    <div class="body">
+      <h4>Mobbin — real app screens, real user flows</h4>
+      <p>The world's largest library of real app screens: 600,000+ screens and hundreds of thousands of user flows from 1,400+ actually-shipped apps and websites, organized by screen pattern, UI element, and app. Its value is that you see how the most successful products solved a checkout, subscription, or settings screen in reality — not concept art from designers.</p>
+      <p><b>Honestly, before any steps:</b> Mobbin is not an extension that installs inside Antigravity, and its real integration has two routes — pick the one that fits you:</p>
+      <ol>
+        <li><b>The official route — Mobbin's MCP server</b> (needs a paid Mobbin plan): Mobbin offers an official <span class="en">MCP</span> server that lets the agent search the library from inside the chat. Open the <span class="en">MCP</span> settings from Antigravity's agent panel (the "…" menu, then <span class="en">MCP Servers</span>, then <span class="en">Manage MCP Servers</span>, then <span class="en">View raw config</span>) and add this server to <span class="en">mcp_config.json</span>:</li>
+      </ol>
+      <div class="prompt">
+        <div class="bar"><span class="t"><svg class="icn" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 14a5 5 0 0 0 7.1 0l2.4-2.4a5 5 0 0 0-7.1-7.1L11 5.9"/><path d="M14 10a5 5 0 0 0-7.1 0L4.5 12.4a5 5 0 0 0 7.1 7.1L13 18.1"/></svg> Mobbin MCP config — copy &amp; paste</span><span class="nbs-wrap"><button class="copybtn nbs" data-copy="mobbin-en">Copy</button></span></div>
+        <pre id="prompt-mobbin-en" dir="ltr">{
+  "mcpServers": {
+    "mobbin": {
+      "serverUrl": "https://api.mobbin.com/mcp"
+    }
+  }
+}</pre>
+      </div>
+      <ol start="2">
+        <li>Save the file and start a new conversation; the first time you use the server, a Mobbin sign-in page opens in your browser (<span class="en">OAuth</span>) — approve it, and the library search tools become available to the agent.</li>
+        <li><b>The free manual route:</b> browse <span class="en">mobbin.com</span>, save the screens you like into a <span class="en">Collection</span>, download them into a <span class="en">design-refs/</span> folder inside your project, and attach them to the agent as the design reference before it builds any UI.</li>
+      </ol>
+      <p><b>Practical example:</b> instead of telling the agent "make a nice subscription screen", say: "Search Mobbin for paywall screens in subscription apps, pick the two most convincing patterns, and build our subscription screen with the same structure — plan order, how the free trial is highlighted, and where the close button sits." The result is built on patterns proven in real products instead of the agent's taste.</p>
+      <ul>
+        <li><b>Link:</b> <span class="en" dir="ltr"><a href="https://mobbin.com" target="_blank" rel="noopener">mobbin.com</a></span></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="step rv">
+    <div class="dot">4</div>
+    <div class="body">
+      <h4>Conductor — spec-driven development, from context to implementation</h4>
+      <p>An official open-source plugin from <span class="en">Google</span> that enforces spec-driven development: instead of throwaway prompts that vanish when the session closes, your project context and every feature's spec and plan live as <span class="en">Markdown</span> files inside the repo, in a <span class="en">conductor/</span> folder, and the agent implements against the plan, checking tasks off as it goes — so the work stays reviewable and resumable in any session. The motto: "Measure twice, code once."</p>
+      <p><b>Install — step by step:</b></p>
+      <ol>
+        <li>Open the terminal inside Antigravity and run the official install command (it needs the Antigravity command-line tool, <span class="en">agy</span>, installed on your machine):</li>
+      </ol>
+      <div class="card-media"><img src="/img/conductor.svg" alt="" loading="lazy"></div>
+      <div class="prompt">
+        <div class="bar"><span class="t"><svg class="icn" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18V5l10-2v13"/><circle cx="6.5" cy="18" r="2.5"/><circle cx="16.5" cy="16" r="2.5"/></svg> Install Conductor — copy &amp; paste</span><span class="nbs-wrap"><button class="copybtn nbs" data-copy="conductor-en">Copy</button></span></div>
+        <pre id="prompt-conductor-en" dir="ltr">agy plugins install https://github.com/gemini-cli-extensions/conductor</pre>
+      </div>
+      <ol start="2">
+        <li>Start a new <span class="en">agy</span> session and type <span class="en">/conductor</span> — if the Conductor command list appears, the install worked.</li>
+      </ol>
+      <p><b>Real usage — the full work cycle:</b></p>
+      <ol>
+        <li><b>Project setup (once per project):</b> run <span class="en">/conductor:conductor-setup</span> and it walks you through guided questions to build the project context, generating <span class="en">conductor/product.md</span> (the product and its users), <span class="en">product-guidelines.md</span> (identity and style), <span class="en">tech-stack.md</span> (the technologies), <span class="en">workflow.md</span> (how you work), and <span class="en">tracks.md</span> (the track registry).</li>
+        <li><b>A new track for any feature or fix:</b> <span class="en">/conductor:conductor-new-track</span> with a description of the feature — it generates <span class="en">conductor/tracks/&lt;id&gt;/spec.md</span> (the spec: what we are building and why) and <span class="en">plan.md</span> (an implementation plan in phases and tasks). Review the plan and edit it before a single line of code is written.</li>
+        <li><b>Implementation:</b> <span class="en">/conductor:conductor-implement</span> and the agent works through <span class="en">plan.md</span> task by task, checking them off. And at any time: <span class="en">/conductor:conductor-status</span> to follow progress, <span class="en">/conductor:conductor-review</span> to review the work against the plan and guidelines, and <span class="en">/conductor:conductor-revert</span> to safely roll back a track, phase, or task.</li>
+      </ol>
+      <div class="prompt">
+        <div class="bar"><span class="t"><svg class="icn" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg> Core Conductor commands — copy &amp; paste</span><span class="nbs-wrap"><button class="copybtn nbs" data-copy="conductor-cmds-en">Copy</button></span></div>
+        <pre id="prompt-conductor-cmds-en" dir="ltr">/conductor:conductor-setup
+/conductor:conductor-new-track "Add a dark mode toggle to the settings page"
+/conductor:conductor-implement</pre>
+      </div>
+      <p><b>Practical example:</b> you want to add "Sign in with Google" to your app. Without Conductor you would write one long prompt and fix the agent's work five times. With it, <span class="en">new-track</span> produces a spec that includes the edge cases (revoked consent, linking an existing account) and a three-phase plan; you approve it, and <span class="en">implement</span> executes it phase by phase while you only review the diffs.</p>
+      <ul>
+        <li><b>Link:</b> <span class="en" dir="ltr"><a href="https://github.com/gemini-cli-extensions/conductor" target="_blank" rel="noopener">github.com/gemini-cli-extensions/conductor</a></span></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="step rv">
+    <div class="dot">5</div>
+    <div class="body">
+      <h4>Context7 — up-to-date docs for AI agents</h4>
+      <p>An <span class="en">MCP</span> server from <span class="en">Upstash</span> that connects the agent to the latest documentation and code examples for any library or framework at the exact moment it needs them, matched to the version your project actually uses. Instead of writing code from memory — which may belong to an old version, or be function names that never existed — the agent queries with two tools: one that pins down the exact library, and one that fetches the docs and examples relevant to your question, so the code comes out against the newest real release.</p>
+      <p><b>Install — step by step:</b></p>
+      <ol>
+        <li>From Antigravity's agent panel, open the "…" menu, then <span class="en">MCP Servers</span>, then <span class="en">Manage MCP Servers</span>, then <span class="en">View raw config</span> — this opens the <span class="en">mcp_config.json</span> file (the global one lives on your machine at <span class="en" dir="ltr">~/.gemini/config/mcp_config.json</span>).</li>
+        <li>Add this server under <span class="en">mcpServers</span> (the local version needs a recent <span class="en">Node.js</span> installed on your machine):</li>
+      </ol>
+      <div class="card-media"><img src="/img/context7.svg" alt="" loading="lazy"></div>
+      <div class="prompt">
+        <div class="bar"><span class="t"><svg class="icn" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6C10.5 4.5 8.5 4 4 4v14c4.5 0 6.5.5 8 2 1.5-1.5 3.5-2 8-2V4c-4.5 0-6.5.5-8 2z"/><path d="M12 6v14"/></svg> Context7 config — copy &amp; paste</span><span class="nbs-wrap"><button class="copybtn nbs" data-copy="context7-en">Copy</button></span></div>
+        <pre id="prompt-context7-en" dir="ltr">{
+  "mcpServers": {
+    "context7": {
+      "command": "npx",
+      "args": ["-y", "@upstash/context7-mcp"]
+    }
+  }
+}</pre>
+      </div>
+      <ol start="3">
+        <li>Save the file and start a new conversation — the server shows up in the <span class="en">MCP Servers</span> list and its tools become available to the agent. Optionally, a free API key from <span class="en">context7.com/dashboard</span> raises the rate limits; add it to the command with <span class="en">--api-key</span>.</li>
+        <li><b>A hosted alternative with no local run:</b> the same file accepts the hosted version — and in Antigravity, remote servers are written with <span class="en">serverUrl</span>, not <span class="en">url</span>:</li>
+      </ol>
+      <div class="prompt">
+        <div class="bar"><span class="t"><svg class="icn" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c2.5 2.3 3.8 5.2 3.8 8.5s-1.3 6.2-3.8 8.5c-2.5-2.3-3.8-5.2-3.8-8.5s1.3-6.2 3.8-8.5z"/></svg> Remote version — copy &amp; paste</span><span class="nbs-wrap"><button class="copybtn nbs" data-copy="context7-remote-en">Copy</button></span></div>
+        <pre id="prompt-context7-remote-en" dir="ltr">{
+  "mcpServers": {
+    "context7": {
+      "serverUrl": "https://mcp.context7.com/mcp"
+    }
+  }
+}</pre>
+      </div>
+      <p><b>Real usage:</b> end any prompt that involves a library or API with the words <span class="en">use context7</span> and the agent will fetch the current docs before writing a single line. Even better: add a permanent rule in the agent settings (<span class="en">Rules</span>) that asks for Context7 automatically on any documentation or setup question — then you never have to type it again.</p>
+      <div class="prompt">
+        <div class="bar"><span class="t"><svg class="icn" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.5 8.5 0 0 1-12.4 7.6L3 21l1.9-5.6A8.5 8.5 0 1 1 21 11.5z"/></svg> Usage prompt — copy &amp; paste</span><span class="nbs-wrap"><button class="copybtn nbs" data-copy="context7-use-en">Copy</button></span></div>
+        <pre id="prompt-context7-use-en" dir="ltr">Build a checkout page with Stripe Checkout using the latest official Stripe library, and verify the function names against the current docs. use context7</pre>
+      </div>
+      <p><b>Practical example:</b> your project was upgraded to a new major version of a UI library, and the agent keeps suggesting the old version's functions and handing you runtime errors. With Context7 it reads the current version's own documentation before writing, so those errors disappear the first time instead of after rounds of trial and error.</p>
+      <ul>
+        <li><b>Link:</b> <span class="en" dir="ltr"><a href="https://context7.com" target="_blank" rel="noopener">context7.com</a></span></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="goldbox rv">
+    <h3>The smart install order</h3>
+    <p>Start with <b>Context7</b> (it improves everything after it), then <b>Conductor</b> so every big project has a plan, then <b>Ralph Loop</b> for autonomous execution, <b>CodeRabbit</b> for review, and keep <b>Mobbin</b> open whenever you design.</p>
+  </div>
+</section>
+
+
+<!-- 11 EN · Glass Presets -->
+
+<section id="sources-en">
+  <h2><span class="num">§</span> Sources</h2>
+  <p class="lead">Every technical claim in this guide (the tool’s nature, its freeness, the weekly quota, paid plans refreshing every 5 hours, the operating systems and how to download it) is based on these sources — check them yourself, especially since plans and limits change from time to time. (Reviewed in December 2026.)</p>
+  <h3>Official sources — Google / Antigravity</h3>
+  <ul>
+    <li><b>Official Google Antigravity launch announcement</b> — introducing the platform as an agentic development environment, available free in public preview:<br><span class="en" dir="ltr"><a href="https://antigravity.google/blog/introducing-google-antigravity?utm_source=deepmind.google&utm_medium=referral&utm_campaign=gdm&utm_content=" target="_blank" rel="noopener">antigravity.google/blog/introducing-google-antigravity</a></span></li>
+    <li><b>The “Plans” page in the official documentation</b> — the base quota: the free plan with a weekly quota and unlimited Tab completion, and the Pro and Ultra plans refreshing every 5 hours up to the weekly cap:<br><span class="en" dir="ltr"><a href="https://antigravity.google/docs/plans" target="_blank" rel="noopener">antigravity.google/docs/plans</a></span></li>
+    <li><b>The official pricing page</b> — a comparison of the individual plans and Google AI Pro and Ultra:<br><span class="en" dir="ltr"><a href="https://antigravity.google/pricing" target="_blank" rel="noopener">antigravity.google/pricing</a></span></li>
+    <li><b>The official download page</b> — Windows, macOS and Linux builds and the minimum system requirements:<br><span class="en" dir="ltr"><a href="https://antigravity.google/download" target="_blank" rel="noopener">antigravity.google/download</a></span></li>
+    <li><b>Antigravity plans-changes announcement</b> — Ultra tier updates and merging usage limits into one shared limit:<br><span class="en" dir="ltr"><a href="https://antigravity.google/blog/changes-to-antigravity-plans/" target="_blank" rel="noopener">antigravity.google/blog/changes-to-antigravity-plans</a></span></li>
+    <li><b>Official Google blog: Gemini 3 for developers</b> — the launch of Antigravity with Gemini 3 on November 18, 2025, and the idea of “the developer as an architect managing agents across the editor, the terminal and the browser”:<br><span class="en" dir="ltr"><a href="https://blog.google/innovation-and-ai/technology/developers-tools/gemini-3-developers/%23:~:text=Start%2520building%2520with%2520Gemini%25203,-Nov%252018%252C%25202025/" target="_blank" rel="noopener">blog.google — Gemini 3 for developers</a></span></li>
+  </ul>
+  <h3>Independent guides &amp; comparisons (for cross-checking and setup steps)</h3>
+  <ul>
+    <li><b>Fastero — The complete Antigravity guide</b> (the five surfaces, the models by plan, each tier’s limits):<br><span class="en" dir="ltr"><a href="https://fastero.com/blog/google-antigravity" target="_blank" rel="noopener">fastero.com/blog/google-antigravity</a></span></li>
+    <li><b>Tailkits — Antigravity vs Cursor</b> (pricing and weekly-quota comparison between the tools):<br><span class="en" dir="ltr"><a href="https://tailkits.com/compare/antigravity-vs-cursor/" target="_blank" rel="noopener">tailkits.com/compare/antigravity-vs-cursor</a></span></li>
+    <li><b>Lilach Bullock — Is Google Antigravity Free?</b> (details of the free individual plan and its limits):<br><span class="en" dir="ltr"><a href="https://www.lilachbullock.com/is-google-antigravity-free/" target="_blank" rel="noopener">lilachbullock.com/is-google-antigravity-free</a></span></li>
+    <li><b>GUVI — How to Set Up and Use Google Antigravity</b> (setup steps and the Editor and Manager interfaces):<br><span class="en" dir="ltr"><a href="https://www.guvi.in/blog/set-up-and-use-google-antigravity/" target="_blank" rel="noopener">guvi.in/blog/set-up-and-use-google-antigravity</a></span></li>
+    <li><b>Layer3Labs — How to Use Google Antigravity</b> (the planning-mode workflow and reviewing the artifacts):<br><span class="en" dir="ltr"><a href="https://www.layer3labs.io/guides/how-to-use-google-antigravity" target="_blank" rel="noopener">layer3labs.io/guides/how-to-use-google-antigravity</a></span></li>
+    <li><b>AI Agent Guidebook — Installing Google Antigravity</b> (install and sign-in steps for every surface: the app, the CLI and the extensions):<br><span class="en" dir="ltr"><a href="https://github.com/ai-curriculum-project/ai-agent-guidebook/blob/HEAD/guides/antigravity/installation.md" target="_blank" rel="noopener">github.com/ai-curriculum-project/ai-agent-guidebook — installation.md</a></span></li>
+  </ul>
+  <p style="color:var(--mut);font-size:14.5px">Note: Plan numbers and limits can be changed by Google at any time — the official “Plans” page is always the final reference.</p>
+</section>
+
+<!-- Footer EN -->
+
+<footer>
+  <div class="outro">Follow RAYVO Tech before it’s too late 🚀</div>
+  <p>This playbook is a shortcut of a road we learned by practice: prepare your raw material, let the agent plan, review with your own eyes, and don’t burn your quota for nothing.<br>Start with one day of the weekly plan — and after 7 days you’ll have your first video made with Antigravity, from A to Z.</p>
+  <p style="margin-top:14px;font-size:14px">RAYVO Tech — The viewer’s companion guide to the Google Antigravity video</p>
+  <p class="smallprint">© RAYVO Tech — An independent educational guide produced by the channel. Google, Antigravity and Gemini are trademarks of Google, and the plans and limits mentioned may be changed by Google at any time.</p>
+</footer>
