@@ -5,7 +5,13 @@
 </div>
 <div class="gtabs" data-gtabs role="tablist"><button type="button" class="gtab active" data-gf="all">All</button><button type="button" class="gtab" data-gf="tools">Tool Guides</button><button type="button" class="gtab" data-gf="gen">AI-Generated Video Prompts</button><button type="button" class="gtab" data-gf="code">Code Reels &amp; Video</button></div>
 <div class="latest" style="margin-top:22px">
-  <a class="lcard rv" data-gcat="tools" href="/guides/ai-agents-course/?lang=en">
+    <a class="lcard rv" data-gcat="motion" href="/guides/phoenix-direction/?lang=en">
+    <span class="l-badge">Tutorial — Animation directing</span>
+    <span class="l-t">Directing AI Animation — The 4 Rules</span>
+    <span class="l-d">Why some AI animation looks cheap and another looks studio-made: 4 directing decisions before the first frame — movement, light, camera, sound — with an interactive comparison lab and a copy-ready prompt.</span>
+    <span class="l-go">Open the tutorial <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5"/><path d="M11 18l-6-6 6-6"/></svg></span>
+  </a>
+<a class="lcard rv" data-gcat="tools" href="/guides/ai-agents-course/?lang=en">
     <img class="l-cover" src="/media/guide-ai-agents-course.jpg?v=2" alt="" loading="lazy" width="1200" height="675">
     <span class="l-badge">Full course — AI Agents</span>
     <span class="l-t">The Complete AI Agents Course From Zero</span>
