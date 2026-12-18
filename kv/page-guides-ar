@@ -5,7 +5,13 @@
 </div>
 <div class="gtabs" data-gtabs role="tablist"><button type="button" class="gtab active" data-gf="all">الكل</button><button type="button" class="gtab" data-gf="tools">شروحات أدوات</button><button type="button" class="gtab" data-gf="gen">برومبتات فيديو مولّدة</button><button type="button" class="gtab" data-gf="code">ريل وفيديو بالكود</button></div>
 <div class="latest" style="margin-top:22px">
-      <a class="lcard rv" data-gcat="tools" href="/guides/egyptian-voice/">
+        <a class="lcard rv" data-gcat="tools" href="/guides/google-whisk/">
+    <span class="l-badge">شرح — صور مجانية</span>
+    <span class="l-t">شرح Google Whisk: ادمج 3 صور بدون برومبت طويل</span>
+    <span class="l-d">تبرومبت بالصور مش بالكلام: شخصية + مشهد + ستايل = تصميم احترافي. Whisk بقى جوه Google Flow مع 50 كريدت مجاني يوميًا لتحريك الصور لفيديو.</span>
+    <span class="l-go">افتح الشرح <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5"/><path d="M11 18l-6-6 6-6"/></svg></span>
+  </a>
+<a class="lcard rv" data-gcat="tools" href="/guides/egyptian-voice/">
     <span class="l-badge">شرح — صوت مصري مجاني</span>
     <span class="l-t">صوت مصري واقعي ببلاش — طريقتين جاهزين</span>
     <span class="l-d">تعليق صوتي بالمصري طبيعي وواقعي من غير تسجيل ومن غير دفع: Google AI Studio بحد يومي؛ وكمان Google Gemini في وضع Task Mode بتوصف فيه النبرة بكلامك — وطريقة Instant بجميع اللهجات جاية قريبًا.</span>

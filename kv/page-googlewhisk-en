@@ -1,0 +1,35 @@
+<div class="backrow"><a href="/guides/?lang=en">← All guides</a></div>
+<div class="page-head">
+  <h1>Google Whisk Guide: Blend 3 Images Into Pro Designs With No Long Prompt</h1>
+  <p class="lead2">Rayvo Tech guide · AI images · December 18, 2026</p>
+  <p class="lead2">If you have generated AI images before, you know the hardest part is writing a long, complex prompt describing the character, background, lighting, and style. Google Whisk solves that with one simple idea: prompt with images, not words.</p>
+  <div class="cta"><a class="primary" style="color:#14100a;background:linear-gradient(90deg,#f0b93c,#ffd970);box-shadow:0 10px 26px rgba(240,185,60,.35);text-decoration:none;font-weight:900;border-radius:999px;padding:11px 26px;display:inline-block;min-height:44px" href="https://flow.google.com" target="_blank" rel="noopener noreferrer">Open Google Flow and try it</a></div>
+</div>
+
+<section><h3>Important update (2026): Whisk now lives inside Google Flow</h3>
+<p>Google officially merged Whisk and ImageFX into its newer platform, Google Flow, and the old Whisk link now redirects straight to <a href="https://flow.google.com" target="_blank" rel="noopener noreferrer" style="color:var(--goldtx);font-weight:800">flow.google.com</a>. Every account gets <b>50 free credits per day</b> (they do not roll over) — credits are spent mainly on animating images into video, while image generation itself has its own free daily allowance. So you generate, blend, and animate in one place.</p></section>
+
+<section><h3>The Whisk idea: the 3-image rule</h3>
+<p>Instead of writing ten lines of description, the tool splits any image into three simple slots where you upload reference images:</p>
+<p><b>1) Subject:</b> the product, person, or cartoon character you want to appear.</p>
+<p><b>2) Scene:</b> the place, lighting, and overall mood you want to put it in.</p>
+<p><b>3) Style:</b> the final look — 3D, anime, ad photography, sticker, oil painting, and so on.</p>
+<p>Behind the scenes, Gemini analyzes the three images, writes a precise description of them, and sends it to Google's image models to blend the spirit of all three into a brand-new design.</p></section>
+
+<section><h3>How to use it — 4 steps</h3></section>
+<div class="step"><div class="dot">1</div><div class="body"><h4>Open Google Flow and sign in</h4><p>Go to <a href="https://flow.google.com" target="_blank" rel="noopener noreferrer" style="color:var(--goldtx);font-weight:800">flow.google.com</a> and sign in with your Google account — you get 50 free credits daily.</p></div></div>
+<div class="step"><div class="dot">2</div><div class="body"><h4>Start a project and add reference images</h4><p>Pick the Whisk tool or add reference images to the Subject, Scene, and Style slots.</p></div></div>
+<div class="step"><div class="dot">3</div><div class="body"><h4>Generate and compare</h4><p>You get several results to compare instantly and pick the closest to your taste.</p></div></div>
+<div class="step"><div class="dot">4</div><div class="body"><h4>Edit with one line and download</h4><p>To tweak a small detail — a color, an angle, an added element — type one short line in the edit box and it regenerates instantly, then download at full quality.</p></div></div>
+
+<section><h3>Best uses for creators and marketers</h3>
+<p><b>Ad product photography:</b> your product in Subject, a luxurious backdrop in Scene, a studio ad shot in Style — ad images in seconds.</p>
+<p><b>Social posters and thumbnails:</b> try different visual styles for the same idea without rewriting the prompt from scratch.</p>
+<p><b>3D characters, cartoons, and stickers:</b> turn any idea or simple sketch into a ready 3D figure, sticker, or cartoon character.</p>
+<p><b>Animate images into video:</b> inside the same Google Flow workspace, turn your generated image into a short video with your daily credits.</p></section>
+
+<section><h3>Quick tip for the best result</h3>
+<p>The tool is built for fast visual remixing and takes the spirit of your references, not a pixel-perfect copy. The clearer your Subject image with a simple background, and the more distinctive your Style image, the more stunning the final result.</p>
+<div class="cta"><a class="primary" style="color:#14100a;background:linear-gradient(90deg,#f0b93c,#ffd970);box-shadow:0 10px 26px rgba(240,185,60,.35);text-decoration:none;font-weight:900;border-radius:999px;padding:11px 26px;display:inline-block;min-height:44px" href="https://flow.google.com" target="_blank" rel="noopener noreferrer">Try Whisk in Flow now</a></div>
+</section>
+{{SEG:minifoot_en}}

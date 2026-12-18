@@ -1,0 +1,35 @@
+<div class="backrow"><a href="/guides/">→ كل الشروحات</a></div>
+<div class="page-head">
+  <h1>شرح Google Whisk: ادمج 3 صور واعمل تصاميم احترافية بدون برومبت طويل</h1>
+  <p class="lead2">دليل Rayvo Tech · صور بالذكاء الاصطناعي · 18 ديسمبر 2026</p>
+  <p class="lead2">لو جرّبت تولّد صور بالذكاء الاصطناعي قبل كده، أكيد عارف إن أصعب جزء هو كتابة برومبت طويل ومعقد يوصف الشخصية والخلفية والإضاءة والستايل. <bdi>Google Whisk</bdi> بيحل المشكلة دي بفكرة بسيطة: «تبرومبت بالصور مش بالكلام».</p>
+  <div class="cta"><a class="primary" style="color:#14100a;background:linear-gradient(90deg,#f0b93c,#ffd970);box-shadow:0 10px 26px rgba(240,185,60,.35);text-decoration:none;font-weight:900;border-radius:999px;padding:11px 26px;display:inline-block;min-height:44px" href="https://flow.google.com" target="_blank" rel="noopener noreferrer">افتح Google Flow وجرّب</a></div>
+</div>
+
+<section><h3>تحديث مهم (2026): Whisk بقى جوه Google Flow</h3>
+<p>جوجل دمجت إمكانيات <bdi>Whisk</bdi> و<bdi>ImageFX</bdi> رسميًا جوه منصتها الأحدث <bdi>Google Flow</bdi>، والرابط القديم لـ <bdi>Whisk</bdi> بيحوّلك مباشرة إلى <a href="https://flow.google.com" target="_blank" rel="noopener noreferrer" dir="ltr" style="color:var(--goldtx);font-weight:800">flow.google.com</a>. كل حساب بياخد <b>50 كريدت مجاني كل يوم</b> (مش بتتراكم لليوم اللي بعده) — الكريدت بيتصرف أساسًا على تحريك الصور لفيديو، أما توليد الصور نفسه فليها حد يومي مجاني لوحده. يعني تولّد وتدمج صور وتحرّكها لفيديوهات في نفس المكان.</p></section>
+
+<section><h3>إيه هي فكرة Whisk؟ قاعدة الـ 3 صور</h3>
+<p>بدل ما تقعد تكتب 10 سطور وصف، الأداة بتقسم أي صورة لـ 3 خانات بسيطة بترفع فيهم صور مرجعية:</p>
+<p><b>١) Subject (الشخصية أو العنصر):</b> صورة المنتج أو الشخص أو الشخصية الكرتونية اللي عايزها تظهر.</p>
+<p><b>٢) Scene (المشهد أو الخلفية):</b> صورة المكان والإضاءة والجو العام اللي عايز تحط فيه العنصر.</p>
+<p><b>٣) Style (الستايل الفني):</b> صورة بتحدد الشكل النهائي — 3D، أنمي، تصوير إعلاني، ستيكر، رسم زيتي… إلخ.</p>
+<p>في الخلفية، نموذج <bdi>Gemini</bdi> بيحلّل الصور التلاتة ويكتب وصف دقيق ليهم، ويبعتهم لنماذج توليد الصور من جوجل عشان تدمج روح التلات صور في تصميم جديد تمامًا.</p></section>
+
+<section><h3>خطوات الاستخدام عمليًا — 4 خطوات</h3></section>
+<div class="step"><div class="dot">١</div><div class="body"><h4>ادخل على Google Flow وسجّل بحساب جوجل</h4><p>افتح <a href="https://flow.google.com" target="_blank" rel="noopener noreferrer" dir="ltr" style="color:var(--goldtx);font-weight:800">flow.google.com</a> وسجّل دخولك — بتاخد 50 كريدت مجاني يوميًا.</p></div></div>
+<div class="step"><div class="dot">٢</div><div class="body"><h4>ابدأ مشروع جديد وحط الصور المرجعية</h4><p>اختار أداة <bdi>Whisk</bdi> أو أضف الصور المرجعية لخانات <bdi>Subject</bdi> و<bdi>Scene</bdi> و<bdi>Style</bdi>.</p></div></div>
+<div class="step"><div class="dot">٣</div><div class="body"><h4>اضغط توليد وقارن النتائج</h4><p>هتظهرلك أكتر من نتيجة تقدر تقارن بينهم فورًا وتختار الأقرب لذوقك.</p></div></div>
+<div class="step"><div class="dot">٤</div><div class="body"><h4>عدّل بسطر واحد ونزّل</h4><p>لو حابب تعدّل تفصيلة صغيرة — لون، زاوية، إضافة عنصر — اكتب سطر نصي بسيط في خانة التعديل وهيعيد التوليد فورًا، وبعدها نزّل الصورة بالجودة الكاملة.</p></div></div>
+
+<section><h3>أفضل استخدامات الأداة لصنّاع المحتوى والمسوّقين</h3>
+<p><b>تصوير المنتجات الإعلانية:</b> ارفع صورة منتجك في <bdi>Subject</bdi>، وخلفية فخمة في <bdi>Scene</bdi>، وصورة إعلان ستوديو في <bdi>Style</bdi> — صور إعلانية في ثواني.</p>
+<p><b>بوسترات وتامبنيلز للسوشيال ميديا:</b> جرّب ستايلات بصرية مختلفة لنفس الفكرة من غير ما تعيد كتابة البرومبت من الصفر.</p>
+<p><b>شخصيات 3D وكرتون وستيكرز:</b> حوّل أي فكرة أو رسمة بسيطة لمجسّم 3D أو ستيكر أو شخصية كرتونية جاهزة.</p>
+<p><b>تحريك الصور لفيديو:</b> من جوه نفس مساحة العمل في <bdi>Google Flow</bdi> تقدر تاخد الصورة اللي طلعتلك وتحوّلها لفيديو قصير بالكريدت اليومي.</p></section>
+
+<section><h3>نصيحة سريعة عشان تطلع أحسن نتيجة</h3>
+<p>الأداة مصممة للاستكشاف البصري السريع (<bdi>Visual Remixing</bdi>) وبتاخد «روح» الصور المرجعية مش نسخة مطابقة بالبكسل. كل ما كانت صورة الـ <bdi>Subject</bdi> واضحة وبخلفية بسيطة، وصورة الـ <bdi>Style</bdi> ليها طابع فني مميز، كل ما النتيجة النهائية كانت مبهرة أكتر.</p>
+<div class="cta"><a class="primary" style="color:#14100a;background:linear-gradient(90deg,#f0b93c,#ffd970);box-shadow:0 10px 26px rgba(240,185,60,.35);text-decoration:none;font-weight:900;border-radius:999px;padding:11px 26px;display:inline-block;min-height:44px" href="https://flow.google.com" target="_blank" rel="noopener noreferrer">جرّب Whisk في Flow دلوقتي</a></div>
+</section>
+{{SEG:minifoot_ar}}
