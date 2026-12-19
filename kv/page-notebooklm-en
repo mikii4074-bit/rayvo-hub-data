@@ -1,0 +1,47 @@
+<div class="backrow"><a href="/guides/?lang=en">← All guides</a></div>
+<div class="page-head">
+  <h1>NotebookLM Guide: Turn a 300-Page Book or 2-Hour Lecture into a Podcast and Summary Free</h1>
+  <p class="lead2">Rayvo Tech guide · AI study and summarization · December 20, 2026</p>
+  <p class="lead2">Got a 300-page book or a 2-hour lecture you cannot finish? Google's NotebookLM (now renamed Gemini Notebook) takes your PDF files and YouTube links and turns them into a podcast you can listen to, a summary, and questions — answering only from your sources, nothing outside them.</p>
+  <div class="cta"><a class="primary" style="color:#14100a;background:linear-gradient(90deg,#f0b93c,#ffd970);box-shadow:0 10px 26px rgba(240,185,60,.35);text-decoration:none;font-weight:900;border-radius:999px;padding:11px 26px;display:inline-block;min-height:44px" href="https://notebooklm.google.com" target="_blank" rel="noopener noreferrer">Open NotebookLM and try it free</a></div>
+</div>
+
+<section><h3>Tool link and steps — 4 simple steps</h3></section>
+<div class="step"><div class="dot">1</div><div class="body"><h4>Sign in free with your Google account</h4><p>Open <a href="https://notebooklm.google.com" target="_blank" rel="noopener noreferrer" style="color:var(--goldtx);font-weight:800">notebooklm.google.com</a> and sign in.</p></div></div>
+<div class="step"><div class="dot">2</div><div class="body"><h4>Create a new notebook</h4><p>Click Create New Notebook.</p></div></div>
+<div class="step"><div class="dot">3</div><div class="body"><h4>Upload your sources</h4><p>Add PDF files, Google Docs, or YouTube video links as sources.</p></div></div>
+<div class="step"><div class="dot">4</div><div class="body"><h4>Ask, or generate a podcast and summary</h4><p>Ask anything and it answers from your sources only, or use Studio &gt; Generate to create a podcast and summary from the same sources.</p></div></div>
+
+<section><h3>Key features and free limits</h3>
+<p><b>Free with generous limits:</b> the free plan gives you <b>100 notebooks</b>, up to <b>50 sources</b> per notebook, and up to <b>500,000 words</b> per source (or 200MB per file) — with just a Google account, no card.</p>
+<p><b>Answers from your sources only:</b> it does not invent from outside — every answer is grounded in the files and links you uploaded, which makes it great for studying and accuracy-critical work.</p>
+<p><b>From reading to listening:</b> turn a long book or lecture into a podcast for your commute, or a summary and questions for quick pre-exam review.</p></section>
+
+<section><h3>3 copy-ready prompts</h3>
+<p>Copy any of these into NotebookLM after uploading your sources. The prompts are in Arabic so the output comes back in Arabic.</p></section>
+<section>
+  <h3>1 · Arabic bullet summary with source numbers</h3>
+  <div class="prompt">
+        <div class="bar"><span class="t">Arabic bullet summary with source numbers</span><button class="copybtn" data-copy="summary-en">Copy</button></div>
+        <pre id="prompt-summary-en">لخّص المصادر اللي رفعتها في نقاط واضحة بالعربي، وحط رقم المصدر جنب كل نقطة، ومتضيفش أي معلومة مش موجودة في المصادر.</pre>
+      </div>
+</section>
+<section>
+  <h3>2 · 15 MCQs with graded answers and explanations</h3>
+  <div class="prompt">
+        <div class="bar"><span class="t">15 MCQs with graded answers and explanations</span><button class="copybtn" data-copy="mcq-en">Copy</button></div>
+        <pre id="prompt-mcq-en">اعمل 15 سؤال اختيار من متعدد من المصادر اللي رفعتها بس، وبعد كل سؤال حط الإجابة الصحيحة وشرح قصير ليه هي الصح، ومتخرجش بره المصادر.</pre>
+      </div>
+</section>
+<section>
+  <h3>3 · Practical step-by-step plan, no theory</h3>
+  <div class="prompt">
+        <div class="bar"><span class="t">Practical step-by-step plan, no theory</span><button class="copybtn" data-copy="plan-en">Copy</button></div>
+        <pre id="prompt-plan-en">حوّل المصادر اللي رفعتها لخطة خطوات عملية أقدر أنفذها خطوة خطوة، من غير شرح نظري، وكل خطوة تكون مبنية على المصادر بس.</pre>
+      </div>
+</section>
+
+<section><h3>Try it now</h3>
+<div class="cta"><a class="primary" style="color:#14100a;background:linear-gradient(90deg,#f0b93c,#ffd970);box-shadow:0 10px 26px rgba(240,185,60,.35);text-decoration:none;font-weight:900;border-radius:999px;padding:11px 26px;display:inline-block;min-height:44px" href="https://notebooklm.google.com" target="_blank" rel="noopener noreferrer">Start your notebook on NotebookLM</a></div>
+</section>
+{{SEG:minifoot_en}}

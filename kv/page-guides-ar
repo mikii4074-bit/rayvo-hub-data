@@ -5,7 +5,13 @@
 </div>
 <div class="gtabs" data-gtabs role="tablist"><button type="button" class="gtab active" data-gf="all">الكل</button><button type="button" class="gtab" data-gf="tools">شروحات أدوات</button><button type="button" class="gtab" data-gf="gen">برومبتات فيديو مولّدة</button><button type="button" class="gtab" data-gf="code">ريل وفيديو بالكود</button></div>
 <div class="latest" style="margin-top:22px">
-          <a class="lcard rv" data-gcat="tools" href="/guides/google-stitch/">
+            <a class="lcard rv" data-gcat="tools" href="/guides/notebooklm/">
+    <span class="l-badge">شرح — مذاكرة مجانية</span>
+    <span class="l-t">شرح NotebookLM: حوّل كتاب أو محاضرة لبودكاست وملخص مجانًا</span>
+    <span class="l-d">ارفع PDF أو روابط يوتيوب وخليه يعملك بودكاست وملخص وأسئلة من مصادرك بس، 100 دفتر و50 مصدر مجانًا، و3 برومبتات جاهزة للنسخ.</span>
+    <span class="l-go">افتح الشرح <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5"/><path d="M11 18l-6-6 6-6"/></svg></span>
+  </a>
+<a class="lcard rv" data-gcat="tools" href="/guides/google-stitch/">
     <span class="l-badge">شرح — تصميم مجاني</span>
     <span class="l-t">شرح Google Stitch: صمّم واجهات وصدّرها لـ Figma وكود مجانًا</span>
     <span class="l-d">من فكرة أو اسكتش لشاشات موبايل وويب احترافية في ثواني، تصدير Figma وكود HTML/CSS، 400 كريدت مجاني يوميًا، و3 برومبتات تصميم جاهزة للنسخ.</span>

@@ -5,7 +5,13 @@
 </div>
 <div class="gtabs" data-gtabs role="tablist"><button type="button" class="gtab active" data-gf="all">All</button><button type="button" class="gtab" data-gf="tools">Tool Guides</button><button type="button" class="gtab" data-gf="gen">AI-Generated Video Prompts</button><button type="button" class="gtab" data-gf="code">Code Reels &amp; Video</button></div>
 <div class="latest" style="margin-top:22px">
-          <a class="lcard rv" data-gcat="tools" href="/guides/google-stitch/?lang=en">
+            <a class="lcard rv" data-gcat="tools" href="/guides/notebooklm/?lang=en">
+    <span class="l-badge">Tutorial — Free studying</span>
+    <span class="l-t">NotebookLM Guide: Turn a Book or Lecture into a Podcast Free</span>
+    <span class="l-d">Upload PDFs or YouTube links and get a podcast, summary, and questions from your sources only, 100 notebooks and 50 sources free, plus 3 copy-ready prompts.</span>
+    <span class="l-go">Open the tutorial <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5"/><path d="M11 18l-6-6 6-6"/></svg></span>
+  </a>
+<a class="lcard rv" data-gcat="tools" href="/guides/google-stitch/?lang=en">
     <span class="l-badge">Tutorial — Free design</span>
     <span class="l-t">Google Stitch Guide: Design UIs, Export to Figma and Code Free</span>
     <span class="l-d">From an idea or sketch to professional mobile and web screens in seconds, Figma and HTML/CSS export, 400 free credits daily, and 3 copy-ready design prompts.</span>

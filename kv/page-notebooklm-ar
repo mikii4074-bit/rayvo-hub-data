@@ -1,0 +1,47 @@
+<div class="backrow"><a href="/guides/">→ كل الشروحات</a></div>
+<div class="page-head">
+  <h1>شرح NotebookLM: حوّل كتاب 300 صفحة أو محاضرة ساعتين لبودكاست وملخص مجانًا</h1>
+  <p class="lead2">دليل Rayvo Tech · مذاكرة وتلخيص بالذكاء الاصطناعي · 20 ديسمبر 2026</p>
+  <p class="lead2">عندك كتاب 300 صفحة أو محاضرة ساعتين ومش قادر تخلصهم؟ أداة <bdi>NotebookLM</bdi> (بقى اسمه <bdi>Gemini Notebook</bdi>) من جوجل بتاخد ملفات <bdi>PDF</bdi> وروابط يوتيوب وتحولها لبودكاست تسمعه وملخص وأسئلة — وبتجاوب من مصادرك انت بس، مش من بره.</p>
+  <div class="cta"><a class="primary" style="color:#14100a;background:linear-gradient(90deg,#f0b93c,#ffd970);box-shadow:0 10px 26px rgba(240,185,60,.35);text-decoration:none;font-weight:900;border-radius:999px;padding:11px 26px;display:inline-block;min-height:44px" href="https://notebooklm.google.com" target="_blank" rel="noopener noreferrer">افتح NotebookLM وجرّب مجانًا</a></div>
+</div>
+
+<section><h3>رابط الأداة والخطوات — 4 خطوات بسيطة</h3></section>
+<div class="step"><div class="dot">١</div><div class="body"><h4>ادخل مجانًا بحساب جوجل</h4><p>افتح <a href="https://notebooklm.google.com" target="_blank" rel="noopener noreferrer" dir="ltr" style="color:var(--goldtx);font-weight:800">notebooklm.google.com</a> وسجّل دخولك بحساب جوجل.</p></div></div>
+<div class="step"><div class="dot">٢</div><div class="body"><h4>اعمل دفتر جديد</h4><p>اضغط <bdi>Create New Notebook</bdi> (إنشاء دفتر جديد).</p></div></div>
+<div class="step"><div class="dot">٣</div><div class="body"><h4>ارفع مصادرك</h4><p>ارفع ملفات <bdi>PDF</bdi> أو مستندات <bdi>Google Docs</bdi> أو حط روابط فيديوهات يوتيوب كمصادر.</p></div></div>
+<div class="step"><div class="dot">٤</div><div class="body"><h4>اسأل أو ولّد بودكاست وملخص</h4><p>اسأل أي سؤال وهيجاوب من مصادرك بس، أو من <bdi>Studio</bdi> اضغط <bdi>Generate</bdi> عشان يعملك بودكاست وملخص من نفس المصادر.</p></div></div>
+
+<section><h3>أهم المميزات والحدود المجانية</h3>
+<p><b>مجاني بحدود سخية:</b> الخطة المجانية بتديك <b>100 دفتر</b>، وكل دفتر يقبل لحد <b>50 مصدر</b>، وكل مصدر لحد <b>500 ألف كلمة</b> (أو 200 ميجا للملف) — بحساب جوجل بس، من غير كارت.</p>
+<p><b>بيجاوب من مصادرك بس:</b> مش بيخترع من عنده — كل إجابة مبنية على الملفات والروابط اللي انت رفعتها، وده بيخليه ممتاز للمذاكرة والشغل اللي محتاج دقة.</p>
+<p><b>من قراءة لسماع:</b> حول الكتاب أو المحاضرة الطويلة لبودكاست تسمعه وانت ماشي أو في المواصلات، أو ملخص وأسئلة للمراجعة السريعة قبل الامتحان.</p></section>
+
+<section><h3>3 برومبتات جاهزة للنسخ واللصق</h3>
+<p>انسخ أي برومبت من دول والصقه في <bdi>NotebookLM</bdi> بعد ما ترفع مصادرك.</p></section>
+<section>
+  <h3>١ · ملخص عربي بالنقاط مع أرقام المصادر</h3>
+  <div class="prompt">
+        <div class="bar"><span class="t">ملخص عربي بالنقاط مع أرقام المصادر</span><button class="copybtn" data-copy="summary">انسخ</button></div>
+        <pre id="prompt-summary">لخّص المصادر اللي رفعتها في نقاط واضحة بالعربي، وحط رقم المصدر جنب كل نقطة، ومتضيفش أي معلومة مش موجودة في المصادر.</pre>
+      </div>
+</section>
+<section>
+  <h3>٢ · 15 سؤال اختيار من متعدد بإجابات مصححة وشرح</h3>
+  <div class="prompt">
+        <div class="bar"><span class="t">15 سؤال اختيار من متعدد بإجابات مصححة وشرح</span><button class="copybtn" data-copy="mcq">انسخ</button></div>
+        <pre id="prompt-mcq">اعمل 15 سؤال اختيار من متعدد من المصادر اللي رفعتها بس، وبعد كل سؤال حط الإجابة الصحيحة وشرح قصير ليه هي الصح، ومتخرجش بره المصادر.</pre>
+      </div>
+</section>
+<section>
+  <h3>٣ · خطة خطوات عملية من غير نظريات</h3>
+  <div class="prompt">
+        <div class="bar"><span class="t">خطة خطوات عملية من غير نظريات</span><button class="copybtn" data-copy="plan">انسخ</button></div>
+        <pre id="prompt-plan">حوّل المصادر اللي رفعتها لخطة خطوات عملية أقدر أنفذها خطوة خطوة، من غير شرح نظري، وكل خطوة تكون مبنية على المصادر بس.</pre>
+      </div>
+</section>
+
+<section><h3>جرّب دلوقتي</h3>
+<div class="cta"><a class="primary" style="color:#14100a;background:linear-gradient(90deg,#f0b93c,#ffd970);box-shadow:0 10px 26px rgba(240,185,60,.35);text-decoration:none;font-weight:900;border-radius:999px;padding:11px 26px;display:inline-block;min-height:44px" href="https://notebooklm.google.com" target="_blank" rel="noopener noreferrer">ابدأ دفترك على NotebookLM</a></div>
+</section>
+{{SEG:minifoot_ar}}
