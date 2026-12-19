@@ -1,0 +1,48 @@
+<div class="backrow"><a href="/guides/?lang=en">← All guides</a></div>
+<div class="page-head">
+  <h1>Google Stitch Guide: Design App &amp; Website UIs, Export to Figma and Code Free</h1>
+  <p class="lead2">Rayvo Tech guide · AI UI design · December 19, 2026</p>
+  <p class="lead2">Building an app or website and want a professional UI without days of design work or high costs? Google Stitch from Google Labs turns your idea — or even a sketch photo — into professional mobile and web screens in seconds, then exports straight to Figma, ready HTML/CSS code, or AI Studio to finish the app.</p>
+  <div class="cta"><a class="primary" style="color:#14100a;background:linear-gradient(90deg,#f0b93c,#ffd970);box-shadow:0 10px 26px rgba(240,185,60,.35);text-decoration:none;font-weight:900;border-radius:999px;padding:11px 26px;display:inline-block;min-height:44px" href="https://stitch.google.com" target="_blank" rel="noopener noreferrer">Open Google Stitch and try it free</a></div>
+</div>
+
+<section><h3>Tool link and steps — 5 simple steps</h3></section>
+<div class="step"><div class="dot">1</div><div class="body"><h4>Sign in free with your Google account</h4><p>Open <a href="https://stitch.google.com" target="_blank" rel="noopener noreferrer" style="color:var(--goldtx);font-weight:800">stitch.google.com</a> and sign in.</p></div></div>
+<div class="step"><div class="dot">2</div><div class="body"><h4>Pick the project type</h4><p>Mobile App or Web.</p></div></div>
+<div class="step"><div class="dot">3</div><div class="body"><h4>Describe it or upload a sketch</h4><p>Write the screen description in the prompt box, or upload a sketch photo or a screenshot close to what you imagine, then generate.</p></div></div>
+<div class="step"><div class="dot">4</div><div class="body"><h4>Edit the design your way</h4><p>Change colors, switch to Dark Mode, or request multiple Variations of the same screen and compare.</p></div></div>
+<div class="step"><div class="dot">5</div><div class="body"><h4>Export and keep building</h4><p>Copy the design straight into Figma, export ready HTML/CSS code, or send it to Google AI Studio or Google Antigravity to turn it into a working app.</p></div></div>
+
+<section><h3>Key features and cost</h3>
+<p><b>Free during active development:</b> currently free with <b>400 credits per day</b> per account, resetting at 00:00 UTC (02:00 Cairo), renewed every 24 hours with just a Google account — no paid plan, no card.</p>
+<p><b>From a prompt or a sketch:</b> you do not need to be a designer — draw the screen on paper, photograph it, and Stitch turns it into a professional UI. Arabic and RTL inside generated screens worked in our test.</p>
+<p><b>Design + code together:</b> not just a static image — editable Figma files and clean front-end code.</p></section>
+
+<section><h3>3 copy-ready UI design prompts</h3>
+<p>Copy any of these into Google Stitch and adapt it to your project.</p></section>
+<section>
+  <h3>1 · Modern e-commerce app (Mobile App)</h3>
+  <div class="prompt">
+        <div class="bar"><span class="t">🎨 Modern e-commerce app (Mobile App)</span><button class="copybtn" data-copy="ecommerce-en">Copy</button></div>
+        <pre id="prompt-ecommerce-en" dir="ltr">Design a sleek dark-mode mobile e-commerce app for a minimalist tech accessories brand. Include a home screen with a featured hero product card, horizontal category pills, a 2-column product grid with ratings and prices, and a floating bottom navigation bar with subtle gold accents.</pre>
+      </div>
+</section>
+<section>
+  <h3>2 · Project management dashboard (Web App)</h3>
+  <div class="prompt">
+        <div class="bar"><span class="t">🎨 Project management dashboard (Web App)</span><button class="copybtn" data-copy="dashboard-en">Copy</button></div>
+        <pre id="prompt-dashboard-en" dir="ltr">Design a clean SaaS project management dashboard for desktop. Include a collapsible left sidebar, top KPI summary cards (Active Projects, Completed Tasks, Team Velocity), an interactive Kanban board with color-coded status tags, and a right-side activity feed. Use a modern dark glass aesthetic.</pre>
+      </div>
+</section>
+<section>
+  <h3>3 · Booking app (Mobile App)</h3>
+  <div class="prompt">
+        <div class="bar"><span class="t">🎨 Booking app (Mobile App)</span><button class="copybtn" data-copy="booking-en">Copy</button></div>
+        <pre id="prompt-booking-en" dir="ltr">Design a friendly mobile booking app for personal services and consultations. Include a search bar, top-rated specialist cards with avatars and availability badges, a clean calendar date and time slot picker screen, and a clear one-tap confirmation summary card.</pre>
+      </div>
+</section>
+
+<section><h3>Try it now</h3>
+<div class="cta"><a class="primary" style="color:#14100a;background:linear-gradient(90deg,#f0b93c,#ffd970);box-shadow:0 10px 26px rgba(240,185,60,.35);text-decoration:none;font-weight:900;border-radius:999px;padding:11px 26px;display:inline-block;min-height:44px" href="https://stitch.google.com" target="_blank" rel="noopener noreferrer">Start designing on Stitch</a></div>
+</section>
+{{SEG:minifoot_en}}

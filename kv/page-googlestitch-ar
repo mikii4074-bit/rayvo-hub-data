@@ -1,0 +1,48 @@
+<div class="backrow"><a href="/guides/">→ كل الشروحات</a></div>
+<div class="page-head">
+  <h1>شرح Google Stitch: صمّم واجهات تطبيقات ومواقع وصدّرها لـ Figma وكود مجانًا</h1>
+  <p class="lead2">دليل Rayvo Tech · تصميم واجهات بالذكاء الاصطناعي · 19 ديسمبر 2026</p>
+  <p class="lead2">لو بتبني تطبيق أو موقع وعايز واجهة مستخدم (<bdi>UI</bdi>) احترافية من غير ما تقعد أيام في التصميم أو تدفع تكاليف عالية، أداة <bdi>Google Stitch</bdi> من <bdi>Google Labs</bdi> بتحول فكرتك أو حتى صورة اسكتش لشاشات موبايل وويب احترافية في ثواني — وتقدر تنقلها مباشرة لـ <bdi>Figma</bdi> أو تاخد كود <bdi>HTML/CSS</bdi> جاهز أو تبعتها على <bdi>AI Studio</bdi> تكمل التطبيق.</p>
+  <div class="cta"><a class="primary" style="color:#14100a;background:linear-gradient(90deg,#f0b93c,#ffd970);box-shadow:0 10px 26px rgba(240,185,60,.35);text-decoration:none;font-weight:900;border-radius:999px;padding:11px 26px;display:inline-block;min-height:44px" href="https://stitch.google.com" target="_blank" rel="noopener noreferrer">افتح Google Stitch وجرّب مجانًا</a></div>
+</div>
+
+<section><h3>رابط الأداة والخطوات — 5 خطوات بسيطة</h3></section>
+<div class="step"><div class="dot">١</div><div class="body"><h4>ادخل مجانًا بحساب جوجل</h4><p>افتح <a href="https://stitch.google.com" target="_blank" rel="noopener noreferrer" dir="ltr" style="color:var(--goldtx);font-weight:800">stitch.google.com</a> وسجّل دخولك بحساب جوجل.</p></div></div>
+<div class="step"><div class="dot">٢</div><div class="body"><h4>اختار نوع المشروع</h4><p><bdi>Mobile App</bdi> (تطبيق موبايل) أو <bdi>Web</bdi> (موقع ويب).</p></div></div>
+<div class="step"><div class="dot">٣</div><div class="body"><h4>اكتب الوصف أو ارفع اسكتش</h4><p>اكتب وصف الشاشة اللي عايزها في خانة البرومبت، أو ارفع صورة اسكتش أو سكرين شوت قريبة من اللي في دماغك، واضغط توليد.</p></div></div>
+<div class="step"><div class="dot">٤</div><div class="body"><h4>عدّل التصميم زي ما تحب</h4><p>غيّر الألوان، حوّل للـ <bdi>Dark Mode</bdi>، أو اطلب أكتر من نسخة (<bdi>Variations</bdi>) لنفس الشاشة وقارن.</p></div></div>
+<div class="step"><div class="dot">٥</div><div class="body"><h4>صدّر وكمّل شغلك</h4><p>انسخ التصميم مباشرة جوه <bdi>Figma</bdi> للتعديل، أو صدّر كود <bdi>HTML/CSS</bdi> جاهز، أو ابعته مباشرة لـ <bdi>Google AI Studio</bdi> أو <bdi>Google Antigravity</bdi> عشان تحوله لتطبيق شغال.</p></div></div>
+
+<section><h3>أهم المميزات والتكلفة</h3>
+<p><b>مجانية أثناء التطوير النشط:</b> الأداة مجانية حاليًا برصيد <b>400 كريدت يوميًا</b> على الحساب، بيتصفّر الساعة 00:00 بتوقيت <bdi>UTC</bdi> (02:00 فجرًا بتوقيت القاهرة)، وبيتجدد كل 24 ساعة بحساب جوجل بس — من غير خطة مدفوعة ولا كارت.</p>
+<p><b>من برومبت أو اسكتش:</b> مش لازم تكون مصمم — حتى لو رسمت الشاشة على ورقة وصورتها، <bdi>Stitch</bdi> بيحولها لتصميم <bdi>UI</bdi> احترافي. والعربي واتجاه <bdi>RTL</bdi> جوه الشاشات المولّدة شغالين في تجربتنا.</p>
+<p><b>تصميم + كود مع بعض:</b> مش مجرد صورة ثابتة، بتطلعلك ملفات قابلة للتعديل في <bdi>Figma</bdi> وكود فرونت إند نظيف.</p></section>
+
+<section><h3>3 برومبتات تصميم UI جاهزة للنسخ واللصق</h3>
+<p>انسخ أي برومبت من دول والصقه في <bdi>Google Stitch</bdi> وعدّل عليه حسب مشروعك.</p></section>
+<section>
+  <h3>١ · تطبيق متجر إلكتروني مودرن (Mobile App)</h3>
+  <div class="prompt">
+        <div class="bar"><span class="t">🎨 تطبيق متجر إلكتروني مودرن (Mobile App)</span><button class="copybtn" data-copy="ecommerce">انسخ</button></div>
+        <pre id="prompt-ecommerce" dir="ltr">Design a sleek dark-mode mobile e-commerce app for a minimalist tech accessories brand. Include a home screen with a featured hero product card, horizontal category pills, a 2-column product grid with ratings and prices, and a floating bottom navigation bar with subtle gold accents.</pre>
+      </div>
+</section>
+<section>
+  <h3>٢ · داشبورد إدارة مهام ومشاريع (Web App)</h3>
+  <div class="prompt">
+        <div class="bar"><span class="t">🎨 داشبورد إدارة مهام ومشاريع (Web App)</span><button class="copybtn" data-copy="dashboard">انسخ</button></div>
+        <pre id="prompt-dashboard" dir="ltr">Design a clean SaaS project management dashboard for desktop. Include a collapsible left sidebar, top KPI summary cards (Active Projects, Completed Tasks, Team Velocity), an interactive Kanban board with color-coded status tags, and a right-side activity feed. Use a modern dark glass aesthetic.</pre>
+      </div>
+</section>
+<section>
+  <h3>٣ · تطبيق حجز مواعيد وخدمات (Mobile App)</h3>
+  <div class="prompt">
+        <div class="bar"><span class="t">🎨 تطبيق حجز مواعيد وخدمات (Mobile App)</span><button class="copybtn" data-copy="booking">انسخ</button></div>
+        <pre id="prompt-booking" dir="ltr">Design a friendly mobile booking app for personal services and consultations. Include a search bar, top-rated specialist cards with avatars and availability badges, a clean calendar date and time slot picker screen, and a clear one-tap confirmation summary card.</pre>
+      </div>
+</section>
+
+<section><h3>جرّب دلوقتي</h3>
+<div class="cta"><a class="primary" style="color:#14100a;background:linear-gradient(90deg,#f0b93c,#ffd970);box-shadow:0 10px 26px rgba(240,185,60,.35);text-decoration:none;font-weight:900;border-radius:999px;padding:11px 26px;display:inline-block;min-height:44px" href="https://stitch.google.com" target="_blank" rel="noopener noreferrer">ابدأ تصميمك على Stitch</a></div>
+</section>
+{{SEG:minifoot_ar}}
