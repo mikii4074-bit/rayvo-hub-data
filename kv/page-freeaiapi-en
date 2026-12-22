@@ -1,0 +1,67 @@
+<div class="backrow"><a href="/guides/?lang=en">→ All guides</a></div>
+<div class="page-head">
+  <h1>The Free Alternative to AI Subscriptions: NVIDIA NIM + Google AI Studio, No Card</h1>
+  <p class="lead2">Rayvo Tech guide · Free AI tools · December 22, 2026</p>
+  <p class="lead2">Paying $20 every month for an AI subscription you use a handful of times? This is the list that stops fixed subscriptions and runs the strongest models free — or under 10% of the cost — with no card: NVIDIA NIM for developers and prototyping, and Google AI Studio, the easiest for everyone.</p>
+  <div class="cta"><a class="primary" style="color:#14100a;background:linear-gradient(90deg,#f0b93c,#ffd970);box-shadow:0 10px 26px rgba(240,185,60,.35);text-decoration:none;font-weight:900;border-radius:999px;padding:11px 26px;display:inline-block;min-height:44px" href="https://build.nvidia.com/" target="_blank" rel="noopener noreferrer">Open NVIDIA NIM and start free</a></div>
+</div>
+
+<section><h3>1 · NVIDIA NIM — how to get your API key, exactly</h3>
+<p>The key is free and works across every catalog model marked Free Endpoint, not just the model you generated it from. It is fully OpenAI-compatible at https://integrate.api.nvidia.com/v1, so it drops into any tool or code you already use.</p></section>
+<div class="step"><div class="dot">1</div><div class="body"><h4>Create an NVIDIA account</h4><p>Open <a href="https://build.nvidia.com/" target="_blank" rel="noopener noreferrer" style="color:var(--goldtx);font-weight:800">build.nvidia.com</a>, click Login (top right), sign up with email and password, and confirm your email. Signing up enrolls you in the NVIDIA Developer Program for free.</p></div></div>
+<div class="step"><div class="dot">2</div><div class="body"><h4>Open the key page</h4><p>Open any model with a Free Endpoint and click Get API Key / Generate API Key — or profile picture → Settings → API Keys — or go straight to build.nvidia.com/settings/api-keys.</p></div></div>
+<div class="step"><div class="dot">3</div><div class="body"><h4>The phone-number step</h4><p>NVIDIA usually asks to verify your mobile number before generating a key: pick your country code (Egypt +20), type your number without the leading zero, click Send Code via SMS, enter the OTP code from the message, and click Verify. Accept the trial terms if shown.</p></div></div>
+<div class="step"><div class="dot">4</div><div class="body"><h4>If the code never arrives</h4><p>If you see "exceeded limits" or a contact-support message, stop pressing resend — it makes it worse. Wait an hour and try once, try another number, or email help@build.nvidia.com with your account email, the number you tried, and the exact error text.</p></div></div>
+<div class="step"><div class="dot">5</div><div class="body"><h4>Generate and save the key immediately</h4><p>Click Generate API Key, name it something recognizable (e.g. rayvo), pick the longest expiry if asked, then Copy Key right away. The key starts with nvapi- and is shown in full only once — store it safely, never share it, and never put it in code published on GitHub.</p></div></div>
+
+<section><h3>Models to start with</h3>
+<p>Copy the model ID exactly as on the model page, in publisher/model form:</p>
+<div class="prompt">
+        <div class="bar"><span class="t">🧠 Model IDs</span><button class="copybtn" data-copy="models-en">Copy</button></div>
+        <pre id="prompt-models-en" dir="ltr">nvidia/nemotron-3.5-super-vl-120b-a12b
+nvidia/nemotron-3-ultra-550b-a55b
+nvidia/nemotron-3.5-lightning-30b-a3b
+deepseek-ai/deepseek-v4.1-flash</pre>
+      </div>
+<p>nemotron-3.5-super-vl-120b-a12b for reasoning, code and multimodal; nemotron-3-ultra-550b-a55b with up to 1M-token context for agent tasks; nemotron-3.5-lightning-30b-a3b, the fastest for repeated tasks; and deepseek-v4.1-flash from DeepSeek.</p></section>
+
+<section><h3>2 · Where do you use the key? Ready-made options</h3>
+<p>You do not need to be a developer. Any app that accepts an OpenAI-compatible / Custom Provider will run your key. The same three values go everywhere:</p>
+<div class="prompt">
+        <div class="bar"><span class="t">⚙️ The three settings</span><button class="copybtn" data-copy="settings-en">Copy</button></div>
+        <pre id="prompt-settings-en" dir="ltr">Base URL: https://integrate.api.nvidia.com/v1
+API Key:  nvapi-... (your key)
+Model:    nvidia/nemotron-3.5-lightning-30b-a3b</pre>
+      </div></section>
+<div class="step"><div class="dot">1</div><div class="body"><h4>Chatbox — the main pick (Android/iPhone/web/desktop, free)</h4><p>Get it from Google Play or <a href="https://chatboxai.app/" target="_blank" rel="noopener noreferrer" style="color:var(--goldtx);font-weight:800">chatboxai.app</a>, then Settings → Model Provider → Add → Add Custom Provider: Name = NVIDIA, API Mode = OpenAI API Compatible, API Key = your nvapi- key, API Host = https://integrate.api.nvidia.com/v1, API Path = /chat/completions. Check the preview line reads https://integrate.api.nvidia.com/v1/chat/completions — /v1/v1 means it is wrong. Then Models → New and type the Model ID exactly, e.g. nvidia/nemotron-3.5-lightning-30b-a3b, or Fetch the list, then Save and Check.</p></div></div>
+<div class="step"><div class="dot">2</div><div class="body"><h4>Cherry Studio (desktop and mobile)</h4><p>Settings → Model Provider → Add Custom Provider, type OpenAI, API Host = https://integrate.api.nvidia.com (it adds /v1 itself), paste the key, then Sync/Fetch models and enable the provider.</p></div></div>
+<div class="step"><div class="dot">3</div><div class="body"><h4>For developers</h4><p>Cursor, Cline, OpenCode, Open WebUI or n8n with the same trio (Base URL + Key + Model ID), or the ready Python code below. Keep the key in an NVIDIA_API_KEY environment variable, never in code; the reply lands in choices[0].message.content.</p></div></div>
+<p><b>Safety note:</b> your key is yours — do not share it. Any app asking for it must be known and trusted, because whoever holds the key can spend your quota.</p>
+<div class="prompt">
+        <div class="bar"><span class="t">🐍 Ready test code (Python)</span><button class="copybtn" data-copy="python-en">Copy</button></div>
+        <pre id="prompt-python-en" dir="ltr">from openai import OpenAI
+import os
+
+client = OpenAI(
+    base_url="https://integrate.api.nvidia.com/v1",
+    api_key=os.environ["NVIDIA_API_KEY"]  # nvapi-...
+)
+
+res = client.chat.completions.create(
+    model="nvidia/nemotron-3-ultra-550b-a55b",
+    messages=[{"role": "user", "content": "اشرحلي إزاي أبدأ مشروع AI من الصفر في 3 خطوات"}]
+)
+print(res.choices[0].message.content)</pre>
+      </div>
+
+<section><h3>Common errors</h3>
+<p><b>401:</b> wrong key, or the header is not Authorization: Bearer. <b>429:</b> you passed roughly 40 requests/minute — wait and slow down. <b>Wrong model name:</b> copy the ID from the model page exactly, publisher/model.</p>
+<p><b>Honest limits:</b> the free tier is for prototyping, development and personal testing, not for serving real end users in production, and NVIDIA can change the limits at any time.</p></section>
+
+<section><h3>3 · Google AI Studio — easiest for everyone, no card</h3>
+<p>Open <a href="https://aistudio.google.com/" target="_blank" rel="noopener noreferrer" style="color:var(--goldtx);font-weight:800">aistudio.google.com</a> to use strong Gemini models with generous free daily limits, and grab an API Key in seconds from Get API Key to connect any site, app or automation tool — no card.</p>
+<div class="cta"><a class="primary" style="color:#14100a;background:linear-gradient(90deg,#f0b93c,#ffd970);box-shadow:0 10px 26px rgba(240,185,60,.35);text-decoration:none;font-weight:900;border-radius:999px;padding:11px 26px;display:inline-block;min-height:44px" href="https://aistudio.google.com/" target="_blank" rel="noopener noreferrer">Open Google AI Studio free</a></div></section>
+
+<section><h3>4 · The golden saving rule before paying for any tool</h3>
+<p>If you use a tool fewer than 10 times a month, use the API instead of a fixed monthly subscription — you pay only for what you use, often under $2/month instead of $20. And if you need writing + images + search, start with Google AI Studio + NVIDIA NIM before subscribing to three separate tools.</p></section>
+{{SEG:minifoot_en}}

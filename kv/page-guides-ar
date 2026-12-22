@@ -5,10 +5,10 @@
 </div>
 <div class="gtabs" data-gtabs role="tablist"><button type="button" class="gtab active" data-gf="all">الكل</button><button type="button" class="gtab" data-gf="tools">شروحات أدوات</button><button type="button" class="gtab" data-gf="gen">برومبتات فيديو مولّدة</button><button type="button" class="gtab" data-gf="code">ريل وفيديو بالكود</button></div>
 <div class="latest" style="margin-top:22px">
-              <a class="lcard rv" data-gcat="tools" href="/guides/gemini-cli/">
-    <span class="l-badge">شرح — برمجة مجانية</span>
-    <span class="l-t">شرح Gemini CLI: مبرمج ذكاء اصطناعي جوه التيرمنال و250 طلب Flash مجانًا كل يوم</span>
-    <span class="l-d">أداة جوجل مفتوحة المصدر تقرأ مشروعك وتعدّل الكود وتصلّح الأخطاء، بمفتاح مجاني من Google AI Studio من غير فيزا.</span>
+                <a class="lcard rv" data-gcat="tools" href="/guides/free-ai-api/">
+    <span class="l-badge">شرح — بديل مجاني</span>
+    <span class="l-t">البديل المجاني لاشتراكات AI: NVIDIA NIM + Google AI Studio من غير فيزا</span>
+    <span class="l-d">مفتاح NVIDIA NIM المجاني خطوة بخطوة (رقم الموبايل والكود)، تستخدمه فين: Chatbox وCherry Studio والكود، وأقوى الموديلات مجانًا بدل اشتراك 20 دولار.</span>
     <span class="l-go">افتح الشرح <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5"/><path d="M11 18l-6-6 6-6"/></svg></span>
   </a>
 <a class="lcard rv" data-gcat="tools" href="/guides/google-veo/">

@@ -5,10 +5,10 @@
 </div>
 <div class="gtabs" data-gtabs role="tablist"><button type="button" class="gtab active" data-gf="all">All</button><button type="button" class="gtab" data-gf="tools">Tool Guides</button><button type="button" class="gtab" data-gf="gen">AI-Generated Video Prompts</button><button type="button" class="gtab" data-gf="code">Code Reels &amp; Video</button></div>
 <div class="latest" style="margin-top:22px">
-              <a class="lcard rv" data-gcat="tools" href="/guides/gemini-cli/?lang=en">
-    <span class="l-badge">Tutorial — Free coding</span>
-    <span class="l-t">Gemini CLI Guide: A Free AI Coding Agent in Your Terminal, 250 Flash Requests a Day</span>
-    <span class="l-d">Google's open-source terminal agent reads your project, edits code, and fixes bugs, with a free Google AI Studio key and no card.</span>
+                <a class="lcard rv" data-gcat="tools" href="/guides/free-ai-api/?lang=en">
+    <span class="l-badge">Tutorial — Free alternative</span>
+    <span class="l-t">Free Alternative to AI Subscriptions: NVIDIA NIM + Google AI Studio, No Card</span>
+    <span class="l-d">The free NVIDIA NIM key step by step (phone number and OTP), where to use it: Chatbox, Cherry Studio and code, and the strongest models free instead of a $20 subscription.</span>
     <span class="l-go">Open the tutorial <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5"/><path d="M11 18l-6-6 6-6"/></svg></span>
   </a>
 <a class="lcard rv" data-gcat="tools" href="/guides/google-veo/?lang=en">

@@ -1,0 +1,67 @@
+<div class="backrow"><a href="/guides/">→ كل الشروحات</a></div>
+<div class="page-head">
+  <h1>البديل المجاني لاشتراكات AI: NVIDIA NIM + Google AI Studio من غير فيزا</h1>
+  <p class="lead2">دليل Rayvo Tech · أدوات ذكاء اصطناعي مجانية · 22 ديسمبر 2026</p>
+  <p class="lead2">بتدفع 20 دولار كل شهر في اشتراك AI وانت بتستخدمه كام مرة بس؟ دي القائمة اللي توقف بيها الاشتراكات الثابتة وتستخدم أقوى الموديلات مجانًا — أو بأقل من 10% من التكلفة — ومن غير فيزا: <bdi>NVIDIA NIM</bdi> للمطورين والتجربة، و<bdi>Google AI Studio</bdi> الأسهل للكل.</p>
+  <div class="cta"><a class="primary" style="color:#14100a;background:linear-gradient(90deg,#f0b93c,#ffd970);box-shadow:0 10px 26px rgba(240,185,60,.35);text-decoration:none;font-weight:900;border-radius:999px;padding:11px 26px;display:inline-block;min-height:44px" href="https://build.nvidia.com/" target="_blank" rel="noopener noreferrer">افتح NVIDIA NIM وابدأ مجانًا</a></div>
+</div>
+
+<section><h3>١ · NVIDIA NIM — إزاي تجيب مفتاح الـ API بالظبط؟</h3>
+<p>المفتاح مجاني، وبيشتغل على كل موديلات الكتالوج اللي عليها علامة <bdi>Free Endpoint</bdi>، مش الموديل اللي ولّدته منه بس. ومتوافق تمامًا مع مكتبة <bdi>OpenAI</bdi> على العنوان <bdi>https://integrate.api.nvidia.com/v1</bdi> — يعني يشتغل في أي أداة أو كود بتستخدمه فورًا.</p></section>
+<div class="step"><div class="dot">١</div><div class="body"><h4>اعمل حساب NVIDIA</h4><p>افتح <a href="https://build.nvidia.com/" target="_blank" rel="noopener noreferrer" dir="ltr" style="color:var(--goldtx);font-weight:800">build.nvidia.com</a> واضغط <bdi>Login</bdi> فوق يمين، اعمل حساب بالإيميل وكلمة سر، وأكّد الإيميل من الرسالة اللي هتوصلك. التسجيل بيضمك تلقائيًا لـ <bdi>NVIDIA Developer Program</bdi> مجانًا.</p></div></div>
+<div class="step"><div class="dot">٢</div><div class="body"><h4>افتح صفحة المفتاح</h4><p>افتح أي موديل عليه <bdi>Free Endpoint</bdi> واضغط <bdi>Get API Key</bdi> أو <bdi>Generate API Key</bdi> — أو من صورة البروفايل ← <bdi>Settings</bdi> ← <bdi>API Keys</bdi> — أو مباشرة من <bdi>build.nvidia.com/settings/api-keys</bdi>.</p></div></div>
+<div class="step"><div class="dot">٣</div><div class="body"><h4>قصة رقم الموبايل</h4><p><bdi>NVIDIA</bdi> غالبًا هتطلب تأكيد رقم الموبايل قبل توليد المفتاح: اختار كود الدولة (مصر <bdi>+20</bdi>)، اكتب رقمك من غير الصفر الأول، اضغط <bdi>Send Code via SMS</bdi>، هيوصلك كود <bdi>OTP</bdi> في رسالة، اكتبه واضغط <bdi>Verify</bdi>. وافق على شروط التجربة لو ظهرت.</p></div></div>
+<div class="step"><div class="dot">٤</div><div class="body"><h4>لو الكود ما وصلش</h4><p>لو ظهرت رسالة <bdi>exceeded limits</bdi> أو طلب تواصل مع الدعم: ما تفضلش تضغط إعادة إرسال، ده بيزوّد المشكلة. استنى ساعة وجرّب مرة واحدة، أو جرّب رقم تاني، أو ابعت لـ <bdi>help@build.nvidia.com</bdi> بإيميل الحساب والرقم اللي جربته ونص الخطأ بالظبط.</p></div></div>
+<div class="step"><div class="dot">٥</div><div class="body"><h4>ولّد المفتاح واحفظه فورًا</h4><p>اضغط <bdi>Generate API Key</bdi>، سمّي المفتاح اسم يعرّفه (مثلًا <bdi>rayvo</bdi>)، واختار أطول مدة صلاحية لو اتسألت، ثم <bdi>Copy Key</bdi> فورًا. المفتاح بيبدأ بـ <bdi>nvapi-</bdi> وبيظهر كامل مرة واحدة بس — احفظه في مكان آمن، وما تشاركهوش مع حد، ولا تحطه في كود منشور على <bdi>GitHub</bdi>.</p></div></div>
+
+<section><h3>الموديلات اللي تبدأ بيها</h3>
+<p>انسخ اسم الموديل حرفيًا زي ما هو في صفحة الموديل بصيغة <bdi>publisher/model</bdi>:</p>
+<div class="prompt">
+        <div class="bar"><span class="t">🧠 Model IDs</span><button class="copybtn" data-copy="models">انسخ</button></div>
+        <pre id="prompt-models" dir="ltr">nvidia/nemotron-3.5-super-vl-120b-a12b
+nvidia/nemotron-3-ultra-550b-a55b
+nvidia/nemotron-3.5-lightning-30b-a3b
+deepseek-ai/deepseek-v4.1-flash</pre>
+      </div>
+<p><bdi>nemotron-3.5-super-vl-120b-a12b</bdi> للتفكير والكود وتعدد الوسائط، و<bdi>nemotron-3-ultra-550b-a55b</bdi> بسياق ضخم لحد 1M Token ومهام Agents، و<bdi>nemotron-3.5-lightning-30b-a3b</bdi> الأسرع للمهام المتكررة، و<bdi>deepseek-v4.1-flash</bdi> من DeepSeek.</p></section>
+
+<section><h3>٢ · تستخدم المفتاح فين؟ بدائل جاهزة للناس</h3>
+<p>مش لازم تكون مبرمج. أي تطبيق بيقبل مزود <bdi>OpenAI-compatible</bdi> أو <bdi>Custom Provider</bdi> هيشغّل مفتاحك. الثلاثي اللي هتدخّله في كل مكان هو نفسه:</p>
+<div class="prompt">
+        <div class="bar"><span class="t">⚙️ الإعدادات الثلاثة</span><button class="copybtn" data-copy="settings">انسخ</button></div>
+        <pre id="prompt-settings" dir="ltr">Base URL: https://integrate.api.nvidia.com/v1
+API Key:  nvapi-... (your key)
+Model:    nvidia/nemotron-3.5-lightning-30b-a3b</pre>
+      </div></section>
+<div class="step"><div class="dot">١</div><div class="body"><h4>Chatbox — البديل الأساسي (أندرويد/آيفون/ويب/كمبيوتر، مجاني)</h4><p>نزّله من <bdi>Google Play</bdi> أو <a href="https://chatboxai.app/" target="_blank" rel="noopener noreferrer" dir="ltr" style="color:var(--goldtx);font-weight:800">chatboxai.app</a>، ثم <bdi>Settings ← Model Provider ← Add ← Add Custom Provider</bdi>: الاسم <bdi>NVIDIA</bdi>، و<bdi>API Mode = OpenAI API Compatible</bdi>، و<bdi>API Key</bdi> = مفتاحك <bdi>nvapi-</bdi>، و<bdi>API Host = https://integrate.api.nvidia.com/v1</bdi>، و<bdi>API Path = /chat/completions</bdi>. اتأكد إن سطر المعاينة بيقرأ <bdi>https://integrate.api.nvidia.com/v1/chat/completions</bdi> — لو ظهر <bdi>/v1/v1</bdi> يبقى غلط. بعدين <bdi>Models ← New</bdi> واكتب <bdi>Model ID</bdi> حرفيًا زي <bdi>nvidia/nemotron-3.5-lightning-30b-a3b</bdi> أو اضغط <bdi>Fetch</bdi> لجلب القائمة، ثم <bdi>Save</bdi> و<bdi>Check</bdi>.</p></div></div>
+<div class="step"><div class="dot">٢</div><div class="body"><h4>Cherry Studio (كمبيوتر وموبايل)</h4><p><bdi>Settings ← Model Provider ← Add Custom Provider</bdi> نوع <bdi>OpenAI</bdi>، و<bdi>API Host = https://integrate.api.nvidia.com</bdi> (هو بيضيف <bdi>/v1</bdi> بنفسه)، وحط المفتاح، ثم <bdi>Sync/Fetch</bdi> الموديلات وفعّل المزود.</p></div></div>
+<div class="step"><div class="dot">٣</div><div class="body"><h4>للمبرمجين</h4><p><bdi>Cursor</bdi> أو <bdi>Cline</bdi> أو <bdi>OpenCode</bdi> أو <bdi>Open WebUI</bdi> أو <bdi>n8n</bdi> بنفس الثلاثي (Base URL + Key + Model ID)، أو كود Python الجاهز تحت. في الكود حط المفتاح في متغير بيئة <bdi>NVIDIA_API_KEY</bdi> وما تكتبهوش جوه الكود، والرد بييجي في <bdi>choices[0].message.content</bdi>.</p></div></div>
+<p><b>تنبيه أمان:</b> مفتاحك بتاعك، ما تشاركهوش. أي تطبيق بيطلب المفتاح لازم يكون معروف وموثوق، لأن اللي معاه المفتاح يقدر يستخدم حصتك.</p>
+<div class="prompt">
+        <div class="bar"><span class="t">🐍 كود تجربة جاهز (Python)</span><button class="copybtn" data-copy="python">انسخ</button></div>
+        <pre id="prompt-python" dir="ltr">from openai import OpenAI
+import os
+
+client = OpenAI(
+    base_url="https://integrate.api.nvidia.com/v1",
+    api_key=os.environ["NVIDIA_API_KEY"]  # nvapi-...
+)
+
+res = client.chat.completions.create(
+    model="nvidia/nemotron-3-ultra-550b-a55b",
+    messages=[{"role": "user", "content": "اشرحلي إزاي أبدأ مشروع AI من الصفر في 3 خطوات"}]
+)
+print(res.choices[0].message.content)</pre>
+      </div>
+
+<section><h3>أخطاء شائعة وحلها</h3>
+<p><b>401:</b> المفتاح غلط، أو الهيدر مش <bdi>Authorization: Bearer</bdi>. <b>429:</b> عدّيت حد حوالي 40 طلب/دقيقة — استنى وقلل السرعة. <b>اسم موديل غلط:</b> انسخ الـ <bdi>ID</bdi> من صفحة الموديل حرفيًا بصيغة <bdi>publisher/model</bdi>.</p>
+<p><b>حدود بصراحة:</b> الاستخدام المجاني مخصص للتجربة والتطوير والاختبار الشخصي (Prototyping)، مش لتشغيل منتج حقيقي للمستخدمين، و<bdi>NVIDIA</bdi> ممكن تغيّر الحدود في أي وقت.</p></section>
+
+<section><h3>٣ · Google AI Studio — الأسهل للكل ومن غير فيزا</h3>
+<p>افتح <a href="https://aistudio.google.com/" target="_blank" rel="noopener noreferrer" dir="ltr" style="color:var(--goldtx);font-weight:800">aistudio.google.com</a> وهتستخدم موديلات <bdi>Gemini</bdi> القوية بحدود يومية مجانية ضخمة، وتقدر تطلع <bdi>API Key</bdi> في ثانية من زرار <bdi>Get API Key</bdi> وتربطه بأي موقع أو تطبيق أو أداة أتمتة — من غير فيزا.</p>
+<div class="cta"><a class="primary" style="color:#14100a;background:linear-gradient(90deg,#f0b93c,#ffd970);box-shadow:0 10px 26px rgba(240,185,60,.35);text-decoration:none;font-weight:900;border-radius:999px;padding:11px 26px;display:inline-block;min-height:44px" href="https://aistudio.google.com/" target="_blank" rel="noopener noreferrer">افتح Google AI Studio مجانًا</a></div></section>
+
+<section><h3>٤ · قاعدة التوفير الذهبية قبل ما تدفع لأي أداة</h3>
+<p>لو بتستخدم الأداة أقل من 10 مرات في الشهر، استخدم الـ <bdi>API</bdi> بدل الاشتراك الشهري الثابت — بتدفع على قد استهلاكك بس، وغالبًا أقل من 2 دولار في الشهر بدل 20. ولو محتاج كتابة + صور + بحث، ابدأ بـ <bdi>Google AI Studio + NVIDIA NIM</bdi> الأول قبل ما تشترك في 3 أدوات منفصلة.</p></section>
+{{SEG:minifoot_ar}}
